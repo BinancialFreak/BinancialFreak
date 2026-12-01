@@ -1,0 +1,114 @@
+{
+ "nachlauf": 1.4,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "magenta",
+   "sub": "−42 % VOM HOCH",
+   "sub_size": 62,
+   "p0": 123.14,
+   "p1": 71.1,
+   "nk": 2
+  },
+  {
+   "wort": 7,
+   "typ": "warn",
+   "z1": "JETZT NUR",
+   "z2": "71,10 $"
+  },
+  {
+   "wort": 20,
+   "typ": "bigpct",
+   "wert": -2.2,
+   "pill": "7 TAGE",
+   "label": "LETZTE TAGE"
+  },
+  {
+   "wort": 27,
+   "typ": "rsi",
+   "wert": 41
+  },
+  {
+   "wort": 43,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "−42 % VOM HOCH",
+   "hoch": "123 $",
+   "jetzt": "71,10 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV"
+   ],
+   "farbe": "magenta"
+  },
+  {
+   "wort": 50,
+   "typ": "level",
+   "pill": "SEIT SONNTAG",
+   "wert": "+2,2 %",
+   "jetzt": "KEIN BRUCH",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "ERHOLUNG FÜHRT"
+  },
+  {
+   "wort": 58,
+   "typ": "level",
+   "pill": "DIE MARKE",
+   "wert": "65,37 $",
+   "jetzt": "JETZT 71,10 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "LETZTES TIEF"
+  },
+  {
+   "wort": 71,
+   "typ": "ziele",
+   "pill": "UNTER 64,72 $",
+   "richtung": "runter",
+   "ziele": [
+    59.08,
+    55.21
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 82,
+   "typ": "vs",
+   "frage": "65,37 $",
+   "a": "HÄLT: ERHOLUNG",
+   "b": "FÄLLT: NEUE TIEFS"
+  },
+  {
+   "wort": 89,
+   "typ": "level",
+   "pill": "ENTWARNUNG ERST",
+   "wert": "82,64 $",
+   "jetzt": "SCHLUSS DARÜBER",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "+16 % ENTFERNT"
+  },
+  {
+   "wort": 100,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 107,
+   "typ": "final",
+   "z1": "WAS KOMMT ZUERST?",
+   "z2": "75 $ ODER 65 $?",
+   "pills": [
+    "1 · 75 $",
+    "2 · ALTES TIEF"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
