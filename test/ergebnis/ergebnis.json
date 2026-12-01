@@ -1,0 +1,29 @@
+{
+  "edge_tts": "7.4.2",
+  "stimmen": [
+    {
+      "stimme": "en-US-BrianMultilingualNeural",
+      "ok": true,
+      "bytes": 32832,
+      "woerter": 13
+    },
+    {
+      "stimme": "fr-FR-RemyMultilingualNeural",
+      "ok": true,
+      "bytes": 30528,
+      "woerter": 13
+    },
+    {
+      "stimme": "en-US-AvaMultilingualNeural",
+      "ok": true,
+      "bytes": 27648,
+      "woerter": 13
+    },
+    {
+      "stimme": "fr-FR-VivienneMultilingualNeural",
+      "ok": true,
+      "bytes": 28368,
+      "woerter": 13
+    }
+  ]
+}
