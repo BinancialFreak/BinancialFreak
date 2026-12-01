@@ -1,0 +1,25 @@
+name: Stimme testen
+on:
+  push:
+    branches: [test-stimme]
+    paths: ['test/stimme_test.py', '.github/workflows/stimme-test.yml']
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts
+      - run: python test/stimme_test.py
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add test/ergebnis
+          git commit -m "Ergebnis Stimmtest"
+          git push
