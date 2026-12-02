@@ -1,0 +1,124 @@
+{
+ "nachlauf": 1.4,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "NEAR",
+   "symbol": "N",
+   "farbe": "cyan",
+   "sub": "−4,4 % IN 24 STUNDEN",
+   "sub_size": 62,
+   "p0": 5.81,
+   "p1": 3.10,
+   "nk": 2
+  },
+  {
+   "wort": 8,
+   "typ": "warn",
+   "z1": "FAST 47 %",
+   "z2": "UNTER DEM HOCH"
+  },
+  {
+   "wort": 17,
+   "typ": "bigpct",
+   "wert": 7.9,
+   "pill": "7 TAGE",
+   "label": "LETZTE WOCHE"
+  },
+  {
+   "wort": 24,
+   "typ": "rsi",
+   "wert": 47
+  },
+  {
+   "wort": 38,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "−47 %",
+   "hoch": "5,81 $",
+   "jetzt": "3,10 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV"
+   ],
+   "farbe": "cyan"
+  },
+  {
+   "wort": 45,
+   "typ": "level",
+   "pill": "SEIT HEUTE FRÜH",
+   "wert": "KAUM VERÄNDERT",
+   "jetzt": "KEIN BRUCH",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "ERHOLUNG FÜHRT WEITER"
+  },
+  {
+   "wort": 54,
+   "typ": "level",
+   "pill": "F23,6 VERLOREN",
+   "wert": "3,255 $",
+   "jetzt": "JETZT 3,10 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "WIEDER DARUNTER"
+  },
+  {
+   "wort": 69,
+   "typ": "level",
+   "pill": "DIE MARKE",
+   "wert": "2,574 $",
+   "jetzt": "JETZT 3,10 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "LETZTES TIEF −1 %"
+  },
+  {
+   "wort": 78,
+   "typ": "ziele",
+   "pill": "UNTER 2,574 $",
+   "richtung": "runter",
+   "ziele": [
+    2.494,
+    2.195
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 84,
+   "typ": "vs",
+   "frage": "2,574 $",
+   "a": "HÄLT: ERHOLUNG",
+   "b": "FÄLLT: NEUE TIEFS"
+  },
+  {
+   "wort": 91,
+   "typ": "level",
+   "pill": "ENTWARNUNG ERST",
+   "wert": "3,255 $",
+   "jetzt": "SCHLUSS DARÜBER",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "ERHOLUNG BESTÄTIGT"
+  },
+  {
+   "wort": 105,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 112,
+   "typ": "final",
+   "z1": "HÄLT DIE ERHOLUNG?",
+   "z2": "2,574 $ ODER NEUES TIEF?",
+   "pills": [
+    "1 · SIE HÄLT",
+    "2 · NEUER RUTSCH"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
