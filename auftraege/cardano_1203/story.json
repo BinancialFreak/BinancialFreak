@@ -1,0 +1,103 @@
+{
+ "nachlauf": 1.4,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Cardano",
+   "symbol": "A",
+   "farbe": "blau",
+   "sub": "-48 % VOM HOCH",
+   "sub_size": 62,
+   "p0": 0.271,
+   "p1": 0.1408,
+   "nk": 2
+  },
+  {
+   "wort": 8,
+   "typ": "warn",
+   "z1": "JETZT NUR",
+   "z2": "0,14 $"
+  },
+  {
+   "wort": 20,
+   "typ": "bigpct",
+   "wert": -4.9,
+   "pill": "24 STUNDEN",
+   "label": "LETZTER TAG"
+  },
+  {
+   "wort": 30,
+   "typ": "rsi",
+   "wert": 38
+  },
+  {
+   "wort": 45,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-48 % VOM HOCH",
+   "hoch": "0,27 $",
+   "jetzt": "0,14 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV"
+   ],
+   "farbe": "blau"
+  },
+  {
+   "wort": 52,
+   "typ": "level",
+   "pill": "SEIT LETZTER ANALYSE",
+   "wert": "KAUM VERÄNDERT",
+   "jetzt": "WEITER IM PLAN",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "ERHOLUNG FÜHRT"
+  },
+  {
+   "wort": 62,
+   "typ": "level",
+   "pill": "DIE MARKE",
+   "wert": "0,134 $",
+   "jetzt": "JETZT 0,14 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "LETZTES TIEF (-1 %)"
+  },
+  {
+   "wort": 77,
+   "typ": "vs",
+   "frage": "0,134 $",
+   "a": "HÄLT: ERHOLUNG",
+   "b": "FÄLLT: FORTSETZUNG"
+  },
+  {
+   "wort": 84,
+   "typ": "level",
+   "pill": "ENTWARNUNG ERST",
+   "wert": "0,17 $",
+   "jetzt": "SCHLUSS DARÜBER",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "+23 % ENTFERNT"
+  },
+  {
+   "wort": 97,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 104,
+   "typ": "final",
+   "z1": "WAS KOMMT ZUERST?",
+   "z2": "0,17 $ ODER 0,13 $?",
+   "pills": [
+    "1 · ENTWARNUNG",
+    "2 · FORTSETZUNG"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
