@@ -1,0 +1,19 @@
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "codec_name": "aac"
+    }
+  ],
+  "format": {
+    "duration": "29.823000",
+    "size": "1782091"
+  },
+  "woerter_stimme": 81,
+  "woerter_text": 81
+}
