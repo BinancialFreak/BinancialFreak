@@ -2,8 +2,9 @@
 import asyncio, json, os, subprocess, sys
 import edge_tts
 
-STIMMEN = {"brian": "en-US-BrianMultilingualNeural", "remy": "fr-FR-RemyMultilingualNeural",
-           "ava": "en-US-AvaMultilingualNeural", "vivienne": "fr-FR-VivienneMultilingualNeural"}
+# Keine franzoesischen Stimmen (Nutzer, 03.12.2026): remy und vivienne sind nur noch Aliase.
+STIMMEN = {"brian": "en-US-BrianMultilingualNeural", "remy": "en-US-BrianMultilingualNeural",
+           "ava": "en-US-AvaMultilingualNeural", "vivienne": "en-US-AvaMultilingualNeural"}
 
 async def sprechen(text, stimme, mp3):
     woerter = []
