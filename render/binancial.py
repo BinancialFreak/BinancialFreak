@@ -335,7 +335,7 @@ def sc_hook(f, t, d, sp, ctx):
         x = eo(prog(t, 0.7, min(2.2, d * 0.7)))
         v = lerp(sp["p0"], sp["p1"], x)
         nk = sp.get("nk", 0)
-        txt = fmt_zahl(v, nk) + " $"
+        txt = fmt_zahl(v, nk) + " " + sp.get("einheit", "$")
         a = eo(prog(t, 0.6, 0.3))
         down = sp["p1"] < sp["p0"]
         c = RED if down else GRN
