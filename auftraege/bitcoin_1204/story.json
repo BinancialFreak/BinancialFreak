@@ -1,0 +1,103 @@
+{
+ "nachlauf": 1.4,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "-40 % VOM HOCH",
+   "sub_size": 62,
+   "p0": 86550,
+   "p1": 51680,
+   "nk": 0
+  },
+  {
+   "wort": 9,
+   "typ": "warn",
+   "z1": "JETZT NUR",
+   "z2": "51.680 $"
+  },
+  {
+   "wort": 20,
+   "typ": "bigpct",
+   "wert": -9.2,
+   "pill": "24 STUNDEN",
+   "label": "LETZTER TAG"
+  },
+  {
+   "wort": 29,
+   "typ": "rsi",
+   "wert": 24
+  },
+  {
+   "wort": 45,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-40 % VOM HOCH",
+   "hoch": "86.550 $",
+   "jetzt": "51.680 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV"
+   ],
+   "farbe": "orange"
+  },
+  {
+   "wort": 59,
+   "typ": "level",
+   "pill": "SEIT LETZTER ANALYSE",
+   "wert": "DEUTLICH VERSCHÄRFT",
+   "jetzt": "FORTSETZUNG FÜHRT",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "FORTSETZUNG FÜHRT"
+  },
+  {
+   "wort": 76,
+   "typ": "level",
+   "pill": "DIE MARKE",
+   "wert": "51.563 $",
+   "jetzt": "JETZT 51.680 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "ERSTES ZIEL E1"
+  },
+  {
+   "wort": 85,
+   "typ": "vs",
+   "frage": "51.563 $",
+   "a": "HÄLT: PAUSE",
+   "b": "FÄLLT: E2 48.978 $"
+  },
+  {
+   "wort": 95,
+   "typ": "level",
+   "pill": "ENTWARNUNG ERST",
+   "wert": "62.536 $",
+   "jetzt": "SCHLUSS DARÜBER",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "+21 % ENTFERNT"
+  },
+  {
+   "wort": 102,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 109,
+   "typ": "final",
+   "z1": "WAS KOMMT ZUERST?",
+   "z2": "51.563 $ ODER 48.978 $?",
+   "pills": [
+    "1 · PAUSE",
+    "2 · FORTSETZUNG"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
