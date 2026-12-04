@@ -699,7 +699,31 @@ def sc_bild(f, t, d, sp, ctx):
         f.text(m["text"], links + 20, y + m.get("dy", -30), 36, c, "Black", glow=8, a=a, anchor="l")
 
 
-SZENEN = {"bild": sc_bild, "hook": sc_hook, "mascot": sc_mascot, "save": sc_save, "bigpct": sc_bigpct, "line": sc_line,
+def sc_domino(f, t, d, sp, ctx):
+    """Szenario-Kette: Marken erscheinen nacheinander wie Dominosteine, mit Stoß-Effekt."""
+    col = GRN if sp.get("richtung", "runter") == "hoch" else RED
+    f.pill(sp.get("pill", "DOMINO-SZENARIO"), 540, 300, col, 30, a=eo(prog(t, 0, 0.3)))
+    stufen = sp["stufen"]
+    n = len(stufen)
+    schritt = min(1.1, max(0.35, (d - 0.8) / max(1, n)))
+    for i, st in enumerate(stufen):
+        j = n - 1 - i if col == GRN else i
+        t0 = 0.15 + schritt * i
+        a = eo(prog(t, t0, 0.22))
+        if a <= 0:
+            continue
+        y = 470 + j * 210
+        stoss = math.sin((t - t0) * 40) * 18 * max(0.0, 1 - (t - t0) / 0.45)
+        x0, x1 = 160 + j * 30 + stoss, 860 + j * 30 + stoss
+        letzte = i == n - 1
+        L = f.lay((x0 - 20, y - 90, x1 + 20, y + 90), 30)
+        L.rr(x0, y - 78, x1, y + 78, 24, fill=DARK, outline=col, w=7 if letzte else 3)
+        L.done(glow=18 if letzte else 8, alpha=a)
+        f.text(st["preis"], (x0 + x1) / 2, y - 18, 74, WHT, "Black", glow=10, a=a, sc=1.12 - 0.12 * a)
+        f.text(st["text"], (x0 + x1) / 2, y + 45, 28, col, "ExtraBold", sp=1.5, a=a)
+
+
+SZENEN = {"domino": sc_domino, "bild": sc_bild, "hook": sc_hook, "mascot": sc_mascot, "save": sc_save, "bigpct": sc_bigpct, "line": sc_line,
           "rsi": sc_rsi, "elliott": sc_elliott, "szenario": sc_szenario, "ziele": sc_ziele, "level": sc_level,
           "zone": sc_zone, "marken": sc_marken, "warn": sc_warn, "vs": sc_vs, "final": sc_final}
 
