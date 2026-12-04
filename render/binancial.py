@@ -666,7 +666,40 @@ def sc_final(f, t, d, sp, ctx):
         f.text(sp["stempel"], 540, 1065, 34, RED, "ExtraBold", sp=1.5, a=a)
 
 
-SZENEN = {"hook": sc_hook, "mascot": sc_mascot, "save": sc_save, "bigpct": sc_bigpct, "line": sc_line,
+_B = {}
+
+
+def sc_bild(f, t, d, sp, ctx):
+    """Chart-Ausschnitt (Bilddatei) mit hervorgehobenen Marken; Marken-y in Pixeln des Originalbilds."""
+    x0, y0, x1, y1 = sp.get("ausschnitt") or (0, 0) + Image.open(sp["datei"]).size
+    hoehe = min(930.0, 960.0 * (y1 - y0) / (x1 - x0))
+    k = hoehe / (y1 - y0)
+    breite = (x1 - x0) * k
+    key = (sp["datei"], x0, y0, x1, y1)
+    if key not in _B:
+        im = Image.open(sp["datei"]).convert("RGBA").crop((x0, y0, x1, y1))
+        _B[key] = im.resize((int(breite * S), int(hoehe * S)), Image.LANCZOS)
+    im = _B[key]
+    f.pill(sp.get("pill", "TAGESCHART · TRADINGVIEW"), 540, 255, CY, 26, a=eo(prog(t, 0, 0.3)))
+    links, oben = 540 - breite / 2, 300
+    f.spr((im, im.width / 2, im.height / 2), 540, oben + hoehe / 2, a=eo(prog(t, 0, 0.35)))
+    if sp.get("zone"):
+        za, zb = (oben + (v - y0) * k for v in sp["zone"]["y"])
+        L = f.lay((links, za, links + breite, zb), 20)
+        L.rr(links, za, links + breite, zb, 4, fill=ORG, a=75)
+        L.done(alpha=eo(prog(t, 0.5, 0.4)))
+        f.text(sp["zone"]["text"], links + 20, (za + zb) / 2, 36, YEL, "Black", glow=8, a=eo(prog(t, 0.8, 0.3)), anchor="l")
+    for i, m in enumerate(sp.get("marken", [])):
+        y = oben + (m["y"] - y0) * k
+        c = farbe(m.get("farbe", "gelb"))
+        a = eo(prog(t, 0.6 + 0.4 * i, 0.3))
+        L = f.lay((links, y - 4, links + breite, y + 4), 20)
+        L.dash((links, y), (links + breite - 80, y), c, 5)
+        L.done(glow=8, alpha=a)
+        f.text(m["text"], links + 20, y + m.get("dy", -30), 36, c, "Black", glow=8, a=a, anchor="l")
+
+
+SZENEN = {"bild": sc_bild, "hook": sc_hook, "mascot": sc_mascot, "save": sc_save, "bigpct": sc_bigpct, "line": sc_line,
           "rsi": sc_rsi, "elliott": sc_elliott, "szenario": sc_szenario, "ziele": sc_ziele, "level": sc_level,
           "zone": sc_zone, "marken": sc_marken, "warn": sc_warn, "vs": sc_vs, "final": sc_final}
 
