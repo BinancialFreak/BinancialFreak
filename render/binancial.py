@@ -883,7 +883,9 @@ def frame_bei(t_abs):
     d = (starts[idx + 1][0] if idx + 1 < len(starts) else G["dauer"]) - s0
     f = F(G["bg"])
     header(f, t_abs)
-    SZENEN[sp["typ"]](f, t_abs - s0, d, sp, G["ctx"])
+    # Erste Szene = Cover: ab dem allerersten Bild fertig aufgebaut (TikTok nimmt Bild 0 als Vorschau)
+    vorlauf = 3.0 if idx == 0 else 0.0
+    SZENEN[sp["typ"]](f, t_abs - s0 + vorlauf, d + vorlauf, sp, G["ctx"])
     caption(f, t_abs, G["ch"])
     return f.im
 
