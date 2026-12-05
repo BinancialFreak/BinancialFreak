@@ -1,0 +1,12 @@
+{"nachlauf": 1.4, "szenen": [
+ {"wort": 0, "typ": "hook", "name": "Hyperliquid", "symbol": "H", "farbe": "gruen", "sub": "NUR -3 % IM CRASH", "sub_farbe": "gruen", "sub_size": 56, "p0": 64.07, "p1": 59.48, "nk": 2, "einheit": "$"},
+ {"wort": 11, "typ": "bigpct", "wert": -3.0, "pill": "05.12. · HEUTE", "pill_farbe": "gruen", "farbe": "gruen", "label": "TROTZ CRASH"},
+ {"wort": 21, "typ": "rsi", "wert": 39},
+ {"wort": 38, "typ": "line", "titel": "90 TAGE", "pill": "UNTER DEM SCHNITT", "farbe": "rot"},
+ {"wort": 48, "typ": "mascot", "z1": "GERICHTSSTREIT", "z2": "CME GEGEN CFTC", "size2": 66},
+ {"wort": 64, "typ": "warn", "z1": "PERPETUALS-EINSTUFUNG", "z2": "NOCH UMSTRITTEN", "z3": "GENAU HYPERLIQUIDS PRODUKT"},
+ {"wort": 74, "typ": "warn", "z1": "STOPP-ANTRAG VON CME", "z2": "BEREITS ABGELEHNT", "z3": "URTEIL STEHT NOCH AUS"},
+ {"wort": 102, "typ": "level", "pill": "DIE MARKE", "wert": "63 $", "jetzt": "JETZT 59,48 $", "farbe": "gelb", "richtung": "hoch", "text": "SCHWÄCHE GESTOPPT"},
+ {"wort": 114, "typ": "save", "z1": "HILFREICH? LIKE!", "z2": "KEINE ANLAGEBERATUNG"},
+ {"wort": 121, "typ": "final", "z1": "HÄLT SICH HYPERLIQUID?", "z2": "ODER ZIEHT DER CRASH MIT?", "pills": ["1 · STÄRKE HÄLT", "2 · CRASH ZIEHT MIT"], "stempel": "MEINE EINSCHÄTZUNG"}
+]}

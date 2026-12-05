@@ -1,0 +1,13 @@
+{"nachlauf": 1.4, "szenen": [
+ {"wort": 0, "typ": "hook", "name": "Algorand", "symbol": "A", "farbe": "cyan", "sub": "+7 % TROTZ CRASH", "sub_farbe": "gruen", "sub_size": 56, "p0": 0.0767, "p1": 0.1041, "nk": 4, "einheit": "$"},
+ {"wort": 8, "typ": "warn", "z1": "ANGST VOR", "z2": "QUANTENCOMPUTERN", "z3": "LAUT ANALYSTEN"},
+ {"wort": 16, "typ": "mascot", "z1": "BINANCE SCHÜTZT", "z2": "RESERVEN VOR QUANTEN-RISIKO", "size2": 58},
+ {"wort": 32, "typ": "bigpct", "wert": 7.0, "pill": "05.12. · HEUTE", "pill_farbe": "gruen", "farbe": "gruen", "label": "TROTZ CRASH"},
+ {"wort": 44, "typ": "rsi", "wert": 73},
+ {"wort": 53, "typ": "line", "titel": "90 TAGE", "pill": "+36 % / 7 TAGE", "pill_farbe": "gruen", "farbe": "gruen"},
+ {"wort": 69, "typ": "mascot", "z1": "QUANTENSICHERES", "z2": "NETZWERK", "size2": 72},
+ {"wort": 80, "typ": "warn", "z1": "NEUE INSTITUTIONELLE", "z2": "ZAHLUNGSPARTNER", "z3": "AN BORD"},
+ {"wort": 85, "typ": "level", "pill": "DIE MARKE", "wert": "0,10 $", "jetzt": "JETZT 0,1041 $", "farbe": "gelb", "richtung": "runter", "text": "AUSBRUCH GESCHEITERT?"},
+ {"wort": 104, "typ": "save", "z1": "HILFREICH? LIKE!", "z2": "KEINE ANLAGEBERATUNG"},
+ {"wort": 111, "typ": "final", "z1": "NEUE ERZÄHLUNG?", "z2": "ODER NUR AUSREISSER?", "pills": ["1 · NEUE STORY", "2 · NUR HYPE"], "stempel": "MEINE EINSCHÄTZUNG"}
+]}
