@@ -40,11 +40,19 @@ def bauen(ordner):
     json.dump({"woerter": woerter}, open(wj, "w", encoding="utf-8"), ensure_ascii=False)
     subprocess.run([sys.executable, "render/binancial.py", "--story", p("story.json"), "--daten", p("daten.json"),
                     "--woerter", wj, "--text", p("text.txt"), "--stimme", mp3,
-                    "--speed", str(auftrag.get("speed", 1.25)), "--aus", aus], check=True)
+                    "--speed", str(auftrag.get("speed", 1.25)), "--aus", aus,
+                    "--musik", str(auftrag.get("musik", 0.30)), "--sfx", str(auftrag.get("sfx", 0.55))]
+                   + (["--ohne-kamera"] if auftrag.get("version") == "v1" else []), check=True)
     info = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries",
            "format=duration,size:stream=codec_name,width,height", "-of", "json", aus]))
     info["woerter_stimme"], info["woerter_text"] = len(woerter), len(text.split())
     json.dump(info, open(f"ausgabe/{name}.info.json", "w"), indent=2)
+    # Wortzeiten sichern (für Qualitätskontrolle und spätere Szenenanalyse) und QC ausführen
+    json.dump({"woerter": woerter}, open(f"ausgabe/{name}.woerter.json", "w", encoding="utf-8"), ensure_ascii=False)
+    try:
+        subprocess.run([sys.executable, "render/qualitaet.py", ordner, aus, f"ausgabe/{name}.woerter.json"], check=True)
+    except Exception as e:
+        print("Qualitätskontrolle fehlgeschlagen:", repr(e))
 
 if __name__ == "__main__":
     for o in sys.argv[1:]:

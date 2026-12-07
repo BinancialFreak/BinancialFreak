@@ -1,0 +1,1469 @@
+{
+ "stand": "2026-12-07T22:57+00:00",
+ "regeln": [
+  "Regeln (config/optimization_rules.json -> performance_index):",
+  "- Vergleich nur bei gleicher Messmarke (6/12/24 h bzw. 'historisch').",
+  "- Vergleichsgruppe = Median der bis zu 10 vorherigen vergleichbaren, organischen Videos (= 100 Punkte).",
+  "- Fehlende Kennzahlen zählen nicht als 0: Gewichte werden auf vorhandene Kennzahlen umverteilt",
+  "  und die Abdeckung ausgewiesen (< 60 % => 'eingeschraenkt').",
+  "- Glättung gegen Median 0 und kleine Zahlen: Verhältnis = (x + e) / (median + e), gedeckelt auf 0..3.",
+  "- Bezahlt vermutete Videos und Videos < 50 Aufrufe fließen nicht in Vergleichsgruppen/Bestenlisten ein."
+ ],
+ "marken": {
+  "historisch": {
+   "anzahl_videos": 47,
+   "anzahl_organisch": 44,
+   "median_aufrufe_letzte10": 330.5,
+   "median_aufrufe_letzte30": 377.0,
+   "median_like_rate_letzte10": 0.98,
+   "kategorien": {
+    "bestes_gesamtvideo": [
+     {
+      "video_id": "7708091582880206102",
+      "thema": "Solana",
+      "datum": "2026-11-14",
+      "wert": 188.1
+     },
+     {
+      "video_id": "7707341803170680086",
+      "thema": "Nvidia",
+      "datum": "2026-11-12",
+      "wert": 182.8
+     },
+     {
+      "video_id": "7708816248619994390",
+      "thema": "Anthropic IPO",
+      "datum": "2026-11-16",
+      "wert": 168.3
+     }
+    ],
+    "meiste_organische_aufrufe": [
+     {
+      "video_id": "7708073916152941846",
+      "thema": "XRP",
+      "datum": "2026-11-14",
+      "wert": 1424
+     },
+     {
+      "video_id": "7708091582880206102",
+      "thema": "Solana",
+      "datum": "2026-11-14",
+      "wert": 981
+     },
+     {
+      "video_id": "7707332451487599894",
+      "thema": "Cardano",
+      "datum": "2026-11-12",
+      "wert": 944
+     }
+    ],
+    "hoechste_like_rate": [
+     {
+      "video_id": "7711041340942945558",
+      "thema": "Solana Altcoin-Dominanz",
+      "datum": "2026-11-22",
+      "wert": 6.76
+     },
+     {
+      "video_id": "7710317397898464534",
+      "thema": "Anthropic",
+      "datum": "2026-11-20",
+      "wert": 2.99
+     },
+     {
+      "video_id": "7707407437975817494",
+      "thema": "Bitcoin",
+      "datum": "2026-11-12",
+      "wert": 2.89
+     }
+    ],
+    "hoechste_kommentar_rate": [
+     {
+      "video_id": "7715742318749289767",
+      "thema": "Solana",
+      "datum": "2026-12-05",
+      "wert": 8.09
+     },
+     {
+      "video_id": "7715796496486092054",
+      "thema": "Algorand (Watchlist)",
+      "datum": "2026-12-05",
+      "wert": 4.41
+     },
+     {
+      "video_id": "7708091582880206102",
+      "thema": "Solana",
+      "datum": "2026-11-14",
+      "wert": 4.08
+     }
+    ],
+    "hoechste_share_rate": [
+     {
+      "video_id": "7712155008229281063",
+      "thema": "Bitcoin",
+      "datum": "2026-11-25",
+      "wert": 4.2
+     },
+     {
+      "video_id": "7707418523659668758",
+      "thema": "Nvidia",
+      "datum": "2026-11-12",
+      "wert": 3.6
+     },
+     {
+      "video_id": "7707341803170680086",
+      "thema": "Nvidia",
+      "datum": "2026-11-12",
+      "wert": 3.24
+     }
+    ],
+    "hoechste_follower_konversion": "nicht verfügbar (keine Follower je Video)",
+    "hoechste_zuschauerbindung": "nicht verfügbar (Metricool liefert keine Wiedergabedauer)",
+    "erfolgreichster_hook": "noch nicht messbar (keine 3-Sekunden-Absprungrate verfügbar)",
+    "hoechste_produktionsqualitaet": "noch keine bewerteten Videos"
+   },
+   "videos": [
+    {
+     "video_id": "7706658599916915990",
+     "thema": "Bitcoin",
+     "datum": "2026-11-10",
+     "laenge_s": 77,
+     "organisch": true,
+     "flags": [],
+     "performance_index": null,
+     "gewichts_abdeckung_pct": 0,
+     "fehlende_kennzahlen": [
+      "aufrufe",
+      "bindung",
+      "follower_rate",
+      "like_rate",
+      "kommentar_rate",
+      "share_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 902,
+      "like_rate": 1.33,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.33,
+      "aufrufe_pro_h": 1.39
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7706961481853570326",
+     "thema": "Bitcoin",
+     "datum": "2026-11-11",
+     "laenge_s": 68,
+     "organisch": true,
+     "flags": [],
+     "performance_index": null,
+     "gewichts_abdeckung_pct": 0,
+     "fehlende_kennzahlen": [
+      "aufrufe",
+      "bindung",
+      "follower_rate",
+      "like_rate",
+      "kommentar_rate",
+      "share_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 249,
+      "like_rate": 2.41,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.41,
+      "aufrufe_pro_h": 0.395
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7707332451487599894",
+     "thema": "Cardano",
+     "datum": "2026-11-12",
+     "laenge_s": 80,
+     "organisch": true,
+     "flags": [],
+     "performance_index": null,
+     "gewichts_abdeckung_pct": 0,
+     "fehlende_kennzahlen": [
+      "aufrufe",
+      "bindung",
+      "follower_rate",
+      "like_rate",
+      "kommentar_rate",
+      "share_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 944,
+      "like_rate": 1.377,
+      "kommentar_rate": 1.059,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.483,
+      "aufrufe_pro_h": 1.559
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7707341803170680086",
+     "thema": "Nvidia",
+     "datum": "2026-11-12",
+     "laenge_s": 62,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 182.8,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 927,
+      "like_rate": 1.51,
+      "kommentar_rate": 1.079,
+      "share_rate": 3.236,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.942,
+      "aufrufe_pro_h": 1.532
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7707407437975817494",
+     "thema": "Bitcoin",
+     "datum": "2026-11-12",
+     "laenge_s": 76,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 97.7,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 691,
+      "like_rate": 2.894,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.894,
+      "aufrufe_pro_h": 1.15
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7707418523659668758",
+     "thema": "Nvidia",
+     "datum": "2026-11-12",
+     "laenge_s": 63,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 148.8,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 834,
+      "like_rate": 2.518,
+      "kommentar_rate": 0.0,
+      "share_rate": 3.597,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.878,
+      "aufrufe_pro_h": 1.39
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7707679627094936854",
+     "thema": "Anthropic IPO",
+     "datum": "2026-11-13",
+     "laenge_s": 59,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 83.3,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 767,
+      "like_rate": 0.652,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.652,
+      "aufrufe_pro_h": 1.315
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7707695593539390742",
+     "thema": "Bitcoin (Referenz bitcoin_2026-11-13)",
+     "datum": "2026-11-13",
+     "laenge_s": 86,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 102.6,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 685,
+      "like_rate": 2.336,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.336,
+      "aufrufe_pro_h": 1.177
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7708064744472710422",
+     "thema": "Ethereum",
+     "datum": "2026-11-14",
+     "laenge_s": 90,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 143.0,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 734,
+      "like_rate": 2.589,
+      "kommentar_rate": 1.362,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.725,
+      "aufrufe_pro_h": 1.315
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7708073916152941846",
+     "thema": "XRP",
+     "datum": "2026-11-14",
+     "laenge_s": 70,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 153.5,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 1424,
+      "like_rate": 1.264,
+      "kommentar_rate": 0.702,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.334,
+      "aufrufe_pro_h": 2.554
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7708091582880206102",
+     "thema": "Solana",
+     "datum": "2026-11-14",
+     "laenge_s": 54,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 188.1,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 981,
+      "like_rate": 1.835,
+      "kommentar_rate": 4.077,
+      "share_rate": 3.058,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.548,
+      "aufrufe_pro_h": 1.763
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7708321949117631747",
+     "thema": "Krypto-Crash",
+     "datum": "2026-11-15",
+     "laenge_s": 64,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 131.6,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 858,
+      "like_rate": 1.748,
+      "kommentar_rate": 0.0,
+      "share_rate": 1.166,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.865,
+      "aufrufe_pro_h": 1.584
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7708692807489228054",
+     "thema": "Take-Two/GTA6",
+     "datum": "2026-11-16",
+     "laenge_s": 56,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 84.4,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 808,
+      "like_rate": 1.238,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.238,
+      "aufrufe_pro_h": 1.561
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7708816248619994390",
+     "thema": "Anthropic IPO",
+     "datum": "2026-11-16",
+     "laenge_s": 51,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 168.3,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 721,
+      "like_rate": 1.11,
+      "kommentar_rate": 1.387,
+      "share_rate": 1.387,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.387,
+      "aufrufe_pro_h": 1.415
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7709065768096238870",
+     "thema": "Nike",
+     "datum": "2026-11-17",
+     "laenge_s": 58,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 93.3,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 783,
+      "like_rate": 1.149,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.149,
+      "aufrufe_pro_h": 1.587
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7709187266526170390",
+     "thema": "XRP",
+     "datum": "2026-11-17",
+     "laenge_s": 43,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 143.3,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 740,
+      "like_rate": 2.027,
+      "kommentar_rate": 0.0,
+      "share_rate": 1.351,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.162,
+      "aufrufe_pro_h": 1.524
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7709557442912324886",
+     "thema": "NEAR",
+     "datum": "2026-11-18",
+     "laenge_s": 59,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 94.4,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 728,
+      "like_rate": 1.236,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.236,
+      "aufrufe_pro_h": 1.577
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7709619187475418390",
+     "thema": "Anthropic IPO",
+     "datum": "2026-11-18",
+     "laenge_s": 59,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 85.6,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 695,
+      "like_rate": 0.576,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.576,
+      "aufrufe_pro_h": 1.518
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7709621421990923523",
+     "thema": "Take-Two/GTA6",
+     "datum": "2026-11-18",
+     "laenge_s": 60,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 113.4,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 754,
+      "like_rate": 2.255,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.255,
+      "aufrufe_pro_h": 1.648
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7709621611917348118",
+     "thema": "Anthropic/Claude",
+     "datum": "2026-11-18",
+     "laenge_s": 50,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 95.6,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 722,
+      "like_rate": 1.108,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.108,
+      "aufrufe_pro_h": 1.578
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7709933091783036182",
+     "thema": "Cardano",
+     "datum": "2026-11-19",
+     "laenge_s": 48,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 92.4,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 755,
+      "like_rate": 0.662,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.662,
+      "aufrufe_pro_h": 1.726
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7710317397898464534",
+     "thema": "Anthropic",
+     "datum": "2026-11-20",
+     "laenge_s": 47,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 127.0,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 769,
+      "like_rate": 2.991,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.991,
+      "aufrufe_pro_h": 1.864
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7710317623409593603",
+     "thema": "Take-Two/GTA6",
+     "datum": "2026-11-20",
+     "laenge_s": 46,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 100.3,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 750,
+      "like_rate": 1.2,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.2,
+      "aufrufe_pro_h": 1.818
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7710639641862409494",
+     "thema": "Xpeng/China",
+     "datum": "2026-11-21",
+     "laenge_s": 47,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 97.7,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 776,
+      "like_rate": 0.902,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.902,
+      "aufrufe_pro_h": 1.981
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7710669702539889942",
+     "thema": "Ethereum",
+     "datum": "2026-11-21",
+     "laenge_s": 45,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 94.2,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 744,
+      "like_rate": 0.806,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.806,
+      "aufrufe_pro_h": 1.909
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7710670015359388950",
+     "thema": "SpaceX",
+     "datum": "2026-11-21",
+     "laenge_s": 43,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 90.0,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 672,
+      "like_rate": 0.744,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.744,
+      "aufrufe_pro_h": 1.724
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7710932974467861782",
+     "thema": "Krypto-Wochenblick",
+     "datum": "2026-11-22",
+     "laenge_s": 49,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 101.5,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 215,
+      "like_rate": 2.791,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.791,
+      "aufrufe_pro_h": 0.577
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7711041340942945558",
+     "thema": "Solana Altcoin-Dominanz",
+     "datum": "2026-11-22",
+     "laenge_s": 39,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 155.4,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 281,
+      "like_rate": 6.762,
+      "kommentar_rate": 3.559,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 7.117,
+      "aufrufe_pro_h": 0.768
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7711041568483904770",
+     "thema": "SpaceX",
+     "datum": "2026-11-22",
+     "laenge_s": 50,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 92.6,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 245,
+      "like_rate": 2.449,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.449,
+      "aufrufe_pro_h": 0.67
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7711412901050912022",
+     "thema": "Solana",
+     "datum": "2026-11-23",
+     "laenge_s": 48,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 96.9,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 211,
+      "like_rate": 2.844,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.844,
+      "aufrufe_pro_h": 0.618
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7712155008229281063",
+     "thema": "Bitcoin",
+     "datum": "2026-11-25",
+     "laenge_s": 39,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 104.1,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 238,
+      "like_rate": 0.84,
+      "kommentar_rate": 0.0,
+      "share_rate": 4.202,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.261,
+      "aufrufe_pro_h": 0.81
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7713298344054934787",
+     "thema": "Solana",
+     "datum": "2026-11-28",
+     "laenge_s": 41,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 88.0,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 335,
+      "like_rate": 1.791,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.791,
+      "aufrufe_pro_h": 1.525
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7714259637914094870",
+     "thema": "Solana",
+     "datum": "2026-12-01",
+     "laenge_s": 48,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 114.4,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 346,
+      "like_rate": 2.312,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.312,
+      "aufrufe_pro_h": 2.197
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7714383060501859606",
+     "thema": "XRP",
+     "datum": "2026-12-01",
+     "laenge_s": 46,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 101.2,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 294,
+      "like_rate": 2.381,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.381,
+      "aufrufe_pro_h": 1.965
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7714754200109878550",
+     "thema": "NEAR",
+     "datum": "2026-12-02",
+     "laenge_s": 37,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 94.9,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 312,
+      "like_rate": 1.282,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.282,
+      "aufrufe_pro_h": 2.484
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715002283225795843",
+     "thema": "Cardano",
+     "datum": "2026-12-03",
+     "laenge_s": 43,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 100.6,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 383,
+      "like_rate": 0.783,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.783,
+      "aufrufe_pro_h": 3.498
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715065446365400353",
+     "thema": "Bitcoin (gefragt)",
+     "datum": "2026-12-03",
+     "laenge_s": 47,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 98.7,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 325,
+      "like_rate": 1.538,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.538,
+      "aufrufe_pro_h": 3.083
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715066492697496865",
+     "thema": "Ethereum (gefragt)",
+     "datum": "2026-12-03",
+     "laenge_s": 15,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 77.6,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 270,
+      "like_rate": 0.0,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.0,
+      "aufrufe_pro_h": 2.562
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715066787649375521",
+     "thema": "XRP (gefragt)",
+     "datum": "2026-12-03",
+     "laenge_s": 44,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 106.0,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 431,
+      "like_rate": 0.696,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.696,
+      "aufrufe_pro_h": 4.093
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715123365387734311",
+     "thema": "Nvidia",
+     "datum": "2026-12-03",
+     "laenge_s": 41,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 110.3,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 428,
+      "like_rate": 1.168,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.168,
+      "aufrufe_pro_h": 4.208
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715125084368801063",
+     "thema": "unbekannt (ohne Caption)",
+     "datum": "2026-12-03",
+     "laenge_s": 44,
+     "organisch": false,
+     "flags": [
+      "zu_wenig_aufrufe"
+     ],
+     "performance_index": 2.9,
+     "gewichts_abdeckung_pct": 20,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "like_rate",
+      "kommentar_rate",
+      "share_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 0,
+      "like_rate": null,
+      "kommentar_rate": null,
+      "share_rate": null,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": null,
+      "aufrufe_pro_h": 0.0
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715371974008081686",
+     "thema": "Bitcoin",
+     "datum": "2026-12-04",
+     "laenge_s": 51,
+     "organisch": false,
+     "flags": [
+      "boost_unklar",
+      "zu_wenig_aufrufe"
+     ],
+     "performance_index": 101.3,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 1,
+      "like_rate": 100.0,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 100.0,
+      "aufrufe_pro_h": 0.012
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715502566875991335",
+     "thema": "Nvidia",
+     "datum": "2026-12-04",
+     "laenge_s": 35,
+     "organisch": false,
+     "flags": [
+      "bezahlt_vermutet"
+     ],
+     "performance_index": 163.3,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 25445,
+      "like_rate": 0.035,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.035,
+      "aufrufe_pro_h": 329.598
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715502643363286305",
+     "thema": "Krypto/Bitcoin",
+     "datum": "2026-12-04",
+     "laenge_s": 40,
+     "organisch": true,
+     "flags": [
+      "boost_unklar"
+     ],
+     "performance_index": 116.9,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 336,
+      "like_rate": 2.381,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.381,
+      "aufrufe_pro_h": 4.352
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715742318749289767",
+     "thema": "Solana",
+     "datum": "2026-12-05",
+     "laenge_s": 32,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 153.4,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 371,
+      "like_rate": 2.156,
+      "kommentar_rate": 8.086,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 2.965,
+      "aufrufe_pro_h": 6.013
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715774483839094038",
+     "thema": "Hyperliquid (Watchlist)",
+     "datum": "2026-12-05",
+     "laenge_s": 49,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 83.7,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 271,
+      "like_rate": 0.738,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.738,
+      "aufrufe_pro_h": 4.547
+     },
+     "qualitaetsindex": null
+    },
+    {
+     "video_id": "7715796496486092054",
+     "thema": "Algorand (Watchlist)",
+     "datum": "2026-12-05",
+     "laenge_s": 40,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 116.8,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 227,
+      "like_rate": 0.441,
+      "kommentar_rate": 4.405,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.881,
+      "aufrufe_pro_h": 3.9
+     },
+     "qualitaetsindex": null
+    }
+   ]
+  }
+ }
+}

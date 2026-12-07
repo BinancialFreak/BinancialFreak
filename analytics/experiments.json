@@ -1,0 +1,22 @@
+{"beschreibung": "Optimierungsexperimente (PDCA). Je Experiment höchstens 1-2 Faktoren. Ergebnisse nie überschreiben, nur ergänzen.",
+ "experimente": [
+  {"id": "E1", "status": "aktiv", "start": "2026-12-08",
+   "hypothese": "Längere, dichtere Videos (70-90 s, 16+ Szenen, Wechsel alle 3-5 s) erreichen mehr organische Aufrufe und bessere Bindung als 32-51 s.",
+   "beleg_vorher": "Historisch: >= 55 s Median 775 Aufrufe / 1,44 Likes je 100 (16 Videos) vs. < 55 s 359 / 1,24 (28). VERMUTUNG: überlagert vom zeitlichen Reichweitenrückgang seit 20.11.",
+   "veraenderung": ["Format v2: 70-90 s, ~190 Wörter, 16-20 Szenen", "Stimme Florian 1,25x statt Brian/Ava"],
+   "konstant": "Themenrotation, Uhrzeiten, Caption-Stil",
+   "erwartet": "Median Aufrufe 12 h >= 1,3x Median der letzten 10 (12h) und Wiedergabedauer/Länge >= 35 %",
+   "bewertung_nach": ">= 3 Videos mit 12h- und 24h-Messung", "ergebnis": null},
+  {"id": "E2", "status": "aktiv", "start": "2026-12-08",
+   "hypothese": "Renderer v2 (Kamera-Push-in, Whoosh/Impact-Sounds, Musik-Ducking, -14 LUFS, gelbe Zahlen-Untertitel) erhöht die Zuschauerbindung.",
+   "veraenderung": ["Renderer v2"], "erwartet": "höhere Wiedergabedauer/Länge; Qualitätsindex >= 80",
+   "hinweis": "Läuft gleichzeitig mit E1 (beides vom Nutzer gewünschter Standardwechsel) – Effekte nicht trennbar; Trennung später durch einzelne Rücktests (version v1 im auftrag.json).",
+   "bewertung_nach": ">= 3 Videos", "ergebnis": null}
+ ],
+ "warteschlange": [
+  {"id": "Q1", "faktor": "Hook-Typ", "test": "Frage-Hook ('Ist das der Boden?') vs. Zahlen-Hook ('Minus neunzehn Prozent!')"},
+  {"id": "Q2", "faktor": "Veröffentlichungszeit", "test": "Krypto-Tagesvideo 10:00 vs. 17:00 (17-18 Uhr lief historisch besser – Vermutung)"},
+  {"id": "Q3", "faktor": "Stimme", "test": "Florian vs. Conrad/Seraphina, sobald Nutzer eine Stimme bestätigt"},
+  {"id": "Q4", "faktor": "Cover", "test": "große Prozentzahl vs. Frage als Cover"},
+  {"id": "Q5", "faktor": "CTA-Position", "test": "Like-Aufforderung nach Aha-Detail (~30 %) vs. am Ende"}
+ ]}

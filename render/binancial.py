@@ -13,7 +13,7 @@ Aufruf:
   python binancial.py --story story.json --stimme x.mp3 --woerter x.json --daten d.json --aus out.mp4
   python binancial.py ... --still 3.5,10,20     (nur Standbilder zur Kontrolle)
 """
-import argparse, json, math, os, re, subprocess, sys, tempfile
+import argparse, json, math, os, re, subprocess, sys, tempfile  # Renderer v2 (08.12.2026)
 from multiprocessing import Pool
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -838,10 +838,11 @@ def caption(f, t, ch):
         return
     t0, txt = cur
     p = back(prog(t, t0, 0.18))
-    size = 62
-    while tbreite(txt, size, "Black") > 900 and size > 36:
+    size = 64
+    while tbreite(txt, size, "Black") > 820 and size > 36:
         size -= 4
-    f.text(txt, 540, 1330, size, CY, "Black", glow=12, a=clamp(p * 1.4), sc=0.9 + 0.1 * clamp(p))
+    wichtig = re.search(r"\d|%|PROZENT|TAUSEND|CRASH|REKORD|ACHTUNG|NIE|ALLE", txt.upper())
+    f.text(txt, 515, 1300, size, YEL if wichtig else CY, "Black", glow=12, a=clamp(p * 1.4), sc=0.9 + 0.1 * clamp(p))
 
 
 # ------------------------------------------------------------------ Kontext / Daten
@@ -870,6 +871,7 @@ def init(story, prices, speed, woerter):
     G["ch"] = chunks(woerter, speed) if woerter else []
     G["szenen"] = story["_szenen"]
     G["dauer"] = story["_dauer"]
+    G["kamera"] = story.get("_kamera", True)
 
 
 def frame_bei(t_abs):
@@ -882,12 +884,26 @@ def frame_bei(t_abs):
     s0, sp = starts[idx]
     d = (starts[idx + 1][0] if idx + 1 < len(starts) else G["dauer"]) - s0
     f = F(G["bg"])
-    header(f, t_abs)
     # Erste Szene = Cover: ab dem allerersten Bild fertig aufgebaut (TikTok nimmt Bild 0 als Vorschau)
     vorlauf = 3.0 if idx == 0 else 0.0
     SZENEN[sp["typ"]](f, t_abs - s0 + vorlauf, d + vorlauf, sp, G["ctx"])
+    if G.get("kamera", True) and idx > 0:
+        f.im = kamera(f.im, t_abs - s0, d, idx)
+    header(f, t_abs)
     caption(f, t_abs, G["ch"])
     return f.im
+
+
+def kamera(im, t, d, idx):
+    """v2: langsamer Push-in über die Szene + kurzer Punch beim Schnitt; Richtung wechselt je Szene."""
+    z = 1.0 + 0.035 * clamp(t / max(d, 0.1)) + 0.06 * (1 - eo(clamp(t / 0.28)))
+    if z <= 1.001:
+        return im
+    w, h = im.size
+    cw, chh = w / z, h / z
+    dx = (w - cw) * (0.35 if idx % 2 else 0.65)
+    dy = (h - chh) * 0.5
+    return im.crop((int(dx), int(dy), int(dx + cw), int(dy + chh))).resize((w, h), Image.BILINEAR)
 
 
 def render_range(args):
@@ -960,6 +976,41 @@ def pad_musik(dauer, pfad, bpm=100):
         w.writeframes((st * 32767).astype("<i2").tobytes())
 
 
+def sfx_spur(dauer, starts, pfad):
+    """v2: Whoosh bei jedem Szenenwechsel, tiefer Impact bei Enthüllungen (bigpct/warn/szenario/ziele/domino/final)."""
+    sr = 44100
+    n = int(dauer * sr) + sr
+    sig = np.zeros(n)
+    rng = np.random.default_rng(11)
+    L = int(0.32 * sr)
+    tw = np.arange(L) / sr
+    noise = rng.standard_normal(L)
+    # Bandpass-ähnlich: Differenz zweier gleitender Mittel, Hüllkurve an/ab
+    lp1 = np.convolve(noise, np.ones(3) / 3, "same")
+    lp2 = np.convolve(noise, np.ones(24) / 24, "same")
+    whoosh = (lp1 - lp2) * np.sin(np.pi * np.clip(tw / 0.32, 0, 1)) ** 2 * 0.35
+    Li = int(0.5 * sr)
+    ti = np.arange(Li) / sr
+    impact = (np.sin(2 * np.pi * (55 * ti + 60 * 0.05 * (1 - np.exp(-ti / 0.05)))) * np.exp(-ti / 0.16) * 0.7
+              + rng.standard_normal(Li) * np.exp(-ti / 0.02) * 0.15)
+    for i, (t0, sp) in enumerate(starts):
+        if i == 0:
+            continue
+        a = int(max(0, t0 - 0.18) * sr)
+        m = min(L, n - a)
+        sig[a:a + m] += whoosh[:m]
+        if sp.get("typ") in ("bigpct", "warn", "szenario", "ziele", "domino", "final"):
+            b = int(t0 * sr)
+            m = min(Li, n - b)
+            sig[b:b + m] += impact[:m]
+    sig = np.clip(sig[:int(dauer * sr)], -0.95, 0.95)
+    st = np.stack([sig, sig], 1)
+    import wave
+    with wave.open(pfad, "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((st * 32767).astype("<i2").tobytes())
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--story", required=True)
@@ -970,7 +1021,9 @@ def main():
     ap.add_argument("--speed", type=float, default=1.0)
     ap.add_argument("--aus", default="out.mp4")
     ap.add_argument("--still", help="Zeiten in s, kommagetrennt")
-    ap.add_argument("--musik", type=float, default=0.20, help="Lautstärke Musikbett (0 = aus)")
+    ap.add_argument("--musik", type=float, default=0.30, help="Lautstärke Musikbett vor Ducking (0 = aus)")
+    ap.add_argument("--sfx", type=float, default=0.55, help="Lautstärke Soundeffekte (0 = aus)")
+    ap.add_argument("--ohne-kamera", action="store_true", help="v1-Verhalten ohne Kamerabewegung")
     a = ap.parse_args()
 
     story = json.load(open(a.story, encoding="utf-8"))
@@ -994,6 +1047,7 @@ def main():
         starts.append((round(t0, 3), sp))
     ende = (woerter[-1]["t"] + woerter[-1]["d"]) / speed + story.get("nachlauf", 1.4)
     story["_szenen"], story["_dauer"] = starts, ende
+    story["_kamera"] = not a.ohne_kamera
     init(story, prices, speed, woerter)
 
     if a.still:
@@ -1023,10 +1077,14 @@ def main():
     if a.stimme:
         mus = os.path.join(tmp, "pad.wav")
         pad_musik(ende, mus)
-        cmd += ["-i", a.stimme, "-i", mus, "-filter_complex",
-                f"[1:a]atempo={speed},apad[v];[2:a]volume={a.musik}[m];[v][m]amix=inputs=2:duration=first:normalize=0,"
-                f"alimiter=limit=0.95[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-                "-t", f"{ende:.3f}", "-movflags", "+faststart", a.aus]
+        fx = os.path.join(tmp, "sfx.wav")
+        sfx_spur(ende, starts, fx)
+        cmd += ["-i", a.stimme, "-i", mus, "-i", fx, "-filter_complex",
+                f"[1:a]atempo={speed},aresample=44100,aformat=channel_layouts=stereo,apad,asplit=2[v][vk];"
+                f"[2:a]volume={a.musik}[m0];[m0][vk]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[m];"
+                f"[3:a]volume={a.sfx}[s];[v][m][s]amix=inputs=3:duration=first:normalize=0,"
+                f"loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.89[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", f"{ende:.3f}", "-movflags", "+faststart", a.aus]
     else:
         cmd += ["-c", "copy", a.aus]
     subprocess.run(cmd, check=True)

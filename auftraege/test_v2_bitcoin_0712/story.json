@@ -1,0 +1,234 @@
+{
+ "nachlauf": 1.6,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "+10 % IN 24H",
+   "sub_size": 56,
+   "sub_farbe": "gruen",
+   "p0": 43527,
+   "p1": 48226,
+   "nk": 0,
+   "einheit": "$"
+  },
+  {
+   "wort": 9,
+   "typ": "mascot",
+   "z1": "BODEN ODER",
+   "z2": "FALLE?"
+  },
+  {
+   "wort": 18,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 28,
+   "typ": "bigpct",
+   "wert": -19.7,
+   "farbe": "rot",
+   "pill": "48.226 $ JETZT",
+   "label": "1 WOCHE"
+  },
+  {
+   "wort": 47,
+   "typ": "vs",
+   "frage": "DER MARKT ZIEHT MIT",
+   "a": "ETH +7 % · XRP +7 %",
+   "b": "SOL +5 % · BTC +10 %"
+  },
+  {
+   "wort": 62,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "−44 % VOM HOCH",
+   "hoch": "86.583 $",
+   "jetzt": "48.226 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true
+  },
+  {
+   "wort": 79,
+   "typ": "rsi",
+   "wert": 31
+  },
+  {
+   "wort": 97,
+   "typ": "elliott",
+   "punkte": [
+    [
+     170,
+     470
+    ],
+    [
+     320,
+     700
+    ],
+    [
+     410,
+     590
+    ],
+    [
+     620,
+     900
+    ],
+    [
+     720,
+     790
+    ],
+    [
+     860,
+     1060
+    ]
+   ],
+   "labels": [
+    {
+     "text": "1",
+     "x": 320,
+     "y": 745,
+     "t": 0.8
+    },
+    {
+     "text": "2",
+     "x": 410,
+     "y": 545,
+     "t": 1.1
+    },
+    {
+     "text": "3",
+     "x": 620,
+     "y": 945,
+     "t": 1.4
+    },
+    {
+     "text": "4",
+     "x": 720,
+     "y": 745,
+     "t": 1.7
+    },
+    {
+     "text": "5",
+     "x": 860,
+     "y": 1105,
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "wort": 113,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 47,
+   "z1": "GEGEN-",
+   "z2": "BEWEGUNG",
+   "fuss": "BIS ZIEL 49.628 $"
+  },
+  {
+   "wort": 124,
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "richtung": "hoch",
+   "ziele": [
+    49628,
+    51918
+   ]
+  },
+  {
+   "wort": 133,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 36,
+   "z1": "KURS FÄLLT",
+   "z2": "WEITER",
+   "fuss": "AUSLÖSER: SCHLUSS < 41.796 $"
+  },
+  {
+   "wort": 141,
+   "typ": "level",
+   "pill": "TAGESSCHLUSS",
+   "wert": "41.796 $",
+   "jetzt": "JETZT 48.226 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "DARUNTER SCHLIESSEN"
+  },
+  {
+   "wort": 147,
+   "typ": "ziele",
+   "pill": "IM FOKUS",
+   "richtung": "runter",
+   "ziele": [
+    36941,
+    30229
+   ]
+  },
+  {
+   "wort": 152,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "gelb",
+   "prozent": 17,
+   "z1": "DIE",
+   "z2": "WENDE",
+   "fuss": "AUSLÖSER: SCHLUSS > 50.125 $"
+  },
+  {
+   "wort": 165,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "50.125 $",
+     "text": "WENDE",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "49.628 $",
+     "text": "ZIEL",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "48.226 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "41.796 $",
+     "text": "MARKE LIEGT HIER",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "36.941 $",
+     "text": "ZIEL",
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 176,
+   "typ": "final",
+   "z1": "BODEN ODER",
+   "z2": "FALLE?",
+   "pills": [
+    "1 · GEGENBEWEGUNG 47 %",
+    "2 · KURS FÄLLT 36 %",
+    "3 · WENDE 17 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}

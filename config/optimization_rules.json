@@ -1,0 +1,13 @@
+{
+ "pdca": {
+  "plan": "Wochenbericht (So) leitet aus benchmarks.json 1 Hypothese ab und trägt sie in experiments.json ein (status geplant).",
+  "do": "Produktionssitzungen lesen experiments.json; ein aktives Experiment ändert höchstens 1-2 Faktoren, alle anderen nach video_standard.json.",
+  "check": "Zentrale Auswertung erfasst 6/12/24 h; Experiment wird nach mindestens 3 Testvideos gegen Median der letzten 10 vergleichbaren bewertet.",
+  "act": ">= +15 % Performance-Index über >= 3 Videos => in video_standard.json übernehmen; <= -15 % zweimal => verwerfen und Standard zurück; sonst weiter testen."
+ },
+ "performance_index": {"gewichte": {"organische_aufrufe": 20, "bindung_wiedergabe": 25, "follower_konversion": 20, "like_rate": 10, "kommentar_rate": 10, "share_rate": 10, "speicher_rate": 5},
+   "basis": "Median der Vergleichsgruppe = 100", "fehlende_werte": "nicht als 0, Gewichte umverteilen, Abdeckung < 60 % = eingeschränkt"},
+ "vergleich": {"nur_gleiche_messmarke": true, "bezahlt_getrennt": true, "min_aufrufe": 50, "glaettung": "(x+e)/(median+e), Deckel 3"},
+ "grenzen": ["Keine kostenpflichtigen Maßnahmen, Boosts oder Abos ohne Zustimmung des Nutzers", "Keine Zuschauerdaten speichern (Repo ist öffentlich)", "Nichts erfinden: fehlende Werte = 'nicht verfügbar'"],
+ "auswertung_schwellen_nutzer": "Unter 500 Aufrufe oder unter 15 Likes nach ~12 h = schlechtes Ergebnis -> nächstes Video umgestalten (Lesart unsicher)"
+}

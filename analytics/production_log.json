@@ -1,0 +1,4 @@
+{"beschreibung": "Ein Eintrag je produziertem Video (von den Produktionsaufgaben angehängt, nie überschrieben). geplant_utc dient zur Zuordnung zur TikTok-Video-ID.",
+ "produktionen": [
+  {"name": "bitcoin_0712_florian", "thema": "Bitcoin", "erstellt": "2026-12-07", "produktionsversion": "v1", "stimme": "florian", "sprechtempo": 1.25, "laenge_s": 73.1, "szenen": 16, "szenen_laenge_avg_s": 4.6, "hook_typ": "zahl", "musikstil": "eigener Beat 100 bpm", "cover_typ": "coin+zahl", "status": "Stimmtest, nicht veröffentlicht", "geplant_utc": null}
+ ]}
