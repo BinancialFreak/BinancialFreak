@@ -1,0 +1,10 @@
+{"nachlauf": 1.4, "szenen": [
+{"wort": 0, "typ": "hook", "name": "Solana", "symbol": "S", "farbe": "magenta", "sub": "+5 % IN 24H", "sub_farbe": "gruen", "p0": 58.59, "p1": 61.80, "nk": 2, "einheit": "$"},
+{"wort": 15, "typ": "line", "titel": "90 TAGE", "pill": "−49 % VOM HOCH", "hoch": "121,85 $", "jetzt": "61,80 $", "achse": ["SEP", "OKT", "NOV", "DEZ"], "farbe": "magenta"},
+{"wort": 26, "typ": "rsi", "wert": 38},
+{"wort": 64, "typ": "level", "pill": "DIE MARKE", "wert": "62,26 $", "jetzt": "JETZT 61,80 $", "farbe": "gelb", "richtung": "hoch", "text": "WENDE BEI SCHLUSS DARÜBER"},
+{"wort": 87, "typ": "level", "pill": "ENTWARNUNG", "wert": "58,80 $", "jetzt": "DARÜBER BLEIBEN", "farbe": "gruen", "richtung": "hoch", "text": "ERHOLUNG INTAKT"},
+{"wort": 103, "typ": "level", "pill": "RISIKO-MARKE", "wert": "53,60 $", "jetzt": "BRUCH DARUNTER", "farbe": "rot", "richtung": "runter", "text": "ERHOLUNG VORBEI"},
+{"wort": 115, "typ": "save", "z1": "HILFREICH? LIKE!", "z2": "KEINE ANLAGEBERATUNG"},
+{"wort": 130, "typ": "final", "z1": "WENDE ODER PAUSE?", "z2": "WAS DENKST DU?", "pills": ["1 · WENDE", "2 · PAUSE"], "stempel": "MEINE EINSCHÄTZUNG"}
+]}
