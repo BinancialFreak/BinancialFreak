@@ -3,12 +3,44 @@
  "gueltig_ab": "2026-12-08",
  "beschreibung": "Produktionsstandard für ALLE Binancial-Times-Videos (Tagesvideo, Krypto-Gesamtmarkt, Aktien, Watchlist). Ältere Vorgaben in Aufgaben-Prompts (Stimmen brian/remy/ava/vivienne, 45-55 s, max. 35 s) sind ersetzt.",
  "referenzvideo": "bitcoin_2026-11-13.mp4 (86 s, 685 Aufrufe, 2,34 Likes/100) – Ausgangspunkt, keine Obergrenze",
- "format": {"laenge_s": [70, 90], "woerter": [175, 205], "szenen": [16, 20], "szenenwechsel_s": [3, 5], "max_szene_s": 6,
-            "hinweis": "Creator Rewards verlangt Videos >= 60 s. Historisch: Videos >= 55 s Median 775 Aufrufe vs. 359 bei < 55 s (zeitlich überlagert vom Reichweitenrückgang, nicht bewiesen)."},
- "stimme": {"name": "florian", "speed": 1.25, "rate": "+0%", "status": "vorläufig bis Nutzer bestätigt",
-            "zahlen": "Zahlen im Text als EIN Wort schreiben (einundfünfzigtausendneunhundert), Prozent als Wort",
-            "verboten": "keine französischen oder englischen Stimmen für deutsche Videos"},
- "auftrag_json": {"stimme": "florian", "speed": 1.25, "rate": "+0%", "musik": 0.30, "sfx": 0.55, "version": "v2"},
+ "format": {
+  "laenge_s": [
+   70,
+   90
+  ],
+  "woerter": [
+   175,
+   205
+  ],
+  "szenen": [
+   16,
+   20
+  ],
+  "szenenwechsel_s": [
+   3,
+   5
+  ],
+  "max_szene_s": 6,
+  "hinweis": "Creator Rewards verlangt Videos >= 60 s. Historisch: Videos >= 55 s Median 775 Aufrufe vs. 359 bei < 55 s (zeitlich überlagert vom Reichweitenrückgang, nicht bewiesen)."
+ },
+ "stimme": {
+  "name": "florian",
+  "speed": 1.25,
+  "rate": "+0%",
+  "status": "vorläufig bis Nutzer bestätigt",
+  "zahlen": "Zahlen im Text als EIN Wort schreiben (einundfünfzigtausendneunhundert), Prozent als Wort",
+  "verboten": "keine französischen oder englischen Stimmen für deutsche Videos",
+  "pausen": "bauen.py kürzt Pausen der TTS-Stimme automatisch (Satzende max. 0,38 s, Komma 0,26 s, sonst 0,20 s Quellzeit) – Ursache des 'stockenden' Klangs: edge-tts setzte bis zu 0,88 s Pausen nach jedem Satz (Test 08.12.: 25 Pausen > 0,55 s, 142 Wörter/min; danach 161 Wörter/min, 70 s)."
+ },
+ "auftrag_json": {
+  "stimme": "florian",
+  "speed": 1.25,
+  "rate": "+0%",
+  "musik": 0.3,
+  "sfx": 0.55,
+  "version": "v2",
+  "pausen_kuerzen": true
+ },
  "dramaturgie": [
   "0-3 s: Hook mit belegter Zahl ODER zugespitzter Frage, keine Begrüßung",
   "bis 10 s: warum es JETZT relevant ist (Anlass, Marktvergleich)",
@@ -18,16 +50,46 @@
   "nach dem Aha-Detail: kurze Like-Aufforderung; Ende: konkrete Erkenntnis + Entweder-oder-Frage für Kommentare + Folgen",
   "Pflichtsatz: 'Das ist keine Anlageberatung, nur meine Analyse.'"
  ],
- "szenen_reihenfolge_vorbild": ["hook","mascot","save","bigpct","vs","line","rsi","elliott","szenario","szenario","ziele","level","marken","domino","final"],
+ "szenen_reihenfolge_vorbild": [
+  "hook",
+  "mascot",
+  "save",
+  "bigpct",
+  "vs",
+  "line",
+  "rsi",
+  "elliott",
+  "szenario",
+  "szenario",
+  "ziele",
+  "level",
+  "marken",
+  "domino",
+  "final"
+ ],
  "schnitt": "Renderer v2: Push-in-Kamera + Punch je Szene, Whoosh bei jedem Schnitt, Impact bei Enthüllungen, Musik per Sidechain unter der Stimme abgesenkt, Lautheit -14 LUFS",
  "untertitel": "Karaoke-Untertitel aus Wortzeiten, Zahlen/Kernwörter gelb, Breite max. 820 px links der TikTok-Bedienleiste",
  "cover": "Szene 0 (hook) ist das Cover: große Zahl oder Frage, Name max. 8 Zeichen; Titel max. 60 Zeichen als Frage",
  "caption": "eine Zeile + Frage, 'Keine Anlageberatung, nur meine persönliche Einschätzung.', 4 Hashtags",
  "wahrheit": "nur belegte Zahlen, keine Kursversprechen, keine Kauf-/Verkaufs-/Stop-Hinweise, keine irreführenden Schlagzeilen",
  "qualitaetsindex": {
-  "gewichte": {"hook": 15, "stimme_klang": 15, "schnitt_dynamik": 15, "spannung_dramaturgie": 15, "animationen_grafik": 10,
-               "musik_sound": 10, "inhalt_richtigkeit": 10, "untertitel": 5, "cover_marke": 5},
-  "stufen": {"<70": "überarbeiten (nicht veröffentlichen)", "70-84": "veröffentlichungsfähig", "85-94": "hoch", "95-100": "Referenzkandidat"},
+  "gewichte": {
+   "hook": 15,
+   "stimme_klang": 15,
+   "schnitt_dynamik": 15,
+   "spannung_dramaturgie": 15,
+   "animationen_grafik": 10,
+   "musik_sound": 10,
+   "inhalt_richtigkeit": 10,
+   "untertitel": 5,
+   "cover_marke": 5
+  },
+  "stufen": {
+   "<70": "überarbeiten (nicht veröffentlichen)",
+   "70-84": "veröffentlichungsfähig",
+   "85-94": "hoch",
+   "95-100": "Referenzkandidat"
+  },
   "blocker": "sachliche Fehler, falsche Kurse, defekte Audiospur, Übersteuerung, Wortzahl Stimme != Text, fehlender Disclaimer => nie veröffentlichen",
   "ablauf": "bauen.py schreibt ausgabe/<name>.qc.json (vorläufiger Index). Sitzung sieht 4-6 Standbilder an, trägt animationen_grafik, inhalt_richtigkeit, cover_marke (0-100) ein und berechnet den endgültigen Index mit analytics/tools/qi_final.py"
  }

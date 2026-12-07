@@ -1083,7 +1083,7 @@ def main():
                 f"[1:a]atempo={speed},aresample=44100,aformat=channel_layouts=stereo,apad,asplit=2[v][vk];"
                 f"[2:a]volume={a.musik}[m0];[m0][vk]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[m];"
                 f"[3:a]volume={a.sfx}[s];[v][m][s]amix=inputs=3:duration=first:normalize=0,"
-                f"loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.89[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                f"loudnorm=I=-14:TP=-2:LRA=11,alimiter=limit=0.75:level=false[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy",
                 "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", f"{ende:.3f}", "-movflags", "+faststart", a.aus]
     else:
         cmd += ["-c", "copy", a.aus]

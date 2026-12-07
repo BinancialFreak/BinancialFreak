@@ -22,6 +22,32 @@ async def sprechen(text, stimme, mp3, rate="+12%"):
         raise RuntimeError("Stimme unvollstaendig")
     return woerter
 
+def pausen_kuerzen(mp3, woerter, tok, satz=0.38, sonst=0.20):
+    """v2: Gegen 'stockende' Stimme – zu lange Pausen zwischen Wörtern (Quellzeit) kürzen, Wortzeiten nachziehen."""
+    import numpy as np, wave
+    wav = mp3[:-4] + ".wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ac", "1", "-ar", "24000", wav], check=True)
+    with wave.open(wav) as w:
+        sr = w.getframerate(); a = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2")
+    teile, pos, shift, neu = [], 0, 0.0, []
+    for i, x in enumerate(woerter):
+        x = dict(x); x["t"] -= shift; neu.append(x)
+        if i + 1 < len(woerter):
+            ende = woerter[i]["t"] + woerter[i]["d"]
+            luecke = woerter[i + 1]["t"] - ende
+            roh = tok[i] if len(tok) == len(woerter) else woerter[i]["w"]
+            grenze = satz if roh[-1:] in ".?!:" else (0.26 if roh[-1:] in ",;–-" else sonst)
+            if luecke > grenze + 0.02:
+                cut0 = int((ende + grenze / 2) * sr); cut1 = int((ende + luecke - grenze / 2) * sr)
+                teile.append(a[pos:cut0]); pos = cut1; shift += (cut1 - cut0) / sr
+    teile.append(a[pos:])
+    b = np.concatenate(teile)
+    with wave.open(wav, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(b.astype("<i2").tobytes())
+    print(f"Pausen gekürzt: {shift:.1f} s entfernt")
+    return wav, neu
+
+
 def bauen(ordner):
     name = os.path.basename(os.path.normpath(ordner))
     p = lambda d: os.path.join(ordner, d)
@@ -37,6 +63,8 @@ def bauen(ordner):
             print("Stimme, Versuch", versuch, repr(e))
             if versuch == 3:
                 raise
+    if auftrag.get("pausen_kuerzen", auftrag.get("version") != "v1"):
+        mp3, woerter = pausen_kuerzen(mp3, woerter, text.split())
     json.dump({"woerter": woerter}, open(wj, "w", encoding="utf-8"), ensure_ascii=False)
     subprocess.run([sys.executable, "render/binancial.py", "--story", p("story.json"), "--daten", p("daten.json"),
                     "--woerter", wj, "--text", p("text.txt"), "--stimme", mp3,
