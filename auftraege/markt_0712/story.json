@@ -1,0 +1,11 @@
+{"nachlauf": 1.4, "szenen": [
+{"wort": 0, "typ": "hook", "name": "KRYPTO", "symbol": "K", "farbe": "orange", "sub": "+1,4 % IN 24H", "sub_size": 56, "sub_farbe": "gruen", "p0": 1.68, "p1": 1.74, "nk": 2, "einheit": "BIO. $"},
+{"wort": 9, "typ": "mascot", "z1": "GESAMTWERT", "z2": "1,74 BIO. $"},
+{"wort": 22, "typ": "warn", "z1": "STABLECOINS", "z2": "FAST 14 %", "z3": "BEWEGEN SICH KAUM"},
+{"wort": 40, "typ": "bigpct", "wert": 5.6, "farbe": "gruen", "pill": "BITCOIN · 24H", "label": "RUND 47.600 $"},
+{"wort": 49, "typ": "line", "titel": "BITCOIN · 90 TAGE", "pill": "7 TAGE: −20 %", "hoch": "86.221 $", "jetzt": "47.609 $", "achse": ["SEP", "OKT", "NOV", "DEZ"], "farbe": "rot", "rot": true},
+{"wort": 59, "typ": "mascot", "z1": "BITCOIN-DOMINANZ", "z2": "55 %"},
+{"wort": 65, "typ": "vs", "frage": "GROSSE IM VERGLEICH", "a": "XRP +6 % · ETH +5 %", "b": "HYPE −1 % · ZEC −1 %"},
+{"wort": 87, "typ": "save", "z1": "HILFREICH? LIKE!", "z2": "KEINE ANLAGEBERATUNG"},
+{"wort": 102, "typ": "final", "z1": "ERHOLUNG", "z2": "ODER FALLE?", "pills": ["1 · ERHOLUNG", "2 · FALLE"], "stempel": "MEINE EINSCHÄTZUNG"}
+]}
