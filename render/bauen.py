@@ -4,11 +4,14 @@ import edge_tts
 
 # Keine franzoesischen Stimmen (Nutzer, 03.12.2026): remy und vivienne sind nur noch Aliase.
 STIMMEN = {"brian": "en-US-BrianMultilingualNeural", "remy": "en-US-BrianMultilingualNeural",
-           "ava": "en-US-AvaMultilingualNeural", "vivienne": "en-US-AvaMultilingualNeural"}
+           "ava": "en-US-AvaMultilingualNeural", "vivienne": "en-US-AvaMultilingualNeural",
+           "seraphina": "de-DE-SeraphinaMultilingualNeural", "florian": "de-DE-FlorianMultilingualNeural",
+           "killian": "de-DE-KillianNeural", "katja": "de-DE-KatjaNeural", "conrad": "de-DE-ConradNeural",
+           "amala": "de-DE-AmalaNeural"}
 
-async def sprechen(text, stimme, mp3):
+async def sprechen(text, stimme, mp3, rate="+12%"):
     woerter = []
-    c = edge_tts.Communicate(text, STIMMEN[stimme], rate="+12%", boundary="WordBoundary")
+    c = edge_tts.Communicate(text, STIMMEN[stimme], rate=rate, boundary="WordBoundary")
     with open(mp3, "wb") as f:
         async for t in c.stream():
             if t["type"] == "audio":
@@ -28,7 +31,7 @@ def bauen(ordner):
     mp3, wj, aus = f"/tmp/{name}.mp3", f"/tmp/{name}.json", f"ausgabe/{name}.mp4"
     for versuch in (1, 2, 3):
         try:
-            woerter = asyncio.run(asyncio.wait_for(sprechen(text, auftrag["stimme"], mp3), 150))
+            woerter = asyncio.run(asyncio.wait_for(sprechen(text, auftrag["stimme"], mp3, auftrag.get("rate", "+12%")), 150))
             break
         except Exception as e:
             print("Stimme, Versuch", versuch, repr(e))
