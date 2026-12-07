@@ -1,0 +1,44 @@
+{
+ "video": "test_v2_bitcoin_0712.mp4",
+ "dauer_s": 81.64,
+ "qualitaetsindex_vorlaeufig": 81.6,
+ "stufe": "veroeffentlichungsfaehig",
+ "freigabe": false,
+ "blocker": [
+  "Übersteuerung (Peak 0.2 dBFS)"
+ ],
+ "hinweise": [
+  "Sprechtempo 142 Wörter/min außerhalb 150-230"
+ ],
+ "teilnoten": {
+  "stimme_klang": 50,
+  "schnitt_dynamik": 58,
+  "hook": 100,
+  "spannung_dramaturgie": 100,
+  "untertitel": 100,
+  "musik_sound": 100
+ },
+ "gemessen": {
+  "lufs": -13.4,
+  "true_peak_db": 0.2,
+  "stille_luecken": 0,
+  "woerter_pro_min": 142,
+  "pausen_ueber_055s": 25,
+  "laengste_pause_s": 0.7,
+  "szenen": 16,
+  "szene_avg_s": 5.1,
+  "szene_max_s": 8.04,
+  "szenen_ueber_6s": 7
+ },
+ "nicht_technisch_geprueft": [
+  "animationen_grafik",
+  "inhalt_richtigkeit",
+  "cover_marke"
+ ],
+ "manuell": {
+  "animationen_grafik": null,
+  "inhalt_richtigkeit": null,
+  "cover_marke": null
+ },
+ "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat."
+}
