@@ -25,16 +25,16 @@
  },
  "stimme": {
   "name": "seraphina",
-  "speed": 1.25,
+  "speed": 1.35,
   "rate": "+0%",
-  "status": "08.12.: Nutzer will Florian nicht mehr; Seraphina (de-DE-SeraphinaMultilingualNeural) ab spacex_0812",
+  "status": "08.12.: Nutzer will Florian nicht mehr; Seraphina (de-DE-SeraphinaMultilingualNeural) ab spacex_0812; Seraphina spricht langsamer (138 Wörter/min bei 1,25x) → 1,35x",
   "zahlen": "Zahlen im Text als EIN Wort schreiben (einundfünfzigtausendneunhundert), Prozent als Wort",
   "verboten": "keine französischen oder englischen Stimmen für deutsche Videos",
   "pausen": "bauen.py kürzt Pausen der TTS-Stimme automatisch (Satzende max. 0,38 s, Komma 0,26 s, sonst 0,20 s Quellzeit) – Ursache des 'stockenden' Klangs: edge-tts setzte bis zu 0,88 s Pausen nach jedem Satz (Test 08.12.: 25 Pausen > 0,55 s, 142 Wörter/min; danach 161 Wörter/min, 70 s)."
  },
  "auftrag_json": {
   "stimme": "seraphina",
-  "speed": 1.25,
+  "speed": 1.35,
   "rate": "+0%",
   "musik": 0.3,
   "sfx": 0.55,
