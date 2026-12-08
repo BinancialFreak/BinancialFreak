@@ -91,6 +91,43 @@
    "titel": "1,74 Bio. $ trotz extremer Angst: Hält die Erholung?",
    "geplant_utc": "2026-12-08T17:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "spacex_0812",
+   "thema": "SpaceX Lock-up-Ende",
+   "erstellt": "2026-12-08T16:24:00Z",
+   "produktionsversion": "v2",
+   "stimme": "seraphina",
+   "sprechtempo": 1.35,
+   "laenge_s": 77.43,
+   "szenen": 18,
+   "szenen_laenge_avg_s": 4.3,
+   "hook_typ": "ereignis",
+   "animationen": [
+    "hook",
+    "mascot",
+    "save",
+    "vs",
+    "bigpct",
+    "level",
+    "line",
+    "rsi",
+    "szenario",
+    "marken",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "hook-szene",
+   "qualitaetsindex": 91.7,
+   "experiment": [
+    "E1",
+    "E2",
+    "Q3"
+   ],
+   "titel": "SpaceX: 800 Mio. Aktien werden frei – Abverkauf oder Erholung?",
+   "datenquelle": "Yahoo Finance via GitHub Actions (kurse/SPCX.json), Lock-up-Daten aus Websuche",
+   "manuell": true,
+   "posting": "Nutzer postet selbst"
   }
  ]
 }
