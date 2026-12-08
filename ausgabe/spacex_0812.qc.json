@@ -1,0 +1,42 @@
+{
+ "video": "spacex_0812.mp4",
+ "dauer_s": 83.5,
+ "qualitaetsindex_vorlaeufig": 92.6,
+ "stufe": "hoch",
+ "freigabe": true,
+ "blocker": [],
+ "hinweise": [
+  "Sprechtempo 138 Wörter/min außerhalb 150-230"
+ ],
+ "teilnoten": {
+  "stimme_klang": 100,
+  "schnitt_dynamik": 63,
+  "hook": 100,
+  "spannung_dramaturgie": 100,
+  "untertitel": 100,
+  "musik_sound": 100
+ },
+ "gemessen": {
+  "lufs": -14.4,
+  "true_peak_db": -1.9,
+  "stille_luecken": 0,
+  "woerter_pro_min": 138,
+  "pausen_ueber_055s": 0,
+  "laengste_pause_s": 0.3,
+  "szenen": 18,
+  "szene_avg_s": 4.64,
+  "szene_max_s": 8.11,
+  "szenen_ueber_6s": 5
+ },
+ "nicht_technisch_geprueft": [
+  "animationen_grafik",
+  "inhalt_richtigkeit",
+  "cover_marke"
+ ],
+ "manuell": {
+  "animationen_grafik": null,
+  "inhalt_richtigkeit": null,
+  "cover_marke": null
+ },
+ "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat."
+}
