@@ -1,0 +1,36 @@
+name: Kursdaten holen
+# Ersatzquelle, wenn Alpha Vantage / Financial Datasets nicht liefern: Datei anfragen/kurse.txt
+# mit einem Ticker je Zeile (Yahoo-Schreibweise, z. B. SPCX, RHM.DE) pushen -> kurse/<TICKER>.json
+on:
+  push:
+    branches: [main]
+    paths: ['anfragen/kurse.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  holen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install yfinance
+      - run: |
+          mkdir -p kurse
+          python - <<'PY'
+          import json, datetime, yfinance as yf
+          for t in [x.strip() for x in open('anfragen/kurse.txt') if x.strip() and not x.startswith('#')]:
+              h = yf.Ticker(t).history(period="6mo", interval="1d", auto_adjust=False)
+              rows = [[d.strftime('%Y-%m-%d'), round(float(r.Open),4), round(float(r.High),4), round(float(r.Low),4), round(float(r.Close),4), int(r.Volume)] for d, r in h.iterrows()]
+              out = {"ticker": t, "abgerufen_utc": datetime.datetime.utcnow().isoformat(timespec='seconds')+"Z", "quelle": "Yahoo Finance (yfinance)", "spalten": ["datum","open","high","low","close","volume"], "tage": rows}
+              json.dump(out, open(f'kurse/{t}.json', 'w'))
+              print(t, len(rows), rows[-1] if rows else None)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kurse
+          git diff --cached --quiet || (git commit -m "Kursdaten" && git pull --rebase && git push)
