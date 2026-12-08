@@ -1,0 +1,40 @@
+{
+ "video": "markt_0812.mp4",
+ "dauer_s": 80.65,
+ "qualitaetsindex_vorlaeufig": 79.3,
+ "stufe": "veroeffentlichungsfaehig",
+ "freigabe": true,
+ "blocker": [],
+ "hinweise": [],
+ "teilnoten": {
+  "stimme_klang": 100,
+  "schnitt_dynamik": 67,
+  "hook": 30,
+  "spannung_dramaturgie": 100,
+  "untertitel": 100,
+  "musik_sound": 100
+ },
+ "gemessen": {
+  "lufs": -14.6,
+  "true_peak_db": -1.7,
+  "stille_luecken": 0,
+  "woerter_pro_min": 155,
+  "pausen_ueber_055s": 0,
+  "laengste_pause_s": 0.3,
+  "szenen": 19,
+  "szene_avg_s": 4.24,
+  "szene_max_s": 6.75,
+  "szenen_ueber_6s": 4
+ },
+ "nicht_technisch_geprueft": [
+  "animationen_grafik",
+  "inhalt_richtigkeit",
+  "cover_marke"
+ ],
+ "manuell": {
+  "animationen_grafik": null,
+  "inhalt_richtigkeit": null,
+  "cover_marke": null
+ },
+ "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat."
+}
