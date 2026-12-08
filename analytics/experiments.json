@@ -16,7 +16,7 @@
  "warteschlange": [
   {"id": "Q1", "faktor": "Hook-Typ", "test": "Frage-Hook ('Ist das der Boden?') vs. Zahlen-Hook ('Minus neunzehn Prozent!')"},
   {"id": "Q2", "faktor": "Veröffentlichungszeit", "test": "Krypto-Tagesvideo 10:00 vs. 17:00 (17-18 Uhr lief historisch besser – Vermutung)"},
-  {"id": "Q3", "faktor": "Stimme", "test": "Florian vs. Conrad/Seraphina, sobald Nutzer eine Stimme bestätigt"},
+  {"id": "Q3", "faktor": "Stimme", "test": "Florian vom Nutzer am 08.12. abgelehnt; ab spacex_0812 Seraphina. Vergleich Seraphina vs. Florian-Videos (xrp_0812 u. a.) nach je 3 Videos"},
   {"id": "Q4", "faktor": "Cover", "test": "große Prozentzahl vs. Frage als Cover"},
   {"id": "Q5", "faktor": "CTA-Position", "test": "Like-Aufforderung nach Aha-Detail (~30 %) vs. am Ende"}
  ]}

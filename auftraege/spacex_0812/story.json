@@ -1,0 +1,192 @@
+{
+ "nachlauf": 1.6,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "SPACEX",
+   "symbol": "S",
+   "farbe": "cyan",
+   "sub": "LOCK-UP ENDET HEUTE",
+   "sub_size": 56,
+   "sub_farbe": "rot",
+   "p0": 128.2,
+   "p1": 131.21,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 11,
+   "typ": "mascot",
+   "z1": "KOMMT JETZT",
+   "z2": "DER ABVERKAUF?",
+   "farbe": "rot"
+  },
+  {
+   "wort": 15,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 25,
+   "typ": "vs",
+   "frage": "LOCK-UP-ENDE · NACH BÖRSENSCHLUSS",
+   "a": "BIS 797,6 MIO. AKTIEN FREI",
+   "b": "≈ 5,9 % ALLER AKTIEN"
+  },
+  {
+   "wort": 43,
+   "typ": "mascot",
+   "z1": "MUSKS ANTEIL",
+   "z2": "GESPERRT BIS 06/2027",
+   "farbe": "cyan",
+   "size2": 76
+  },
+  {
+   "wort": 52,
+   "typ": "bigpct",
+   "wert": 2.3,
+   "farbe": "gruen",
+   "pill": "131,21 $ JETZT",
+   "label": "HEUTE · 14 TAGE"
+  },
+  {
+   "wort": 62,
+   "typ": "level",
+   "pill": "AUSGABEPREIS (IPO)",
+   "wert": "135,00 $",
+   "jetzt": "JETZT 131,21 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "KURS NOCH DARUNTER"
+  },
+  {
+   "wort": 67,
+   "typ": "line",
+   "titel": "SEIT BÖRSENGANG",
+   "pill": "−42 % VOM HOCH",
+   "hoch": "225,64 $",
+   "jetzt": "131,21 $",
+   "achse": [
+    "JUN",
+    "AUG",
+    "OKT",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true
+  },
+  {
+   "wort": 76,
+   "typ": "rsi",
+   "wert": 45
+  },
+  {
+   "wort": 84,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 92,
+   "typ": "mascot",
+   "z1": "UNTER 20- UND",
+   "z2": "50-TAGE-SCHNITT",
+   "farbe": "rot",
+   "size2": 80
+  },
+  {
+   "wort": 112,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "rot",
+   "prozent": 55,
+   "z1": "ABVER-",
+   "z2": "KAUF",
+   "fuss": "AUSLÖSER: SCHLUSS < 127 $"
+  },
+  {
+   "wort": 123,
+   "typ": "level",
+   "pill": "ZIEL ABVERKAUF",
+   "wert": "112,93 $",
+   "jetzt": "JETZT 131,21 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "TIEF VOM 25.11."
+  },
+  {
+   "wort": 133,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 45,
+   "z1": "ERHO-",
+   "z2": "LUNG",
+   "fuss": "AUSLÖSER: SCHLUSS > 135 $"
+  },
+  {
+   "wort": 148,
+   "typ": "level",
+   "pill": "ZIEL ERHOLUNG",
+   "wert": "140,76 $",
+   "jetzt": "JETZT 131,21 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "HOCH VOM 03.12."
+  },
+  {
+   "wort": 155,
+   "typ": "mascot",
+   "z1": "ÜBER 80 %",
+   "z2": "SCHON VORHER FREI",
+   "farbe": "gruen",
+   "size2": 76
+  },
+  {
+   "wort": 168,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "140,76 $",
+     "text": "ZIEL ERHOLUNG",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "135,00 $",
+     "text": "IPO-PREIS",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "131,21 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "127,00 $",
+     "text": "ABVERKAUF-AUSLÖSER",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "112,93 $",
+     "text": "ZIEL ABVERKAUF",
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 175,
+   "typ": "final",
+   "z1": "ABVERKAUF",
+   "z2": "ODER ERHOLUNG?",
+   "pills": [
+    "1 · ABVERKAUF 55 %",
+    "2 · ERHOLUNG 45 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}

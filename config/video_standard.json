@@ -24,16 +24,16 @@
   "hinweis": "Creator Rewards verlangt Videos >= 60 s. Historisch: Videos >= 55 s Median 775 Aufrufe vs. 359 bei < 55 s (zeitlich überlagert vom Reichweitenrückgang, nicht bewiesen)."
  },
  "stimme": {
-  "name": "florian",
+  "name": "seraphina",
   "speed": 1.25,
   "rate": "+0%",
-  "status": "vorläufig bis Nutzer bestätigt",
+  "status": "08.12.: Nutzer will Florian nicht mehr; Seraphina (de-DE-SeraphinaMultilingualNeural) ab spacex_0812",
   "zahlen": "Zahlen im Text als EIN Wort schreiben (einundfünfzigtausendneunhundert), Prozent als Wort",
   "verboten": "keine französischen oder englischen Stimmen für deutsche Videos",
   "pausen": "bauen.py kürzt Pausen der TTS-Stimme automatisch (Satzende max. 0,38 s, Komma 0,26 s, sonst 0,20 s Quellzeit) – Ursache des 'stockenden' Klangs: edge-tts setzte bis zu 0,88 s Pausen nach jedem Satz (Test 08.12.: 25 Pausen > 0,55 s, 142 Wörter/min; danach 161 Wörter/min, 70 s)."
  },
  "auftrag_json": {
-  "stimme": "florian",
+  "stimme": "seraphina",
   "speed": 1.25,
   "rate": "+0%",
   "musik": 0.3,
