@@ -1,0 +1,254 @@
+{
+ "nachlauf": 1.6,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "XRP",
+   "symbol": "X",
+   "farbe": "cyan",
+   "sub": "STÄRKER ALS BITCOIN",
+   "sub_size": 56,
+   "sub_farbe": "gruen",
+   "p0": 0.7082,
+   "p1": 0.7958,
+   "nk": 4,
+   "einheit": "$"
+  },
+  {
+   "wort": 6,
+   "typ": "bigpct",
+   "wert": 12.4,
+   "farbe": "gruen",
+   "pill": "0,7958 $ JETZT",
+   "label": "VOM TIEF"
+  },
+  {
+   "wort": 14,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 24,
+   "typ": "bigpct",
+   "wert": -16.3,
+   "farbe": "rot",
+   "pill": "VOR 7 TAGEN 0,951 $",
+   "label": "1 WOCHE"
+  },
+  {
+   "wort": 43,
+   "typ": "vs",
+   "frage": "HEUTE · 24 STUNDEN",
+   "a": "XRP +0,7 %",
+   "b": "BTC −1 % · SOL −3 %"
+  },
+  {
+   "wort": 60,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "−49 % VOM HOCH",
+   "hoch": "1,568 $",
+   "jetzt": "0,7958 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true
+  },
+  {
+   "wort": 71,
+   "typ": "rsi",
+   "wert": 33
+  },
+  {
+   "wort": 88,
+   "typ": "mascot",
+   "z1": "BÄR-SZENARIO",
+   "z2": "ERLEDIGT"
+  },
+  {
+   "wort": 100,
+   "typ": "level",
+   "pill": "TAGESSCHLUSS 07.12.",
+   "wert": "0,778 $",
+   "jetzt": "JETZT 0,7958 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "DARÜBER GESCHLOSSEN"
+  },
+  {
+   "wort": 106,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 114,
+   "typ": "elliott",
+   "punkte": [
+    [
+     170,
+     470
+    ],
+    [
+     320,
+     700
+    ],
+    [
+     410,
+     590
+    ],
+    [
+     620,
+     900
+    ],
+    [
+     720,
+     790
+    ],
+    [
+     860,
+     1060
+    ]
+   ],
+   "labels": [
+    {
+     "text": "1",
+     "x": 320,
+     "y": 745,
+     "t": 0.8
+    },
+    {
+     "text": "2",
+     "x": 410,
+     "y": 545,
+     "t": 1.1
+    },
+    {
+     "text": "3",
+     "x": 620,
+     "y": 945,
+     "t": 1.4
+    },
+    {
+     "text": "4",
+     "x": 720,
+     "y": 745,
+     "t": 1.7
+    },
+    {
+     "text": "5",
+     "x": 860,
+     "y": 1105,
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "wort": 131,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 72,
+   "z1": "GEGEN-",
+   "z2": "BEWEGUNG",
+   "fuss": "ZIEL 1 BERÜHRT: 0,8087 $"
+  },
+  {
+   "wort": 139,
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "richtung": "hoch",
+   "ziele": [
+    0.8397,
+    0.8087
+   ],
+   "nk": 4
+  },
+  {
+   "wort": 153,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 28,
+   "z1": "DIE",
+   "z2": "WENDE",
+   "fuss": "AUSLÖSER: SCHLUSS > 0,8168 $"
+  },
+  {
+   "wort": 159,
+   "typ": "level",
+   "pill": "TAGESSCHLUSS",
+   "wert": "0,8168 $",
+   "jetzt": "JETZT 0,7958 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "DARÜBER SCHLIESSEN"
+  },
+  {
+   "wort": 167,
+   "typ": "ziele",
+   "pill": "ZIELE WENDE",
+   "richtung": "hoch",
+   "ziele": [
+    0.9713,
+    0.8708
+   ],
+   "nk": 4
+  },
+  {
+   "wort": 173,
+   "typ": "level",
+   "pill": "VORSICHT",
+   "wert": "0,7011 $",
+   "jetzt": "JETZT 0,7958 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "DARUNTER: BODEN UNGÜLTIG"
+  },
+  {
+   "wort": 184,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "0,8168 $",
+     "text": "WENDE",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "0,8087 $",
+     "text": "ZIEL 1",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "0,7958 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "0,7011 $",
+     "text": "BODEN UNGÜLTIG",
+     "farbe": "gelb",
+     "hl": true
+    }
+   ]
+  },
+  {
+   "wort": 191,
+   "typ": "final",
+   "z1": "GEGENBEWEGUNG",
+   "z2": "ODER WENDE?",
+   "pills": [
+    "1 · GEGENBEWEGUNG 72 %",
+    "2 · WENDE 28 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
