@@ -1,4 +1,60 @@
-{"beschreibung": "Ein Eintrag je produziertem Video (von den Produktionsaufgaben angehängt, nie überschrieben). geplant_utc dient zur Zuordnung zur TikTok-Video-ID.",
+{
+ "beschreibung": "Ein Eintrag je produziertem Video (von den Produktionsaufgaben angehängt, nie überschrieben). geplant_utc dient zur Zuordnung zur TikTok-Video-ID.",
  "produktionen": [
-  {"name": "bitcoin_0712_florian", "thema": "Bitcoin", "erstellt": "2026-12-07", "produktionsversion": "v1", "stimme": "florian", "sprechtempo": 1.25, "laenge_s": 73.1, "szenen": 16, "szenen_laenge_avg_s": 4.6, "hook_typ": "zahl", "musikstil": "eigener Beat 100 bpm", "cover_typ": "coin+zahl", "status": "Stimmtest, nicht veröffentlicht", "geplant_utc": null}
- ]}
+  {
+   "name": "bitcoin_0712_florian",
+   "thema": "Bitcoin",
+   "erstellt": "2026-12-07",
+   "produktionsversion": "v1",
+   "stimme": "florian",
+   "sprechtempo": 1.25,
+   "laenge_s": 73.1,
+   "szenen": 16,
+   "szenen_laenge_avg_s": 4.6,
+   "hook_typ": "zahl",
+   "musikstil": "eigener Beat 100 bpm",
+   "cover_typ": "coin+zahl",
+   "status": "Stimmtest, nicht veröffentlicht",
+   "geplant_utc": null
+  },
+  {
+   "name": "xrp_0812",
+   "thema": "XRP",
+   "erstellt": "2026-12-08T06:33:00Z",
+   "produktionsversion": "v2",
+   "stimme": "florian",
+   "sprechtempo": 1.25,
+   "laenge_s": 73.02,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 3.84,
+   "hook_typ": "aussage",
+   "animationen": [
+    "hook",
+    "bigpct",
+    "save",
+    "line",
+    "rsi",
+    "mascot",
+    "level",
+    "elliott",
+    "szenario",
+    "ziele",
+    "marken",
+    "final",
+    "vs"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "hook-szene",
+   "qualitaetsindex": 92.6,
+   "experiment": [
+    "E1",
+    "E2"
+   ],
+   "titel": "XRP stärker als Bitcoin: Kommt die Wende?",
+   "geplant_utc": "2026-12-08T08:00:00Z",
+   "manuell": false,
+   "metricool_post_id": 458902414,
+   "hinweis": "auf Wunsch des Nutzers im Chat für 09:00 statt 10:00 erstellt"
+  }
+ ]
+}
