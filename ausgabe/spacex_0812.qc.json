@@ -1,16 +1,16 @@
 {
  "video": "spacex_0812.mp4",
- "dauer_s": 83.5,
- "qualitaetsindex_vorlaeufig": 92.6,
+ "dauer_s": 77.43,
+ "qualitaetsindex_vorlaeufig": 93.1,
  "stufe": "hoch",
  "freigabe": true,
  "blocker": [],
  "hinweise": [
-  "Sprechtempo 138 Wörter/min außerhalb 150-230"
+  "Sprechtempo 149 Wörter/min außerhalb 150-230"
  ],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 63,
+  "schnitt_dynamik": 66,
   "hook": 100,
   "spannung_dramaturgie": 100,
   "untertitel": 100,
@@ -20,13 +20,13 @@
   "lufs": -14.4,
   "true_peak_db": -1.9,
   "stille_luecken": 0,
-  "woerter_pro_min": 138,
+  "woerter_pro_min": 149,
   "pausen_ueber_055s": 0,
-  "laengste_pause_s": 0.3,
+  "laengste_pause_s": 0.28,
   "szenen": 18,
-  "szene_avg_s": 4.64,
-  "szene_max_s": 8.11,
-  "szenen_ueber_6s": 5
+  "szene_avg_s": 4.3,
+  "szene_max_s": 7.51,
+  "szenen_ueber_6s": 4
  },
  "nicht_technisch_geprueft": [
   "animationen_grafik",
