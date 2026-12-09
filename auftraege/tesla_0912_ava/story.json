@@ -1,0 +1,213 @@
+{
+ "nachlauf": 1.6,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "TESLA",
+   "symbol": "T",
+   "farbe": "rot",
+   "sub": "−13,5 % SEIT FREITAG",
+   "sub_size": 56,
+   "sub_farbe": "rot",
+   "p0": 410.65,
+   "p1": 355.26,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 8,
+   "typ": "mascot",
+   "z1": "BODEN ODER",
+   "z2": "WEITER RUNTER?",
+   "farbe": "rot"
+  },
+  {
+   "wort": 18,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 28,
+   "typ": "vs",
+   "frage": "FUSION GESCHEITERT",
+   "a": "TESLA − SPACEX: KEINE EINIGUNG",
+   "b": "MONTAG: −10,4 % AM TAG"
+  },
+  {
+   "wort": 39,
+   "typ": "bigpct",
+   "wert": -10.4,
+   "farbe": "rot",
+   "pill": "SCHLUSS 07.12.",
+   "label": "AM MONTAG"
+  },
+  {
+   "wort": 50,
+   "typ": "bigpct",
+   "wert": -13.5,
+   "farbe": "rot",
+   "pill": "355 $ JETZT",
+   "label": "SEIT FREITAG · 3 TAGE"
+  },
+  {
+   "wort": 63,
+   "typ": "level",
+   "pill": "FREITAGSSCHLUSS",
+   "wert": "410,65 $",
+   "jetzt": "JETZT 355,26 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "−13,5 % IN 3 TAGEN"
+  },
+  {
+   "wort": 70,
+   "typ": "line",
+   "titel": "HALBJAHR",
+   "pill": "−18 % VOM HOCH",
+   "hoch": "432,86 $",
+   "jetzt": "355,26 $",
+   "achse": [
+    "JUN",
+    "AUG",
+    "OKT",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true
+  },
+  {
+   "wort": 78,
+   "typ": "rsi",
+   "wert": 40
+  },
+  {
+   "wort": 90,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 98,
+   "typ": "mascot",
+   "z1": "15. DEZEMBER",
+   "z2": "EU-SITZUNG ZU FSD",
+   "farbe": "cyan",
+   "size2": 76
+  },
+  {
+   "wort": 111,
+   "typ": "level",
+   "pill": "50-TAGE-SCHNITT",
+   "wert": "382,39 $",
+   "jetzt": "JETZT 355,26 $",
+   "farbe": "rot",
+   "richtung": "hoch",
+   "text": "KURS DARUNTER"
+  },
+  {
+   "wort": 129,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "rot",
+   "prozent": 55,
+   "z1": "ABVER-",
+   "z2": "KAUF",
+   "fuss": "AUSLÖSER: SCHLUSS < 352 $"
+  },
+  {
+   "wort": 134,
+   "typ": "level",
+   "pill": "ZIEL ABVERKAUF",
+   "wert": "338,15 $",
+   "jetzt": "JETZT 355,26 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "TIEF VOM 05.11."
+  },
+  {
+   "wort": 150,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 45,
+   "z1": "ERHO-",
+   "z2": "LUNG",
+   "fuss": "AUSLÖSER: SCHLUSS > 382 $"
+  },
+  {
+   "wort": 155,
+   "typ": "level",
+   "pill": "TAGESSCHLUSS DARÜBER",
+   "wert": "382,39 $",
+   "jetzt": "JETZT 355,26 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "50-TAGE-SCHNITT"
+  },
+  {
+   "wort": 165,
+   "typ": "ziele",
+   "pill": "ZIEL ERHOLUNG",
+   "richtung": "hoch",
+   "ziele": [
+    388.94,
+    410.65
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 172,
+   "typ": "mascot",
+   "z1": "FUSION VORBEI",
+   "z2": "JETZT ZÄHLT DAS GESCHÄFT",
+   "farbe": "gruen",
+   "size2": 70
+  },
+  {
+   "wort": 183,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "388,94 $",
+     "text": "ZIEL ERHOLUNG",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "382,39 $",
+     "text": "50-TAGE-SCHNITT",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "355,26 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "352,00 $",
+     "text": "ABVERKAUF-AUSLÖSER",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "338,15 $",
+     "text": "ZIEL ABVERKAUF",
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 194,
+   "typ": "final",
+   "z1": "ABVERKAUF",
+   "z2": "ODER ERHOLUNG?",
+   "pills": [
+    "1 · ABVERKAUF 55 %",
+    "2 · ERHOLUNG 45 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}

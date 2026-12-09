@@ -24,18 +24,23 @@
   "hinweis": "Creator Rewards verlangt Videos >= 60 s. Historisch: Videos >= 55 s Median 775 Aufrufe vs. 359 bei < 55 s (zeitlich überlagert vom Reichweitenrückgang, nicht bewiesen)."
  },
  "stimme": {
-  "name": "seraphina",
-  "speed": 1.35,
-  "rate": "+0%",
-  "status": "08.12.: Nutzer will Florian nicht mehr; Seraphina (de-DE-SeraphinaMultilingualNeural) ab spacex_0812; Seraphina spricht langsamer (138 Wörter/min bei 1,25x) → 1,35x",
+  "name": "brian_oder_ava",
+  "erlaubt": [
+   "brian",
+   "ava"
+  ],
+  "speed": 1.25,
+  "rate": "+12%",
+  "status": "09.12.2026: Nutzer erlaubt NUR noch diese 2 Stimmen (Brian = männlich, Stimme aus bitcoin_drama_1204; Ava = weiblich, Stimme aus solana_1205). Seraphina/Florian/Killian/Conrad/Katja/Amala nicht mehr verwenden. Tempo wie in den vom Nutzer gewählten Videos (rate +12 %, speed 1,25), Pausenkürzung v2 bleibt an.",
+  "wechsel": "Brian Standard; Ava im Wechsel (z. B. Tage mit geraden Datum) oder wenn der Nutzer sie wählt",
   "zahlen": "Zahlen im Text als EIN Wort schreiben (einundfünfzigtausendneunhundert), Prozent als Wort",
-  "verboten": "keine französischen oder englischen Stimmen für deutsche Videos",
+  "verboten": "keine französischen Stimmen; keine anderen deutschen Stimmen außer auf ausdrücklichen Wunsch des Nutzers",
   "pausen": "bauen.py kürzt Pausen der TTS-Stimme automatisch (Satzende max. 0,38 s, Komma 0,26 s, sonst 0,20 s Quellzeit) – Ursache des 'stockenden' Klangs: edge-tts setzte bis zu 0,88 s Pausen nach jedem Satz (Test 08.12.: 25 Pausen > 0,55 s, 142 Wörter/min; danach 161 Wörter/min, 70 s)."
  },
  "auftrag_json": {
-  "stimme": "seraphina",
-  "speed": 1.35,
-  "rate": "+0%",
+  "stimme": "brian",
+  "speed": 1.25,
+  "rate": "+12%",
   "musik": 0.3,
   "sfx": 0.55,
   "version": "v2",
