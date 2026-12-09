@@ -248,6 +248,49 @@
       ],
       "titel": "Anthropic: Neues Hoch oder Lock-up-Crash?",
       "geplant_utc": "2026-12-09T08:58:00Z"
+    },
+    {
+      "name": "markt_0912",
+      "thema": "Krypto-Gesamtmarkt",
+      "erstellt": "2026-12-09T11:24:00Z",
+      "produktionsversion": "v2",
+      "stimme": "seraphina",
+      "sprechtempo": 1.35,
+      "laenge_s": 86.3,
+      "szenen": 18,
+      "szenen_laenge_avg_s": 4.79,
+      "hook_typ": "zahl",
+      "animationen": [
+        "hook",
+        "save",
+        "mascot",
+        "bigpct",
+        "line",
+        "mascot",
+        "vs",
+        "mascot",
+        "level",
+        "bigpct",
+        "save",
+        "szenario",
+        "ziele",
+        "szenario",
+        "szenario",
+        "mascot",
+        "marken",
+        "final"
+      ],
+      "musikstil": "standard",
+      "cover_typ": "logo",
+      "qualitaetsindex": 79.2,
+      "experiment": [
+        "E1",
+        "E2",
+        "Q3"
+      ],
+      "titel": "1,75 Bio. $ bei Angst 7: Gegenbewegung oder neues Tief?",
+      "geplant_utc": "2026-12-09T17:00:00Z",
+      "manuell": true
     }
   ]
 }
