@@ -1,0 +1,154 @@
+{
+ "nachlauf": 1.5,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "NEAR",
+   "symbol": "N",
+   "farbe": "cyan",
+   "sub": "−4,6 % IN 24H",
+   "sub_farbe": "rot",
+   "p0": 2.99,
+   "p1": 2.85,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 15,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 25,
+   "typ": "bigpct",
+   "wert": -8.1,
+   "farbe": "rot",
+   "pill": "3,10 $ → 2,85 $",
+   "label": "SEIT LETZTEM VIDEO (7 TAGE)"
+  },
+  {
+   "wort": 44,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "−52 % VOM HOCH",
+   "hoch": "5,90 $",
+   "jetzt": "2,85 $",
+   "achse": ["SEP", "OKT", "NOV", "DEZ"],
+   "farbe": "rot",
+   "rot": true
+  },
+  {
+   "wort": 58,
+   "typ": "rsi",
+   "wert": 43
+  },
+  {
+   "wort": 77,
+   "typ": "level",
+   "pill": "MARKE AUS LETZTEM VIDEO",
+   "wert": "2,574 $",
+   "jetzt": "JETZT 2,85 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "HÄLT TROTZ RÜCKGANG"
+  },
+  {
+   "wort": 97,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 105,
+   "typ": "elliott",
+   "punkte": [[170, 470], [320, 650], [410, 560], [620, 820], [720, 730], [860, 980]],
+   "labels": [
+    {"text": "1", "x": 320, "y": 695, "t": 0.8},
+    {"text": "2", "x": 410, "y": 515, "t": 1.1},
+    {"text": "3", "x": 620, "y": 865, "t": 1.4},
+    {"text": "4", "x": 720, "y": 685, "t": 1.7},
+    {"text": "5", "x": 860, "y": 1025, "t": 2.0}
+   ]
+  },
+  {
+   "wort": 118,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 46,
+   "z1": "ERHOLUNG",
+   "z2": "SETZT SICH FORT",
+   "fuss": "ZIELE 3,255 $ / 3,52 $"
+  },
+  {
+   "wort": 123,
+   "typ": "ziele",
+   "pill": "ZIELE ERHOLUNG",
+   "richtung": "hoch",
+   "ziele": [3.255, 3.52],
+   "nk": 2
+  },
+  {
+   "wort": 135,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 30,
+   "z1": "FORTSETZUNG",
+   "z2": "BRUCH UNTER 2,574 $",
+   "fuss": "AUSLÖSER: SCHLUSS < 2,574 $"
+  },
+  {
+   "wort": 147,
+   "typ": "domino",
+   "pill": "DOMINO-SZENARIO",
+   "richtung": "runter",
+   "stufen": [
+    {"preis": "2,574 $", "text": "MARKE BRICHT"},
+    {"preis": "2,494 $", "text": "NÄCHSTE MARKE"},
+    {"preis": "2,195 $", "text": "ZWEITE MARKE"}
+   ]
+  },
+  {
+   "wort": 157,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "weiss",
+   "prozent": 24,
+   "z1": "DIE",
+   "z2": "ECHTE WENDE",
+   "fuss": "ZIELE 4,315 $ / 5,908 $"
+  },
+  {
+   "wort": 164,
+   "typ": "level",
+   "pill": "WENDE-AUSLÖSER",
+   "wert": "3,697 $",
+   "jetzt": "JETZT 2,85 $",
+   "farbe": "weiss",
+   "richtung": "hoch",
+   "text": "TAGESSCHLUSS DARÜBER"
+  },
+  {
+   "wort": 171,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {"preis": "3,697 $", "text": "WENDE", "farbe": "weiss"},
+    {"preis": "3,255 $", "text": "ZIEL ERHOLUNG", "farbe": "gruen"},
+    {"preis": "2,850 $", "text": "JETZT", "farbe": "grau"},
+    {"preis": "2,574 $", "text": "ENTSCHEIDEND", "farbe": "gelb", "hl": true}
+   ]
+  },
+  {
+   "wort": 184,
+   "typ": "final",
+   "z1": "HÄLT DER BODEN?",
+   "z2": "ODER NEUER RUTSCH?",
+   "pills": ["1 · ERHOLUNG 46 %", "2 · FORTSETZUNG 30 %"],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
