@@ -1,0 +1,40 @@
+{
+ "video": "tesla_0912_brian.mp4",
+ "dauer_s": 77.6,
+ "qualitaetsindex_vorlaeufig": 96.0,
+ "stufe": "referenzkandidat",
+ "freigabe": true,
+ "blocker": [],
+ "hinweise": [],
+ "teilnoten": {
+  "stimme_klang": 100,
+  "schnitt_dynamik": 80,
+  "hook": 100,
+  "spannung_dramaturgie": 100,
+  "untertitel": 100,
+  "musik_sound": 100
+ },
+ "gemessen": {
+  "lufs": -14.3,
+  "true_peak_db": -1.9,
+  "stille_luecken": 0,
+  "woerter_pro_min": 163,
+  "pausen_ueber_055s": 0,
+  "laengste_pause_s": 0.31,
+  "szenen": 20,
+  "szene_avg_s": 3.88,
+  "szene_max_s": 6.53,
+  "szenen_ueber_6s": 2
+ },
+ "nicht_technisch_geprueft": [
+  "animationen_grafik",
+  "inhalt_richtigkeit",
+  "cover_marke"
+ ],
+ "manuell": {
+  "animationen_grafik": null,
+  "inhalt_richtigkeit": null,
+  "cover_marke": null
+ },
+ "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat."
+}

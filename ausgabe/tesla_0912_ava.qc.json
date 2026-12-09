@@ -1,0 +1,40 @@
+{
+ "video": "tesla_0912_ava.mp4",
+ "dauer_s": 67.28,
+ "qualitaetsindex_vorlaeufig": 98.5,
+ "stufe": "referenzkandidat",
+ "freigabe": true,
+ "blocker": [],
+ "hinweise": [],
+ "teilnoten": {
+  "stimme_klang": 100,
+  "schnitt_dynamik": 92,
+  "hook": 100,
+  "spannung_dramaturgie": 100,
+  "untertitel": 100,
+  "musik_sound": 100
+ },
+ "gemessen": {
+  "lufs": -14.8,
+  "true_peak_db": -1.8,
+  "stille_luecken": 0,
+  "woerter_pro_min": 189,
+  "pausen_ueber_055s": 0,
+  "laengste_pause_s": 0.3,
+  "szenen": 20,
+  "szene_avg_s": 3.36,
+  "szene_max_s": 5.58,
+  "szenen_ueber_6s": 0
+ },
+ "nicht_technisch_geprueft": [
+  "animationen_grafik",
+  "inhalt_richtigkeit",
+  "cover_marke"
+ ],
+ "manuell": {
+  "animationen_grafik": null,
+  "inhalt_richtigkeit": null,
+  "cover_marke": null
+ },
+ "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat."
+}
