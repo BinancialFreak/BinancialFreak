@@ -1,0 +1,149 @@
+{
+ "nachlauf": 1.5,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Anthropic",
+   "symbol": "A",
+   "farbe": "orange",
+   "sub": "+1,0 % AM TAG",
+   "sub_farbe": "gruen",
+   "p0": 115.68,
+   "p1": 116.80,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 12,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 22,
+   "typ": "bigpct",
+   "wert": 40.7,
+   "farbe": "gruen",
+   "pill": "83 $ → 116,80 $",
+   "label": "SEIT DEM BÖRSENGANG"
+  },
+  {
+   "wort": 38,
+   "typ": "line",
+   "titel": "SEIT ERSTNOTIZ",
+   "pill": "−9 % VOM HOCH",
+   "hoch": "128,27 $",
+   "jetzt": "116,80 $",
+   "achse": ["19.11.", "", "09.12."],
+   "farbe": "orange",
+   "rot": false
+  },
+  {
+   "wort": 52,
+   "typ": "warn",
+   "z1": "NOCH ZU JUNG",
+   "z2": "KEINE WELLENANALYSE"
+  },
+  {
+   "wort": 67,
+   "typ": "level",
+   "pill": "NÄCHSTE MARKE",
+   "wert": "128,27 $",
+   "jetzt": "JETZT 116,80 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "HOCH SEIT ERSTNOTIZ"
+  },
+  {
+   "wort": 85,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 93,
+   "typ": "mascot",
+   "z1": "LOCK-UP-RISIKO",
+   "z2": "AB 15.12."
+  },
+  {
+   "wort": 98,
+   "typ": "level",
+   "pill": "KATALYSATOR",
+   "wert": "21.12.",
+   "jetzt": "NASDAQ 100",
+   "farbe": "cyan",
+   "richtung": "hoch",
+   "text": "AUFNAHME GEPLANT"
+  },
+  {
+   "wort": 107,
+   "typ": "level",
+   "pill": "KATALYSATOR",
+   "wert": "14.12.",
+   "jetzt": "RUSSELL 1000",
+   "farbe": "cyan",
+   "richtung": "hoch",
+   "text": "AUFNAHME GEPLANT"
+  },
+  {
+   "wort": 118,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "INDEX-RALLY",
+   "z2": "NEUES HOCH",
+   "fuss": "ZIEL ÜBER 128,27 $"
+  },
+  {
+   "wort": 127,
+   "typ": "ziele",
+   "pill": "ZIEL INDEX-RALLY",
+   "richtung": "hoch",
+   "ziele": [128.27, 140.0],
+   "nk": 2
+  },
+  {
+   "wort": 132,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "LOCK-UP-DRUCK",
+   "z2": "RICHTUNG AUSGABEPREIS",
+   "fuss": "RISIKO AB 15.12."
+  },
+  {
+   "wort": 141,
+   "typ": "domino",
+   "pill": "DOMINO-SZENARIO",
+   "richtung": "runter",
+   "stufen": [
+    {"preis": "116,80 $", "text": "JETZT"},
+    {"preis": "97,00 $", "text": "ERSTER SCHLUSS"},
+    {"preis": "83,00 $", "text": "AUSGABEPREIS"}
+   ]
+  },
+  {
+   "wort": 147,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {"preis": "128,27 $", "text": "HOCH", "farbe": "gruen"},
+    {"preis": "116,80 $", "text": "JETZT", "farbe": "grau"},
+    {"preis": "97,00 $", "text": "ERSTER SCHLUSS", "farbe": "gelb"},
+    {"preis": "83,00 $", "text": "AUSGABEPREIS", "farbe": "rot", "hl": true}
+   ]
+  },
+  {
+   "wort": 163,
+   "typ": "final",
+   "z1": "NEUES HOCH?",
+   "z2": "ODER LOCK-UP-DRUCK?",
+   "pills": ["1 · INDEX-RALLY 55 %", "2 · LOCK-UP-DRUCK 45 %"],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
