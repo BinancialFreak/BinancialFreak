@@ -1,14 +1,14 @@
 {
  "video": "tesla_0912.mp4",
  "dauer_s": 83.02,
- "qualitaetsindex_vorlaeufig": 89.9,
+ "qualitaetsindex_vorlaeufig": 94.5,
  "stufe": "hoch",
  "freigabe": true,
  "blocker": [],
  "hinweise": [],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 49,
+  "schnitt_dynamik": 72,
   "hook": 100,
   "spannung_dramaturgie": 100,
   "untertitel": 100,
@@ -21,10 +21,10 @@
   "woerter_pro_min": 153,
   "pausen_ueber_055s": 0,
   "laengste_pause_s": 0.28,
-  "szenen": 15,
-  "szene_avg_s": 5.53,
-  "szene_max_s": 10.71,
-  "szenen_ueber_6s": 6
+  "szenen": 20,
+  "szene_avg_s": 4.15,
+  "szene_max_s": 6.93,
+  "szenen_ueber_6s": 3
  },
  "nicht_technisch_geprueft": [
   "animationen_grafik",
