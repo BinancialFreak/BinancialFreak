@@ -36,12 +36,30 @@
    "b": "MONTAG: −10,4 % AM TAG"
   },
   {
+   "wort": 39,
+   "typ": "bigpct",
+   "wert": -10.4,
+   "farbe": "rot",
+   "pill": "SCHLUSS 07.12.",
+   "label": "AM MONTAG"
+  },
+  {
    "wort": 50,
    "typ": "bigpct",
    "wert": -13.5,
    "farbe": "rot",
    "pill": "355 $ JETZT",
    "label": "SEIT FREITAG · 3 TAGE"
+  },
+  {
+   "wort": 63,
+   "typ": "level",
+   "pill": "FREITAGSSCHLUSS",
+   "wert": "410,65 $",
+   "jetzt": "JETZT 355,26 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "−13,5 % IN 3 TAGEN"
   },
   {
    "wort": 70,
@@ -99,6 +117,16 @@
    "fuss": "AUSLÖSER: SCHLUSS < 352 $"
   },
   {
+   "wort": 134,
+   "typ": "level",
+   "pill": "ZIEL ABVERKAUF",
+   "wert": "338,15 $",
+   "jetzt": "JETZT 355,26 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "TIEF VOM 05.11."
+  },
+  {
    "wort": 150,
    "typ": "szenario",
    "pill": "SZENARIO 2",
@@ -107,6 +135,27 @@
    "z1": "ERHO-",
    "z2": "LUNG",
    "fuss": "AUSLÖSER: SCHLUSS > 382 $"
+  },
+  {
+   "wort": 155,
+   "typ": "level",
+   "pill": "TAGESSCHLUSS DARÜBER",
+   "wert": "382,39 $",
+   "jetzt": "JETZT 355,26 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "50-TAGE-SCHNITT"
+  },
+  {
+   "wort": 165,
+   "typ": "ziele",
+   "pill": "ZIEL ERHOLUNG",
+   "richtung": "hoch",
+   "ziele": [
+    388.94,
+    410.65
+   ],
+   "nk": 2
   },
   {
    "wort": 172,
