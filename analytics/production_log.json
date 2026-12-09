@@ -128,6 +128,46 @@
    "datenquelle": "Yahoo Finance via GitHub Actions (kurse/SPCX.json), Lock-up-Daten aus Websuche",
    "manuell": true,
    "posting": "Nutzer postet selbst"
+  },
+  {
+   "name": "near_1209",
+   "thema": "NEAR",
+   "erstellt": "2026-12-09T08:01:00Z",
+   "produktionsversion": "v2",
+   "stimme": "seraphina",
+   "sprechtempo": 1.35,
+   "laenge_s": 72.67,
+   "szenen": 16,
+   "szenen_laenge_avg_s": 4.54,
+   "hook_typ": "zahl",
+   "animationen": [
+    "hook",
+    "save",
+    "bigpct",
+    "line",
+    "rsi",
+    "level",
+    "save",
+    "elliott",
+    "szenario",
+    "ziele",
+    "szenario",
+    "domino",
+    "szenario",
+    "level",
+    "marken",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "hook-szene",
+   "qualitaetsindex": 91.2,
+   "experiment": [
+    "E1",
+    "E2",
+    "Q3"
+   ],
+   "titel": "Hält NEAR seine wichtigste Marke?",
+   "geplant_utc": "2026-12-09T09:00:00Z"
   }
  ]
 }
