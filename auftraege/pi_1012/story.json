@@ -158,7 +158,7 @@
    ]
   },
   {
-   "wort": 135,
+   "wort": 136,
    "typ": "szenario",
    "pill": "SZENARIO 1",
    "farbe": "gruen",
@@ -168,7 +168,7 @@
    "fuss": "SCHLUSS > 0,0510 $"
   },
   {
-   "wort": 148,
+   "wort": 149,
    "typ": "ziele",
    "pill": "ZIELE",
    "richtung": "hoch",
@@ -179,7 +179,7 @@
    "nk": 4
   },
   {
-   "wort": 157,
+   "wort": 158,
    "typ": "szenario",
    "pill": "SZENARIO 2",
    "farbe": "gelb",
@@ -189,7 +189,7 @@
    "fuss": "ZWISCHEN 0,0465 UND 0,0510 $"
   },
   {
-   "wort": 169,
+   "wort": 170,
    "typ": "szenario",
    "pill": "SZENARIO 3",
    "farbe": "rot",
@@ -199,7 +199,7 @@
    "fuss": "SCHLUSS < 0,0424 $"
   },
   {
-   "wort": 175,
+   "wort": 176,
    "typ": "level",
    "pill": "VORSICHT",
    "wert": "0,0424 $",
@@ -209,7 +209,7 @@
    "text": "DARUNTER: ZIEL 0,040 $"
   },
   {
-   "wort": 190,
+   "wort": 191,
    "typ": "marken",
    "titel": "DIE MARKEN",
    "zeilen": [
@@ -242,7 +242,7 @@
    ]
   },
   {
-   "wort": 197,
+   "wort": 198,
    "typ": "final",
    "z1": "ERHOLUNG",
    "z2": "ODER NEUES TIEF?",
