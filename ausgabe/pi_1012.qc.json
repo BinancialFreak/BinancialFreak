@@ -1,0 +1,42 @@
+{
+ "video": "pi_1012.mp4",
+ "dauer_s": 58.06,
+ "qualitaetsindex_vorlaeufig": 82.1,
+ "stufe": "veroeffentlichungsfaehig",
+ "freigabe": false,
+ "blocker": [
+  "Wortzahl Stimme 212 != Text 211 (Untertitel asynchron)"
+ ],
+ "hinweise": [],
+ "teilnoten": {
+  "stimme_klang": 100,
+  "schnitt_dynamik": 90,
+  "hook": 60,
+  "spannung_dramaturgie": 80,
+  "untertitel": 40,
+  "musik_sound": 100
+ },
+ "gemessen": {
+  "lufs": -14.3,
+  "true_peak_db": -1.6,
+  "stille_luecken": 0,
+  "woerter_pro_min": 225,
+  "pausen_ueber_055s": 0,
+  "laengste_pause_s": 0.16,
+  "szenen": 19,
+  "szene_avg_s": 3.06,
+  "szene_max_s": 5.81,
+  "szenen_ueber_6s": 0
+ },
+ "nicht_technisch_geprueft": [
+  "animationen_grafik",
+  "inhalt_richtigkeit",
+  "cover_marke"
+ ],
+ "manuell": {
+  "animationen_grafik": null,
+  "inhalt_richtigkeit": null,
+  "cover_marke": null
+ },
+ "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat."
+}
