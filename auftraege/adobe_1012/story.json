@@ -1,0 +1,192 @@
+{
+ "nachlauf": 1.6,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "ADOBE",
+   "symbol": "A",
+   "farbe": "rot",
+   "sub": "−8,6 % IN 2 TAGEN",
+   "sub_size": 56,
+   "sub_farbe": "rot",
+   "p0": 220.58,
+   "p1": 201.51,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 8,
+   "typ": "mascot",
+   "z1": "GUTE ZAHLEN,",
+   "z2": "ABSTURZ?",
+   "farbe": "rot"
+  },
+  {
+   "wort": 16,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 26,
+   "typ": "vs",
+   "frage": "PROGNOSE ENTTÄUSCHT",
+   "a": "ADOBE: CA. 28 MRD. $",
+   "b": "ANALYSTEN: CA. 29 MRD. $"
+  },
+  {
+   "wort": 51,
+   "typ": "bigpct",
+   "wert": -8.6,
+   "farbe": "rot",
+   "pill": "CA. 202 $ AKTUELL",
+   "label": "IN 2 TAGEN"
+  },
+  {
+   "wort": 57,
+   "typ": "line",
+   "titel": "SEIT JULI",
+   "pill": "−31 % VOM HOCH",
+   "hoch": "292,79 $",
+   "jetzt": "201,51 $",
+   "achse": [
+    "JUL",
+    "SEP",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true
+  },
+  {
+   "wort": 67,
+   "typ": "rsi",
+   "wert": 30
+  },
+  {
+   "wort": 80,
+   "typ": "level",
+   "pill": "ABO-WACHSTUM (ARR) 2027",
+   "wert": "CA. 3 %",
+   "jetzt": "2026: 9,5 %",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "DEUTLICH LANGSAMER"
+  },
+  {
+   "wort": 95,
+   "typ": "vs",
+   "frage": "KI-UMSATZ",
+   "a": "2026: ÜBER 450 MIO. $",
+   "b": "2027: ÜBER 850 MIO. $"
+  },
+  {
+   "wort": 102,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 110,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "rot",
+   "prozent": 60,
+   "z1": "WEITER",
+   "z2": "RUNTER",
+   "fuss": "AUSLÖSER: SCHLUSS < 197 $"
+  },
+  {
+   "wort": 122,
+   "typ": "level",
+   "pill": "ZIEL ABWÄRTS",
+   "wert": "190,12 $",
+   "jetzt": "JETZT 201,51 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "TIEF VOM JUNI"
+  },
+  {
+   "wort": 131,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 40,
+   "z1": "ERHO-",
+   "z2": "LUNG",
+   "fuss": "AUSLÖSER: SCHLUSS > 208 $"
+  },
+  {
+   "wort": 136,
+   "typ": "level",
+   "pill": "TAGESSCHLUSS DARÜBER",
+   "wert": "208 $",
+   "jetzt": "JETZT 201,51 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "SCHLUSS VOM 09.12."
+  },
+  {
+   "wort": 144,
+   "typ": "level",
+   "pill": "ZIEL ERHOLUNG",
+   "wert": "225 $",
+   "jetzt": "JETZT 201,51 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "20-TAGE-SCHNITT"
+  },
+  {
+   "wort": 152,
+   "typ": "mascot",
+   "z1": "ENTSCHEIDEND:",
+   "z2": "WACHSTUM",
+   "farbe": "cyan"
+  },
+  {
+   "wort": 167,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "225 $",
+     "text": "ZIEL ERHOLUNG",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "208 $",
+     "text": "AUSLÖSER",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "202 $",
+     "text": "AKTUELL",
+     "farbe": "grau"
+    },
+    {
+     "preis": "197 $",
+     "text": "AUSLÖSER",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "190 $",
+     "text": "TIEF JUNI",
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 178,
+   "typ": "final",
+   "z1": "CHANCE ODER",
+   "z2": "KI-VERLIERER?",
+   "pills": [
+    "ERHOLUNG 40 %",
+    "WEITER RUNTER 60 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
