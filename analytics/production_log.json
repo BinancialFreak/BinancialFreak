@@ -332,6 +332,49 @@
    ],
    "titel": "Hyperliquid: Steht jetzt die Wende?",
    "geplant_utc": "2026-12-10T09:00:00Z"
+  },
+  {
+   "name": "markt_1012",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-10T11:26:00Z",
+   "produktionsversion": "v2",
+   "stimme": "ava",
+   "sprechtempo": 1.16,
+   "laenge_s": 76.55,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.03,
+   "hook_typ": "zahl",
+   "animationen": [
+    "hook",
+    "save",
+    "warn",
+    "level",
+    "bigpct",
+    "line",
+    "mascot",
+    "vs",
+    "warn",
+    "level",
+    "save",
+    "level",
+    "szenario",
+    "ziele",
+    "szenario",
+    "szenario",
+    "mascot",
+    "marken",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "logo",
+   "qualitaetsindex": 94.3,
+   "experiment": [
+    "E1",
+    "E2"
+   ],
+   "titel": "Krypto: Wende-Marke geknackt – oder Fehlausbruch?",
+   "geplant_utc": "2026-12-10T17:00:00Z",
+   "manuell": true
   }
  ]
 }
