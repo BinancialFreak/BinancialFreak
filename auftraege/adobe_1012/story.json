@@ -36,7 +36,14 @@
    "b": "ANALYSTEN: CA. 29 MRD. $"
   },
   {
-   "wort": 51,
+   "wort": 44,
+   "typ": "mascot",
+   "z1": "ANALYSTEN",
+   "z2": "ERWARTETEN MEHR",
+   "farbe": "gelb"
+  },
+  {
+   "wort": 49,
    "typ": "bigpct",
    "wert": -8.6,
    "farbe": "rot",
