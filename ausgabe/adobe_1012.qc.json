@@ -1,29 +1,29 @@
 {
  "video": "adobe_1012.mp4",
  "dauer_s": 70.04,
- "qualitaetsindex_vorlaeufig": 96.1,
+ "qualitaetsindex_vorlaeufig": 95.8,
  "stufe": "referenzkandidat",
  "freigabe": true,
  "blocker": [],
  "hinweise": [],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 81,
+  "schnitt_dynamik": 79,
   "hook": 100,
   "spannung_dramaturgie": 100,
   "untertitel": 100,
   "musik_sound": 100
  },
  "gemessen": {
-  "lufs": -14.2,
-  "true_peak_db": -2.2,
+  "lufs": -14.1,
+  "true_peak_db": -2.0,
   "stille_luecken": 0,
   "woerter_pro_min": 168,
   "pausen_ueber_055s": 0,
   "laengste_pause_s": 0.31,
-  "szenen": 18,
-  "szene_avg_s": 3.89,
-  "szene_max_s": 9.17,
+  "szenen": 19,
+  "szene_avg_s": 3.69,
+  "szene_max_s": 6.68,
   "szenen_ueber_6s": 2
  },
  "nicht_technisch_geprueft": [
