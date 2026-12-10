@@ -1,0 +1,236 @@
+{
+ "nachlauf": 1.5,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "HYPE",
+   "symbol": "H",
+   "farbe": "gruen",
+   "sub": "+6,1 % IN 24H",
+   "sub_farbe": "gruen",
+   "p0": 59.19,
+   "p1": 62.80,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 18,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 28,
+   "typ": "vs",
+   "frage": "HEUTE · 24 STUNDEN",
+   "a": "HYPE +6,1 %",
+   "b": "BTC +2,0 % · MARKT −0,8 %"
+  },
+  {
+   "wort": 45,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "−35 % VOM HOCH",
+   "hoch": "96,35 $",
+   "jetzt": "62,80 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "gruen",
+   "rot": true
+  },
+  {
+   "wort": 59,
+   "typ": "rsi",
+   "wert": 48
+  },
+  {
+   "wort": 64,
+   "typ": "level",
+   "pill": "LETZTES TIEF",
+   "wert": "57,60 $",
+   "jetzt": "DAVOR 57,91 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "MINIMAL TIEFER"
+  },
+  {
+   "wort": 78,
+   "typ": "level",
+   "pill": "RSI BEIM TIEF",
+   "wert": "39",
+   "jetzt": "DAVOR 27",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "BULLISHE DIVERGENZ"
+  },
+  {
+   "wort": 97,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 105,
+   "typ": "elliott",
+   "punkte": [
+    [
+     150,
+     560
+    ],
+    [
+     300,
+     420
+    ],
+    [
+     420,
+     560
+    ],
+    [
+     560,
+     700
+    ],
+    [
+     700,
+     760
+    ]
+   ],
+   "labels": [
+    {
+     "text": "4",
+     "x": 300,
+     "y": 390,
+     "t": 0.6
+    },
+    {
+     "text": "5",
+     "x": 560,
+     "y": 735,
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "wort": 120,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "weiss",
+   "prozent": 45,
+   "z1": "DIE",
+   "z2": "ECHTE WENDE",
+   "fuss": "ZIELE 64,82 $ / 69,28 $"
+  },
+  {
+   "wort": 130,
+   "typ": "ziele",
+   "pill": "ZIELE WENDE",
+   "richtung": "hoch",
+   "ziele": [
+    64.82,
+    69.28
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 136,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 35,
+   "z1": "GEGENBEWEGUNG",
+   "z2": "LÄUFT WEITER",
+   "fuss": "ZIELE 60,36 $ / 62,06 $"
+  },
+  {
+   "wort": 146,
+   "typ": "ziele",
+   "pill": "ZIELE GEGENBEWEGUNG",
+   "richtung": "hoch",
+   "ziele": [
+    60.36,
+    62.06
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 153,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "gelb",
+   "prozent": 20,
+   "z1": "FORTSETZUNG",
+   "z2": "BRUCH UNTER 57 $",
+   "fuss": "AUSLÖSER: SCHLUSS < 57,02 $"
+  },
+  {
+   "wort": 161,
+   "typ": "domino",
+   "pill": "DOMINO-SZENARIO",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "57,02 $",
+     "text": "MARKE BRICHT"
+    },
+    {
+     "preis": "54,42 $",
+     "text": "ERSTES ZIEL"
+    },
+    {
+     "preis": "50,38 $",
+     "text": "ZWEITES ZIEL"
+    }
+   ]
+  },
+  {
+   "wort": 166,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "62,68 $",
+     "text": "WENDE-AUSLÖSER",
+     "farbe": "weiss",
+     "hl": true
+    },
+    {
+     "preis": "62,80 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "57,60 $",
+     "text": "TIEF",
+     "farbe": "rot"
+    },
+    {
+     "preis": "57,02 $",
+     "text": "ENTSCHEIDEND",
+     "farbe": "gelb"
+    }
+   ]
+  },
+  {
+   "wort": 182,
+   "typ": "warn",
+   "z1": "KEINE ANLAGEBERATUNG",
+   "z2": "NUR MEINE ANALYSE",
+   "z3": "KEIN KAUF- ODER VERKAUFSRAT"
+  },
+  {
+   "wort": 189,
+   "typ": "final",
+   "z1": "WENDE JETZT?",
+   "z2": "ODER NOCH GEGENBEWEGUNG?",
+   "pills": [
+    "1 · WENDE 45 %",
+    "2 · GEGENBEWEGUNG 35 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
