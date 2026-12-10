@@ -1,0 +1,257 @@
+{
+ "nachlauf": 1.6,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "PI NETWORK",
+   "symbol": "P",
+   "farbe": "gelb",
+   "sub": "17,4 MIO PI FREI",
+   "sub_size": 56,
+   "sub_farbe": "gelb",
+   "p0": 0.0444,
+   "p1": 0.0494,
+   "nk": 4,
+   "einheit": "$"
+  },
+  {
+   "wort": 10,
+   "typ": "mascot",
+   "z1": "KOMMT DER",
+   "z2": "CRASH?",
+   "farbe": "rot",
+   "size2": 150
+  },
+  {
+   "wort": 18,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 28,
+   "typ": "bigpct",
+   "wert": -49.6,
+   "farbe": "rot",
+   "pill": "0,0494 $ JETZT",
+   "label": "VOM 90-TAGE-HOCH"
+  },
+  {
+   "wort": 35,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "−49 % VOM HOCH",
+   "hoch": "0,098 $",
+   "jetzt": "0,0494 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true
+  },
+  {
+   "wort": 44,
+   "typ": "vs",
+   "frage": "HEUTE · 24 STUNDEN",
+   "a": "PI +2 %",
+   "b": "BTC NUR +0,2 %"
+  },
+  {
+   "wort": 58,
+   "typ": "mascot",
+   "z1": "FREISCHALTUNG",
+   "z2": "10.–12. DEZEMBER",
+   "farbe": "gelb",
+   "size2": 90
+  },
+  {
+   "wort": 72,
+   "typ": "rsi",
+   "wert": 42
+  },
+  {
+   "wort": 88,
+   "typ": "bigpct",
+   "wert": 0.15,
+   "farbe": "gelb",
+   "pill": "DER UMLAUFENDEN MENGE",
+   "label": "NUR DER UNLOCK"
+  },
+  {
+   "wort": 105,
+   "typ": "mascot",
+   "z1": "≈ 860.000 $",
+   "z2": "MUSS ERST BEANSPRUCHT WERDEN",
+   "farbe": "gelb",
+   "size2": 70
+  },
+  {
+   "wort": 112,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 120,
+   "typ": "elliott",
+   "punkte": [
+    [
+     170,
+     470
+    ],
+    [
+     320,
+     700
+    ],
+    [
+     410,
+     590
+    ],
+    [
+     620,
+     900
+    ],
+    [
+     720,
+     790
+    ],
+    [
+     860,
+     1060
+    ]
+   ],
+   "labels": [
+    {
+     "text": "1",
+     "x": 320,
+     "y": 745,
+     "t": 0.8
+    },
+    {
+     "text": "2",
+     "x": 410,
+     "y": 545,
+     "t": 1.1
+    },
+    {
+     "text": "3",
+     "x": 620,
+     "y": 945,
+     "t": 1.4
+    },
+    {
+     "text": "4",
+     "x": 720,
+     "y": 745,
+     "t": 1.7
+    },
+    {
+     "text": "5",
+     "x": 860,
+     "y": 1105,
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "wort": 135,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 40,
+   "z1": "DIE",
+   "z2": "ERHOLUNG",
+   "fuss": "SCHLUSS > 0,0510 $"
+  },
+  {
+   "wort": 148,
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "richtung": "hoch",
+   "ziele": [
+    0.06,
+    0.055
+   ],
+   "nk": 4
+  },
+  {
+   "wort": 157,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 35,
+   "z1": "SEIT-",
+   "z2": "WÄRTS",
+   "fuss": "ZWISCHEN 0,0465 UND 0,0510 $"
+  },
+  {
+   "wort": 169,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 25,
+   "z1": "DIE",
+   "z2": "FORTSETZUNG",
+   "fuss": "SCHLUSS < 0,0424 $"
+  },
+  {
+   "wort": 175,
+   "typ": "level",
+   "pill": "VORSICHT",
+   "wert": "0,0424 $",
+   "jetzt": "JETZT 0,0494 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "DARUNTER: ZIEL 0,040 $"
+  },
+  {
+   "wort": 190,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "0,0550 $",
+     "text": "ZIEL",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "0,0510 $",
+     "text": "ERHOLUNG",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "0,0494 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "0,0465 $",
+     "text": "SUPPORT",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "0,0424 $",
+     "text": "TIEF 04.12.",
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 197,
+   "typ": "final",
+   "z1": "ERHOLUNG",
+   "z2": "ODER NEUES TIEF?",
+   "pills": [
+    "1 · ERHOLUNG 40 %",
+    "2 · SEITWÄRTS 35 %",
+    "3 · FORTSETZUNG 25 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
