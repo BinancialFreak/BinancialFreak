@@ -1,31 +1,29 @@
 {
  "video": "markt_1012.mp4",
- "dauer_s": 65.06,
- "qualitaetsindex_vorlaeufig": 93.0,
- "stufe": "hoch",
- "freigabe": false,
- "blocker": [
-  "Wortzahl Stimme 196 != Text 194 (Untertitel asynchron)"
- ],
+ "dauer_s": 76.55,
+ "qualitaetsindex_vorlaeufig": 97.8,
+ "stufe": "referenzkandidat",
+ "freigabe": true,
+ "blocker": [],
  "hinweise": [],
  "teilnoten": {
-  "stimme_klang": 97,
-  "schnitt_dynamik": 88,
+  "stimme_klang": 100,
+  "schnitt_dynamik": 89,
   "hook": 100,
   "spannung_dramaturgie": 100,
-  "untertitel": 40,
+  "untertitel": 100,
   "musik_sound": 100
  },
  "gemessen": {
   "lufs": -14.6,
-  "true_peak_db": -1.4,
+  "true_peak_db": -1.7,
   "stille_luecken": 0,
-  "woerter_pro_min": 185,
+  "woerter_pro_min": 159,
   "pausen_ueber_055s": 0,
-  "laengste_pause_s": 0.16,
+  "laengste_pause_s": 0.34,
   "szenen": 19,
-  "szene_avg_s": 3.42,
-  "szene_max_s": 6.06,
+  "szene_avg_s": 4.03,
+  "szene_max_s": 6.64,
   "szenen_ueber_6s": 1
  },
  "nicht_technisch_geprueft": [
