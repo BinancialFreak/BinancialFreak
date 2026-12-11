@@ -1,31 +1,29 @@
 {
  "video": "nvidia_1112.mp4",
- "dauer_s": 62.67,
- "qualitaetsindex_vorlaeufig": 80.5,
+ "dauer_s": 69.41,
+ "qualitaetsindex_vorlaeufig": 84.3,
  "stufe": "veroeffentlichungsfaehig",
- "freigabe": false,
- "blocker": [
-  "Wortzahl Stimme 184 != Text 183 (Untertitel asynchron)"
- ],
+ "freigabe": true,
+ "blocker": [],
  "hinweise": [],
  "teilnoten": {
   "stimme_klang": 100,
   "schnitt_dynamik": 92,
   "hook": 30,
   "spannung_dramaturgie": 100,
-  "untertitel": 40,
+  "untertitel": 100,
   "musik_sound": 100
  },
  "gemessen": {
-  "lufs": -14.4,
-  "true_peak_db": -2.1,
+  "lufs": -14.2,
+  "true_peak_db": -1.8,
   "stille_luecken": 0,
-  "woerter_pro_min": 181,
+  "woerter_pro_min": 172,
   "pausen_ueber_055s": 0,
-  "laengste_pause_s": 0.17,
-  "szenen": 17,
-  "szene_avg_s": 3.69,
-  "szene_max_s": 8.6,
+  "laengste_pause_s": 0.3,
+  "szenen": 19,
+  "szene_avg_s": 3.65,
+  "szene_max_s": 6.21,
   "szenen_ueber_6s": 1
  },
  "nicht_technisch_geprueft": [
