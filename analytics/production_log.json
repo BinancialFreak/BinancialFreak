@@ -375,6 +375,47 @@
    "titel": "Krypto: Wende-Marke geknackt – oder Fehlausbruch?",
    "geplant_utc": "2026-12-10T17:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "bitcoin_1211",
+   "thema": "Bitcoin",
+   "erstellt": "2026-12-11T07:05:34Z",
+   "produktionsversion": "v2",
+   "stimme": "brian",
+   "sprechtempo": 1.25,
+   "laenge_s": 81.5,
+   "szenen": 17,
+   "szenen_laenge_avg_s": 4.79,
+   "hook_typ": "frage",
+   "animationen": [
+    "hook",
+    "save",
+    "level",
+    "vs",
+    "line",
+    "rsi",
+    "elliott",
+    "domino",
+    "save",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "szenario",
+    "marken",
+    "warn",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "logo",
+   "qualitaetsindex": 91.3,
+   "experiment": [
+    "E1",
+    "E2"
+   ],
+   "titel": "Bitcoin: Hält die Wende oder kommt der Rückfall?",
+   "geplant_utc": "2026-12-11T09:00:00Z",
+   "manuell": true
   }
  ]
 }
