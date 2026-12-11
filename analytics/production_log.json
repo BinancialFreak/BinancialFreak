@@ -416,6 +416,50 @@
    "titel": "Bitcoin: Hält die Wende oder kommt der Rückfall?",
    "geplant_utc": "2026-12-11T09:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "markt_1112",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-11T11:40:00Z",
+   "produktionsversion": "v2",
+   "stimme": "brian",
+   "sprechtempo": 1.25,
+   "laenge_s": 75.9,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 3.8,
+   "hook_typ": "zahl_frage",
+   "animationen": [
+    "hook",
+    "save",
+    "warn",
+    "level",
+    "bigpct",
+    "line",
+    "mascot",
+    "vs",
+    "domino",
+    "save",
+    "level",
+    "warn",
+    "level",
+    "szenario",
+    "ziele",
+    "szenario",
+    "szenario",
+    "marken",
+    "mascot",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "logo",
+   "qualitaetsindex": 95.7,
+   "experiment": [
+    "E1",
+    "E2"
+   ],
+   "titel": "Krypto −6 % in 7 Tagen: Hält diese Marke?",
+   "geplant_utc": "2026-12-11T17:00:00Z",
+   "manuell": true
   }
  ]
 }
