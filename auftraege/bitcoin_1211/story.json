@@ -1,0 +1,222 @@
+{
+ "nachlauf": 1.5,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "-4 % IN 24H",
+   "sub_size": 56,
+   "sub_farbe": "rot",
+   "p0": 48762,
+   "p1": 46891,
+   "nk": 0,
+   "einheit": "$"
+  },
+  {
+   "wort": 13,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 23,
+   "typ": "level",
+   "pill": "KRITISCHE MARKE",
+   "pill_farbe": "gelb",
+   "wert": "46.796 $",
+   "jetzt": "JETZT 46.891 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KNAPP DARÜBER"
+  },
+  {
+   "wort": 41,
+   "typ": "vs",
+   "frage": "HEUTE · KRYPTOMARKT",
+   "a": "BITCOIN -4 %",
+   "b": "GESAMTMARKT -6 %"
+  },
+  {
+   "wort": 56,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-46 % VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "86.490 $",
+   "jetzt": "46.891 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "orange",
+   "rot": true,
+   "serie": "tage90"
+  },
+  {
+   "wort": 68,
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 33
+  },
+  {
+   "wort": 81,
+   "typ": "elliott",
+   "punkte": [
+    [
+     150,
+     850
+    ],
+    [
+     500,
+     500
+    ],
+    [
+     930,
+     1050
+    ]
+   ],
+   "labels": [
+    {
+     "text": "3",
+     "x": 150,
+     "y": 895,
+     "t": 0.3,
+     "farbe": "rot"
+    },
+    {
+     "text": "4 (H4)",
+     "x": 500,
+     "y": 455,
+     "t": 0.9,
+     "farbe": "gruen"
+    },
+    {
+     "text": "5 (T5)",
+     "x": 930,
+     "y": 1090,
+     "t": 1.6,
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 94,
+   "typ": "domino",
+   "pill": "HEUTE SCHON PASSIERT",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "46.796 $",
+     "text": "MARKE GEBROCHEN"
+    },
+    {
+     "preis": "46.891 $",
+     "text": "SOFORT ZURÜCKEROBERT"
+    }
+   ]
+  },
+  {
+   "wort": 110,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 118,
+   "typ": "szenario",
+   "farbe": "gruen",
+   "pill": "SZENARIO 1 · 40 %",
+   "prozent": 40,
+   "z1": "WENDE BLEIBT AKTIV",
+   "z2": "HÄLT TAGESSCHLUSS ÜBER MARKE",
+   "fuss": "STOP: SCHLUSS UNTER 46.796 $"
+  },
+  {
+   "wort": 131,
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "richtung": "hoch",
+   "ziele": [
+    51918,
+    54207
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 135,
+   "typ": "szenario",
+   "farbe": "gelb",
+   "pill": "SZENARIO 2 · 35 %",
+   "prozent": 35,
+   "z1": "GEGENBEWEGUNG",
+   "z2": "FÄLLT SCHLUSS DARUNTER",
+   "fuss": "ZIELE 49.628 / 51.918 $"
+  },
+  {
+   "wort": 144,
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "richtung": "hoch",
+   "ziele": [
+    49628,
+    51918
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 148,
+   "typ": "szenario",
+   "farbe": "rot",
+   "pill": "SZENARIO 3 · 25 %",
+   "prozent": 25,
+   "z1": "FORTSETZUNG",
+   "z2": "BRUCH UNTER 42.218 $",
+   "fuss": "ZIELE 36.941 / 30.229 $"
+  },
+  {
+   "wort": 160,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "46.796 $",
+     "text": "ENTSCHEIDUNG HEUTE",
+     "hl": true,
+     "farbe": "gelb"
+    },
+    {
+     "preis": "50.125 $",
+     "text": "WENDE BESTÄTIGT",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "41.796 $",
+     "text": "BODEN UNGÜLTIG",
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 177,
+   "typ": "warn",
+   "z1": "NUR MEINE ANALYSE",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 184,
+   "typ": "final",
+   "z1": "HÄLT BITCOIN DIE WENDE?",
+   "z2": "ODER KOMMT DER RÜCKFALL?",
+   "pills": [
+    "1 · WENDE HÄLT",
+    "2 · RÜCKFALL"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
