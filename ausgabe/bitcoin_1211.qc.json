@@ -1,32 +1,32 @@
 {
  "video": "bitcoin_1211.mp4",
- "dauer_s": 79.7,
- "qualitaetsindex_vorlaeufig": 89.2,
+ "dauer_s": 81.5,
+ "qualitaetsindex_vorlaeufig": 94.3,
  "stufe": "hoch",
- "freigabe": false,
- "blocker": [
-  "Wortzahl Stimme 201 != Text 202 (Untertitel asynchron)"
+ "freigabe": true,
+ "blocker": [],
+ "hinweise": [
+  "Sprechtempo 149 Wörter/min außerhalb 150-230"
  ],
- "hinweise": [],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 66,
+  "schnitt_dynamik": 72,
   "hook": 100,
   "spannung_dramaturgie": 100,
-  "untertitel": 40,
+  "untertitel": 100,
   "musik_sound": 100
  },
  "gemessen": {
   "lufs": -14.1,
-  "true_peak_db": -1.9,
+  "true_peak_db": -1.8,
   "stille_luecken": 0,
-  "woerter_pro_min": 154,
+  "woerter_pro_min": 149,
   "pausen_ueber_055s": 0,
-  "laengste_pause_s": 0.17,
+  "laengste_pause_s": 0.3,
   "szenen": 17,
-  "szene_avg_s": 4.69,
-  "szene_max_s": 7.17,
-  "szenen_ueber_6s": 4
+  "szene_avg_s": 4.79,
+  "szene_max_s": 6.81,
+  "szenen_ueber_6s": 3
  },
  "nicht_technisch_geprueft": [
   "animationen_grafik",
