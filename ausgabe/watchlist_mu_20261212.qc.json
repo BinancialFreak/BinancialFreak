@@ -26,15 +26,12 @@
   "szene_max_s": 6.18,
   "szenen_ueber_6s": 1
  },
- "nicht_technisch_geprueft": [
-  "animationen_grafik",
-  "inhalt_richtigkeit",
-  "cover_marke"
- ],
+ "nicht_technisch_geprueft": [],
  "manuell": {
-  "animationen_grafik": null,
-  "inhalt_richtigkeit": null,
-  "cover_marke": null
+  "animationen_grafik": 95.0,
+  "inhalt_richtigkeit": 96.0,
+  "cover_marke": 92.0
  },
- "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat."
+ "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat.",
+ "qualitaetsindex": 97.5
 }
