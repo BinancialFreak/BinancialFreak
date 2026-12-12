@@ -1,0 +1,40 @@
+{
+ "video": "watchlist_ena_20261212.mp4",
+ "dauer_s": 68.51,
+ "qualitaetsindex_vorlaeufig": 97.0,
+ "stufe": "referenzkandidat",
+ "freigabe": true,
+ "blocker": [],
+ "hinweise": [],
+ "teilnoten": {
+  "stimme_klang": 100,
+  "schnitt_dynamik": 85,
+  "hook": 100,
+  "spannung_dramaturgie": 100,
+  "untertitel": 100,
+  "musik_sound": 100
+ },
+ "gemessen": {
+  "lufs": -14.0,
+  "true_peak_db": -1.8,
+  "stille_luecken": 0,
+  "woerter_pro_min": 183,
+  "pausen_ueber_055s": 0,
+  "laengste_pause_s": 0.3,
+  "szenen": 16,
+  "szene_avg_s": 4.28,
+  "szene_max_s": 7.24,
+  "szenen_ueber_6s": 2
+ },
+ "nicht_technisch_geprueft": [
+  "animationen_grafik",
+  "inhalt_richtigkeit",
+  "cover_marke"
+ ],
+ "manuell": {
+  "animationen_grafik": null,
+  "inhalt_richtigkeit": null,
+  "cover_marke": null
+ },
+ "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat."
+}
