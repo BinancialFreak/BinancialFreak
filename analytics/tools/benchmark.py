@@ -78,7 +78,7 @@ def main():
         rows = []
         for v in vids:
             m = messung(v, marke)
-            if m:
+            if m and not m.get("ausgefallen"):
                 rows.append((v, m, kennzahlen(v, m)))
         if not rows:
             continue
@@ -108,7 +108,7 @@ def main():
             "anzahl_videos": len(ergebnisse), "anzahl_organisch": len(org),
             "median_aufrufe_letzte10": st.median(letzte10) if letzte10 else None,
             "median_aufrufe_letzte30": st.median(letzte30) if letzte30 else None,
-            "median_like_rate_letzte10": round(st.median([e["kennzahlen"]["like_rate"] for e in org[-10:] if e["kennzahlen"]["like_rate"] is not None]), 2) if org else None,
+            "median_like_rate_letzte10": round(st.median(lr), 2) if (lr := [e["kennzahlen"]["like_rate"] for e in org[-10:] if e["kennzahlen"]["like_rate"] is not None]) else None,
             "kategorien": {
                 "bestes_gesamtvideo": [{"video_id": e["video_id"], "thema": e["thema"], "datum": e["datum"], "wert": e["performance_index"]} for e in mit_pi[:3]],
                 "meiste_organische_aufrufe": best("aufrufe", 3),

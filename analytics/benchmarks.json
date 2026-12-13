@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T22:57+00:00",
+ "stand": "2026-12-13T18:39+00:00",
  "regeln": [
   "Regeln (config/optimization_rules.json -> performance_index):",
   "- Vergleich nur bei gleicher Messmarke (6/12/24 h bzw. 'historisch').",
@@ -10,6 +10,452 @@
   "- Bezahlt vermutete Videos und Videos < 50 Aufrufe fließen nicht in Vergleichsgruppen/Bestenlisten ein."
  ],
  "marken": {
+  "12": {
+   "anzahl_videos": 3,
+   "anzahl_organisch": 3,
+   "median_aufrufe_letzte10": 151,
+   "median_aufrufe_letzte30": 151,
+   "median_like_rate_letzte10": 1.99,
+   "kategorien": {
+    "bestes_gesamtvideo": [],
+    "meiste_organische_aufrufe": [
+     {
+      "video_id": "7717976755704810774",
+      "thema": "Bitcoin",
+      "datum": "2026-12-11",
+      "wert": 295
+     },
+     {
+      "video_id": "7718095695458159894",
+      "thema": "Nvidia nur noch einen Dollar vom Novembertief – Abverkauf od",
+      "datum": "2026-12-11",
+      "wert": 151
+     },
+     {
+      "video_id": "7718094831171407126",
+      "thema": "Krypto-Gesamtmarkt",
+      "datum": "2026-12-11",
+      "wert": 66
+     }
+    ],
+    "hoechste_like_rate": [
+     {
+      "video_id": "7718094831171407126",
+      "thema": "Krypto-Gesamtmarkt",
+      "datum": "2026-12-11",
+      "wert": 3.03
+     },
+     {
+      "video_id": "7718095695458159894",
+      "thema": "Nvidia nur noch einen Dollar vom Novembertief – Abverkauf od",
+      "datum": "2026-12-11",
+      "wert": 1.99
+     },
+     {
+      "video_id": "7717976755704810774",
+      "thema": "Bitcoin",
+      "datum": "2026-12-11",
+      "wert": 0.34
+     }
+    ],
+    "hoechste_kommentar_rate": [
+     {
+      "video_id": "7717976755704810774",
+      "thema": "Bitcoin",
+      "datum": "2026-12-11",
+      "wert": 0.0
+     },
+     {
+      "video_id": "7718094831171407126",
+      "thema": "Krypto-Gesamtmarkt",
+      "datum": "2026-12-11",
+      "wert": 0.0
+     },
+     {
+      "video_id": "7718095695458159894",
+      "thema": "Nvidia nur noch einen Dollar vom Novembertief – Abverkauf od",
+      "datum": "2026-12-11",
+      "wert": 0.0
+     }
+    ],
+    "hoechste_share_rate": [
+     {
+      "video_id": "7717976755704810774",
+      "thema": "Bitcoin",
+      "datum": "2026-12-11",
+      "wert": 0.0
+     },
+     {
+      "video_id": "7718094831171407126",
+      "thema": "Krypto-Gesamtmarkt",
+      "datum": "2026-12-11",
+      "wert": 0.0
+     },
+     {
+      "video_id": "7718095695458159894",
+      "thema": "Nvidia nur noch einen Dollar vom Novembertief – Abverkauf od",
+      "datum": "2026-12-11",
+      "wert": 0.0
+     }
+    ],
+    "hoechste_follower_konversion": "nicht verfügbar (keine Follower je Video)",
+    "hoechste_zuschauerbindung": "nicht verfügbar (Metricool liefert keine Wiedergabedauer)",
+    "erfolgreichster_hook": "noch nicht messbar (keine 3-Sekunden-Absprungrate verfügbar)",
+    "hoechste_produktionsqualitaet": [
+     {
+      "video_id": "7718094831171407126",
+      "thema": "Krypto-Gesamtmarkt",
+      "wert": 95.7
+     },
+     {
+      "video_id": "7717976755704810774",
+      "thema": "Bitcoin",
+      "wert": 91.3
+     }
+    ]
+   },
+   "videos": [
+    {
+     "video_id": "7717976755704810774",
+     "thema": "Bitcoin",
+     "datum": "2026-12-11",
+     "laenge_s": 81,
+     "organisch": true,
+     "flags": [],
+     "performance_index": null,
+     "gewichts_abdeckung_pct": 0,
+     "fehlende_kennzahlen": [
+      "aufrufe",
+      "bindung",
+      "follower_rate",
+      "like_rate",
+      "kommentar_rate",
+      "share_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 295,
+      "like_rate": 0.339,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.339,
+      "aufrufe_pro_h": 14.824
+     },
+     "qualitaetsindex": 91.3
+    },
+    {
+     "video_id": "7718094831171407126",
+     "thema": "Krypto-Gesamtmarkt",
+     "datum": "2026-12-11",
+     "laenge_s": 75,
+     "organisch": true,
+     "flags": [],
+     "performance_index": null,
+     "gewichts_abdeckung_pct": 0,
+     "fehlende_kennzahlen": [
+      "aufrufe",
+      "bindung",
+      "follower_rate",
+      "like_rate",
+      "kommentar_rate",
+      "share_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 66,
+      "like_rate": 3.03,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 3.03,
+      "aufrufe_pro_h": 5.41
+     },
+     "qualitaetsindex": 95.7
+    },
+    {
+     "video_id": "7718095695458159894",
+     "thema": "Nvidia nur noch einen Dollar vom Novembertief – Abverkauf od",
+     "datum": "2026-12-11",
+     "laenge_s": 69,
+     "organisch": true,
+     "flags": [],
+     "performance_index": null,
+     "gewichts_abdeckung_pct": 0,
+     "fehlende_kennzahlen": [
+      "aufrufe",
+      "bindung",
+      "follower_rate",
+      "like_rate",
+      "kommentar_rate",
+      "share_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 151,
+      "like_rate": 1.987,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.987,
+      "aufrufe_pro_h": 12.377
+     },
+     "qualitaetsindex": null
+    }
+   ]
+  },
+  "24": {
+   "anzahl_videos": 4,
+   "anzahl_organisch": 4,
+   "median_aufrufe_letzte10": 202.5,
+   "median_aufrufe_letzte30": 202.5,
+   "median_like_rate_letzte10": 1.98,
+   "kategorien": {
+    "bestes_gesamtvideo": [
+     {
+      "video_id": "7718095695458159894",
+      "thema": "Nvidia nur noch einen Dollar vom Novembertief – Abverkauf od",
+      "datum": "2026-12-11",
+      "wert": 84.6
+     }
+    ],
+    "meiste_organische_aufrufe": [
+     {
+      "video_id": "7717976755704810774",
+      "thema": "Bitcoin",
+      "datum": "2026-12-11",
+      "wert": 295
+     },
+     {
+      "video_id": "7717010687607704865",
+      "thema": "SpaceX Lock-up-Ende",
+      "datum": "2026-12-08",
+      "wert": 254
+     },
+     {
+      "video_id": "7718095695458159894",
+      "thema": "Nvidia nur noch einen Dollar vom Novembertief – Abverkauf od",
+      "datum": "2026-12-11",
+      "wert": 151
+     }
+    ],
+    "hoechste_like_rate": [
+     {
+      "video_id": "7718094831171407126",
+      "thema": "Krypto-Gesamtmarkt",
+      "datum": "2026-12-11",
+      "wert": 3.03
+     },
+     {
+      "video_id": "7718095695458159894",
+      "thema": "Nvidia nur noch einen Dollar vom Novembertief – Abverkauf od",
+      "datum": "2026-12-11",
+      "wert": 1.99
+     },
+     {
+      "video_id": "7717010687607704865",
+      "thema": "SpaceX Lock-up-Ende",
+      "datum": "2026-12-08",
+      "wert": 1.97
+     }
+    ],
+    "hoechste_kommentar_rate": [
+     {
+      "video_id": "7717010687607704865",
+      "thema": "SpaceX Lock-up-Ende",
+      "datum": "2026-12-08",
+      "wert": 0.0
+     },
+     {
+      "video_id": "7717976755704810774",
+      "thema": "Bitcoin",
+      "datum": "2026-12-11",
+      "wert": 0.0
+     },
+     {
+      "video_id": "7718094831171407126",
+      "thema": "Krypto-Gesamtmarkt",
+      "datum": "2026-12-11",
+      "wert": 0.0
+     }
+    ],
+    "hoechste_share_rate": [
+     {
+      "video_id": "7717010687607704865",
+      "thema": "SpaceX Lock-up-Ende",
+      "datum": "2026-12-08",
+      "wert": 0.0
+     },
+     {
+      "video_id": "7717976755704810774",
+      "thema": "Bitcoin",
+      "datum": "2026-12-11",
+      "wert": 0.0
+     },
+     {
+      "video_id": "7718094831171407126",
+      "thema": "Krypto-Gesamtmarkt",
+      "datum": "2026-12-11",
+      "wert": 0.0
+     }
+    ],
+    "hoechste_follower_konversion": "nicht verfügbar (keine Follower je Video)",
+    "hoechste_zuschauerbindung": "nicht verfügbar (Metricool liefert keine Wiedergabedauer)",
+    "erfolgreichster_hook": "noch nicht messbar (keine 3-Sekunden-Absprungrate verfügbar)",
+    "hoechste_produktionsqualitaet": [
+     {
+      "video_id": "7718094831171407126",
+      "thema": "Krypto-Gesamtmarkt",
+      "wert": 95.7
+     },
+     {
+      "video_id": "7717010687607704865",
+      "thema": "SpaceX Lock-up-Ende",
+      "wert": 91.7
+     },
+     {
+      "video_id": "7717976755704810774",
+      "thema": "Bitcoin",
+      "wert": 91.3
+     }
+    ]
+   },
+   "videos": [
+    {
+     "video_id": "7717010687607704865",
+     "thema": "SpaceX Lock-up-Ende",
+     "datum": "2026-12-08",
+     "laenge_s": 77,
+     "organisch": true,
+     "flags": [],
+     "performance_index": null,
+     "gewichts_abdeckung_pct": 0,
+     "fehlende_kennzahlen": [
+      "aufrufe",
+      "bindung",
+      "follower_rate",
+      "like_rate",
+      "kommentar_rate",
+      "share_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 254,
+      "like_rate": 1.969,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.969,
+      "aufrufe_pro_h": 9.287
+     },
+     "qualitaetsindex": 91.7
+    },
+    {
+     "video_id": "7717976755704810774",
+     "thema": "Bitcoin",
+     "datum": "2026-12-11",
+     "laenge_s": 81,
+     "organisch": true,
+     "flags": [],
+     "performance_index": null,
+     "gewichts_abdeckung_pct": 0,
+     "fehlende_kennzahlen": [
+      "aufrufe",
+      "bindung",
+      "follower_rate",
+      "like_rate",
+      "kommentar_rate",
+      "share_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 295,
+      "like_rate": 0.339,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 0.339,
+      "aufrufe_pro_h": 11.847
+     },
+     "qualitaetsindex": 91.3
+    },
+    {
+     "video_id": "7718094831171407126",
+     "thema": "Krypto-Gesamtmarkt",
+     "datum": "2026-12-11",
+     "laenge_s": 75,
+     "organisch": true,
+     "flags": [],
+     "performance_index": null,
+     "gewichts_abdeckung_pct": 0,
+     "fehlende_kennzahlen": [
+      "aufrufe",
+      "bindung",
+      "follower_rate",
+      "like_rate",
+      "kommentar_rate",
+      "share_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 66,
+      "like_rate": 3.03,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 3.03,
+      "aufrufe_pro_h": 2.727
+     },
+     "qualitaetsindex": 95.7
+    },
+    {
+     "video_id": "7718095695458159894",
+     "thema": "Nvidia nur noch einen Dollar vom Novembertief – Abverkauf od",
+     "datum": "2026-12-11",
+     "laenge_s": 69,
+     "organisch": true,
+     "flags": [],
+     "performance_index": 84.6,
+     "gewichts_abdeckung_pct": 50,
+     "fehlende_kennzahlen": [
+      "bindung",
+      "follower_rate",
+      "speicher_rate"
+     ],
+     "eingeschraenkt": true,
+     "kennzahlen": {
+      "aufrufe": 151,
+      "like_rate": 1.987,
+      "kommentar_rate": 0.0,
+      "share_rate": 0.0,
+      "speicher_rate": null,
+      "follower_rate": null,
+      "bindung": null,
+      "engagement_rate": 1.987,
+      "aufrufe_pro_h": 6.24
+     },
+     "qualitaetsindex": null
+    }
+   ]
+  },
   "historisch": {
    "anzahl_videos": 47,
    "anzahl_organisch": 44,

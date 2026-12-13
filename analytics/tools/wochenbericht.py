@@ -21,6 +21,10 @@ def best_mess(v):
         for m in v["messungen"]:
             if m.get("marke") == mk and not m.get("ausgefallen"):
                 return mk, m
+    # sonst der zuletzt erfasste Wochenstand
+    for m in reversed(v["messungen"]):
+        if str(m.get("marke")).startswith("woche_") and not m.get("ausgefallen"):
+            return "Stand", m
     return None, None
 
 
@@ -62,7 +66,7 @@ def main(datum=None):
     ax[1][0].plot(lab, [s["engagement_pct"] or 0 for s in stats], marker="o", color="#f7931a"); ax[1][0].set_title("Engagement-Rate %")
     tv = w["rows"]
     ax[1][1].barh([r[0]["thema"][:22] for r in tv] or ["–"], [r[2]["aufrufe"] for r in tv] or [0], color="#c13bff")
-    ax[1][1].set_title("Videos dieser Woche (Aufrufe, beste verfügbare Marke)")
+    ax[1][1].set_title("Videos der Woche (Aufrufe)")
     for a in ax.flat:
         a.tick_params(labelsize=8); a.grid(alpha=.25)
     fig.suptitle(f"Binancial Times – Woche bis {ende.strftime('%d.%m.%Y')}", fontweight="bold")
@@ -73,7 +77,7 @@ def main(datum=None):
     def d(a, b):
         return "n. v." if a is None or b in (None, 0) else f"{(a - b) / b * 100:+.0f} %"
     top = sorted(tv, key=lambda r: r[2]["aufrufe"], reverse=True)
-    zeile = lambda r: f"| {r[0]['thema'][:28]} | {str(r[1]) + " h" if r[1] != "historisch" else "Endstand"} | {r[2]['aufrufe']} | {round(r[2]['likes'] / r[2]['aufrufe'] * 100, 2) if r[2]['aufrufe'] else 'n. v.'} | {r[2]['kommentare']} | {r[0].get('qualitaetsindex') or 'n. v.'} |"
+    zeile = lambda r: f"| {r[0]['thema'][:28]} | {str(r[1]) + " h" if isinstance(r[1], int) else ("Endstand" if r[1] == "historisch" else "Stand 13.12.")} | {r[2]['aufrufe']} | {round(r[2]['likes'] / r[2]['aufrufe'] * 100, 2) if r[2]['aufrufe'] else 'n. v.'} | {r[2]['kommentare']} | {r[0].get('qualitaetsindex') or 'n. v.'} |"
     md = [f"# Wochenbericht {ende.strftime('%d.%m.%Y')}", "", f"![Grafiken]({tag}.png)", "",
           "| Kennzahl | Woche | Vorwoche | Veränderung |", "|---|---|---|---|"]
     for k, n in (("videos", "Videos"), ("aufrufe_org", "Organische Aufrufe"), ("aufrufe_bezahlt_vermutet", "Aufrufe bezahlt (vermutet)"),

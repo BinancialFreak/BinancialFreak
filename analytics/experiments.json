@@ -1,22 +1,96 @@
-{"beschreibung": "Optimierungsexperimente (PDCA). Je Experiment höchstens 1-2 Faktoren. Ergebnisse nie überschreiben, nur ergänzen.",
+{
+ "beschreibung": "Optimierungsexperimente (PDCA). Je Experiment höchstens 1-2 Faktoren. Ergebnisse nie überschreiben, nur ergänzen.",
  "experimente": [
-  {"id": "E1", "status": "aktiv", "start": "2026-12-08",
+  {
+   "id": "E1",
+   "status": "aktiv",
+   "start": "2026-12-08",
    "hypothese": "Längere, dichtere Videos (70-90 s, 16+ Szenen, Wechsel alle 3-5 s) erreichen mehr organische Aufrufe und bessere Bindung als 32-51 s.",
    "beleg_vorher": "Historisch: >= 55 s Median 775 Aufrufe / 1,44 Likes je 100 (16 Videos) vs. < 55 s 359 / 1,24 (28). VERMUTUNG: überlagert vom zeitlichen Reichweitenrückgang seit 20.11.",
-   "veraenderung": ["Format v2: 70-90 s, ~190 Wörter, 16-20 Szenen", "Stimme Florian 1,25x statt Brian/Ava"],
+   "veraenderung": [
+    "Format v2: 70-90 s, ~190 Wörter, 16-20 Szenen",
+    "Stimme Florian 1,25x statt Brian/Ava"
+   ],
    "konstant": "Themenrotation, Uhrzeiten, Caption-Stil",
    "erwartet": "Median Aufrufe 12 h >= 1,3x Median der letzten 10 (12h) und Wiedergabedauer/Länge >= 35 %",
-   "bewertung_nach": ">= 3 Videos mit 12h- und 24h-Messung", "ergebnis": null},
-  {"id": "E2", "status": "aktiv", "start": "2026-12-08",
+   "bewertung_nach": ">= 3 Videos mit 12h- und 24h-Messung",
+   "ergebnis": [
+    {
+     "datum": "2026-12-13",
+     "urteil": "nicht entscheidbar, weiter testen",
+     "daten": "12/24-h-Werte nur für 4 Videos (spacex_0812 254, bitcoin_1211 295, markt_1112 66, Nvidia 151); keine Vorher-Gruppe gleicher Marke. Wiedergabedauer nicht verfügbar.",
+     "hinweis": "Stimme Florian seit 09.12. vom Nutzer gestrichen (nur Brian/Ava): E1 prüft nur noch das Format. Median Aufrufe (Wochenstand, anderes Messalter, nur eingeschränkt vergleichbar): Woche 292,5 (meist >= 70 s) vs. Vorwoche 318,5 (alle < 55 s) - kein Beleg für mehr Reichweite durch Länge."
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "status": "aktiv",
+   "start": "2026-12-08",
    "hypothese": "Renderer v2 (Kamera-Push-in, Whoosh/Impact-Sounds, Musik-Ducking, -14 LUFS, gelbe Zahlen-Untertitel) erhöht die Zuschauerbindung.",
-   "veraenderung": ["Renderer v2"], "erwartet": "höhere Wiedergabedauer/Länge; Qualitätsindex >= 80",
+   "veraenderung": [
+    "Renderer v2"
+   ],
+   "erwartet": "höhere Wiedergabedauer/Länge; Qualitätsindex >= 80",
    "hinweis": "Läuft gleichzeitig mit E1 (beides vom Nutzer gewünschter Standardwechsel) – Effekte nicht trennbar; Trennung später durch einzelne Rücktests (version v1 im auftrag.json).",
-   "bewertung_nach": ">= 3 Videos", "ergebnis": null}
+   "bewertung_nach": ">= 3 Videos",
+   "ergebnis": [
+    {
+     "datum": "2026-12-13",
+     "urteil": "nicht entscheidbar, weiter testen",
+     "daten": "Qualitätsindex Ø 93 bei zugeordneten Videos (Ziel >= 80 erfüllt); Bindung nicht messbar. Likes je 100: 2,32 (Standardproduktion, 8 Videos) vs. 1,98 (ohne Protokoll, 6) - Vermutung."
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "status": "aktiv",
+   "start": "2026-12-14",
+   "aus_warteschlange": "Q1",
+   "hypothese": "Ein Zahlen-Hook in der ersten Sekunde bringt mehr organische Aufrufe und Likes als ein Frage-Hook.",
+   "veraenderung": [
+    "Hook-Typ 'zahl' (belegte Zahl zuerst, auch als Cover) im Wechsel mit 'frage'"
+   ],
+   "konstant": "Stimme Brian/Ava, Format v2, Uhrzeitfenster paarweise gleich, Abstand >= 3 h",
+   "erwartet": "Performance-Index 24 h der Zahlen-Hooks >= +15 % gegenüber Frage-Hooks über je >= 3 Videos",
+   "beleg_vorher": "VERMUTUNG: Woche 07.-13.12. Likes je 100: Zahl 3,2 (3 Videos) vs. Frage 0,51 (2 Videos); Stichprobe klein, Stimme und Zeit vermischt.",
+   "protokoll": "hook_typ in production_log.json je Video exakt 'zahl' oder 'frage'",
+   "bewertung_nach": ">= 3 Videos je Variante mit 24h-Messung",
+   "ergebnis": null
+  }
  ],
  "warteschlange": [
-  {"id": "Q1", "faktor": "Hook-Typ", "test": "Frage-Hook ('Ist das der Boden?') vs. Zahlen-Hook ('Minus neunzehn Prozent!')"},
-  {"id": "Q2", "faktor": "Veröffentlichungszeit", "test": "Krypto-Tagesvideo 10:00 vs. 17:00 (17-18 Uhr lief historisch besser – Vermutung)"},
-  {"id": "Q3", "faktor": "Stimme", "test": "Florian vom Nutzer am 08.12. abgelehnt; ab spacex_0812 Seraphina. Vergleich Seraphina vs. Florian-Videos (xrp_0812 u. a.) nach je 3 Videos"},
-  {"id": "Q4", "faktor": "Cover", "test": "große Prozentzahl vs. Frage als Cover"},
-  {"id": "Q5", "faktor": "CTA-Position", "test": "Like-Aufforderung nach Aha-Detail (~30 %) vs. am Ende"}
- ]}
+  {
+   "id": "Q1",
+   "faktor": "Hook-Typ",
+   "test": "Frage-Hook ('Ist das der Boden?') vs. Zahlen-Hook ('Minus neunzehn Prozent!')",
+   "status": "aktiv als E3 (13.12.)"
+  },
+  {
+   "id": "Q2",
+   "faktor": "Veröffentlichungszeit",
+   "test": "Hauptvideo 10:00 vs. 18:00-20:00 (eigene Daten: Vermutung; Metricool-Studie 2026: Peak ca. 20 Uhr) - nach E3"
+  },
+  {
+   "id": "Q3",
+   "faktor": "Stimme",
+   "test": "Florian vom Nutzer am 08.12. abgelehnt; ab spacex_0812 Seraphina. Vergleich Seraphina vs. Florian-Videos (xrp_0812 u. a.) nach je 3 Videos",
+   "status": "erledigt ohne Ergebnis: Nutzer erlaubt seit 09.12. nur Brian/Ava"
+  },
+  {
+   "id": "Q4",
+   "faktor": "Cover",
+   "test": "große Prozentzahl vs. Frage als Cover"
+  },
+  {
+   "id": "Q5",
+   "faktor": "CTA-Position",
+   "test": "Like-Aufforderung nach Aha-Detail (~30 %) vs. am Ende"
+  },
+  {
+   "id": "Q6",
+   "faktor": "CTA-Art",
+   "test": "Like-Aufforderung nach dem Aha-Detail vs. nur Kommentar-Aufforderung mit Entweder-oder-Frage (Metricool-Studie 2026: 'Kommentiere' +14 % Engagement, 'Like' -60 %; Fremddaten) - nach E3"
+  }
+ ]
+}
