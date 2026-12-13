@@ -577,6 +577,7 @@
    "manuell": false,
    "metricool_post_id": 465000381,
    "hinweis": "Watchlist-Pick: Canaccord startet IonQ mit Kaufen, Kursziel 50$ (+72%); RSI 49, -36% vom 90-Tage-Hoch, größter Quantencomputer-Sektor-Rutsch seit Monaten."
-  }
- ]
+  },
+{"name": "markt_1312", "thema": "Krypto-Gesamtmarkt", "erstellt": "2026-12-13T11:25:00Z", "produktionsversion": "v2", "stimme": "brian", "sprechtempo": 1.25, "laenge_s": 76.91, "szenen": 20, "szenen_laenge_avg_s": 3.85, "hook_typ": "zahl_frage", "animationen": ["hook", "save", "level", "level", "mascot", "line", "vs", "mascot", "domino", "level", "save", "level", "warn", "level", "szenario", "szenario", "szenario", "marken", "mascot", "final"], "musikstil": "standard", "cover_typ": "logo", "qualitaetsindex": 95.7, "experiment": ["E1", "E2"], "titel": "ETF-Geld ist zurück: Dreht der Kryptomarkt?", "geplant_utc": "2026-12-13T17:00:00Z", "manuell": true}
+]
 }
