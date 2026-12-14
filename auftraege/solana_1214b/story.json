@@ -1,0 +1,190 @@
+{
+ "nachlauf": 1.5,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "rot",
+   "sub": "-53 % VOM HOCH",
+   "sub_size": 52,
+   "sub_farbe": "rot",
+   "p0": 124.11,
+   "p1": 58.01,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 16,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 26,
+   "typ": "bigpct",
+   "wert": -0.1,
+   "farbe": "rot",
+   "pill": "58,01 $ JETZT",
+   "label": "24 STUNDEN"
+  },
+  {
+   "wort": 40,
+   "typ": "vs",
+   "frage": "HEUTE",
+   "a": "SOL -0,1 %",
+   "b": "KRYPTOMARKT SCHWACH"
+  },
+  {
+   "wort": 48,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-53 % VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "124,11 $",
+   "jetzt": "58,01 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true,
+   "serie": "tage90"
+  },
+  {
+   "wort": 62,
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 35
+  },
+  {
+   "wort": 69,
+   "typ": "mascot",
+   "z1": "SCHWÄCHER",
+   "z2": "ALS VOR EINEM TAG",
+   "size2": 60
+  },
+  {
+   "wort": 80,
+   "typ": "domino",
+   "pill": "SEIT DER LETZTEN ANALYSE",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "38,3",
+     "text": "RSI 13.12."
+    },
+    {
+     "preis": "34,7",
+     "text": "RSI JETZT"
+    }
+   ]
+  },
+  {
+   "wort": 92,
+   "typ": "level",
+   "pill": "KURS SEIT 13.12.",
+   "pill_farbe": "gelb",
+   "wert": "58,03 $",
+   "jetzt": "JETZT 58,01 $",
+   "farbe": "grau",
+   "richtung": "runter",
+   "text": "FAST UNVERÄNDERT"
+  },
+  {
+   "wort": 107,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 115,
+   "typ": "szenario",
+   "farbe": "gruen",
+   "pill": "SZENARIO 1 · 45 %",
+   "prozent": 45,
+   "z1": "BODEN HÄLT",
+   "z2": "56-57 $ ZONE",
+   "fuss": "ZIELE 61,6/62,9"
+  },
+  {
+   "wort": 128,
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "richtung": "hoch",
+   "ziele": [
+    61.64,
+    62.88
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 137,
+   "typ": "szenario",
+   "farbe": "gelb",
+   "pill": "SZENARIO 2 · 33 %",
+   "prozent": 33,
+   "z1": "RÜCKFALL",
+   "z2": "UNTER 55,5 $",
+   "fuss": "ZIEL 54,1/48,7"
+  },
+  {
+   "wort": 153,
+   "typ": "szenario",
+   "farbe": "rot",
+   "pill": "SZENARIO 3 · 22 %",
+   "prozent": 22,
+   "z1": "AUSBRUCH",
+   "z2": "ÜBER 63,5 $",
+   "fuss": "ZIELE 66,3/73,8"
+  },
+  {
+   "wort": 168,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "63,5 $",
+     "text": "AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "58,0 $",
+     "text": "AKTUELL",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "55,5 $",
+     "text": "BODEN-GRENZE",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "53,6 $",
+     "text": "UNGÜLTIG",
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 176,
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 183,
+   "typ": "final",
+   "z1": "HÄLT DER BODEN?",
+   "z2": "ODER DER RÜCKFALL?",
+   "pills": [
+    "1 · BODEN HÄLT 45 %",
+    "2 · RÜCKFALL 33 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
