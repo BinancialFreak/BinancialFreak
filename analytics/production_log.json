@@ -663,6 +663,51 @@
    "titel": "Solana: Hält der Boden, oder kommt der Rückfall?",
    "geplant_utc": "2026-12-14T09:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "markt_1412",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-14T11:34:00Z",
+   "produktionsversion": "v2",
+   "stimme": "brian",
+   "sprechtempo": 1.25,
+   "laenge_s": 79.01,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 3.95,
+   "hook_typ": "frage",
+   "animationen": [
+    "hook",
+    "level",
+    "save",
+    "level",
+    "level",
+    "bigpct",
+    "line",
+    "rsi",
+    "elliott",
+    "vs",
+    "mascot",
+    "domino",
+    "save",
+    "level",
+    "warn",
+    "szenario",
+    "szenario",
+    "szenario",
+    "marken",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "logo",
+   "qualitaetsindex": 96.9,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Bitcoin vor der Marke: Hält der Kryptomarkt?",
+   "geplant_utc": "2026-12-14T17:00:00Z",
+   "manuell": true
   }
  ]
 }
