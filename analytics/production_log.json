@@ -578,6 +578,91 @@
    "metricool_post_id": 465000381,
    "hinweis": "Watchlist-Pick: Canaccord startet IonQ mit Kaufen, Kursziel 50$ (+72%); RSI 49, -36% vom 90-Tage-Hoch, größter Quantencomputer-Sektor-Rutsch seit Monaten."
   },
-{"name": "markt_1312", "thema": "Krypto-Gesamtmarkt", "erstellt": "2026-12-13T11:25:00Z", "produktionsversion": "v2", "stimme": "brian", "sprechtempo": 1.25, "laenge_s": 76.91, "szenen": 20, "szenen_laenge_avg_s": 3.85, "hook_typ": "zahl_frage", "animationen": ["hook", "save", "level", "level", "mascot", "line", "vs", "mascot", "domino", "level", "save", "level", "warn", "level", "szenario", "szenario", "szenario", "marken", "mascot", "final"], "musikstil": "standard", "cover_typ": "logo", "qualitaetsindex": 95.7, "experiment": ["E1", "E2"], "titel": "ETF-Geld ist zurück: Dreht der Kryptomarkt?", "geplant_utc": "2026-12-13T17:00:00Z", "manuell": true}
-]
+  {
+   "name": "markt_1312",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-13T11:25:00Z",
+   "produktionsversion": "v2",
+   "stimme": "brian",
+   "sprechtempo": 1.25,
+   "laenge_s": 76.91,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 3.85,
+   "hook_typ": "zahl_frage",
+   "animationen": [
+    "hook",
+    "save",
+    "level",
+    "level",
+    "mascot",
+    "line",
+    "vs",
+    "mascot",
+    "domino",
+    "level",
+    "save",
+    "level",
+    "warn",
+    "level",
+    "szenario",
+    "szenario",
+    "szenario",
+    "marken",
+    "mascot",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "logo",
+   "qualitaetsindex": 95.7,
+   "experiment": [
+    "E1",
+    "E2"
+   ],
+   "titel": "ETF-Geld ist zurück: Dreht der Kryptomarkt?",
+   "geplant_utc": "2026-12-13T17:00:00Z",
+   "manuell": true
+  },
+  {
+   "name": "solana_1214",
+   "thema": "Solana (SOL)",
+   "erstellt": "2026-12-14T07:57:00Z",
+   "produktionsversion": "v2",
+   "stimme": "ava",
+   "sprechtempo": 1.25,
+   "laenge_s": 60.68,
+   "szenen": 17,
+   "szenen_laenge_avg_s": 3.57,
+   "hook_typ": "zahl",
+   "animationen": [
+    "hook",
+    "save",
+    "bigpct",
+    "vs",
+    "line",
+    "rsi",
+    "mascot",
+    "domino",
+    "level",
+    "save",
+    "szenario",
+    "ziele",
+    "szenario",
+    "szenario",
+    "marken",
+    "warn",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "logo",
+   "qualitaetsindex": 92.8,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Solana: Hält der Boden, oder kommt der Rückfall?",
+   "geplant_utc": "2026-12-14T09:00:00Z",
+   "manuell": true
+  }
+ ]
 }
