@@ -725,9 +725,9 @@ def sc_domino(f, t, d, sp, ctx):
 
 def sc_chartmarken(f, t, d, sp, ctx):
     """v3: Kurslinie läuft, danach werden Marken/Zonen direkt IM Chart eingezeichnet (nacheinander)."""
-    f.text(sp.get("titel", "90 TAGE"), 220, 330, 34, (225, 232, 250), "ExtraBold", sp=1.5, a=eo(prog(t, 0, 0.3)))
+    f.text(sp.get("titel", "90 TAGE"), 130, 330, 30, (225, 232, 250), "ExtraBold", sp=1.5, a=eo(prog(t, 0, 0.3)), anchor="l")
     if sp.get("pill"):
-        f.pill(sp["pill"], 800, 330, farbe(sp.get("pill_farbe", "cyan")), 28, a=eo(prog(t, 0.1, 0.3)))
+        f.pill(sp["pill"], 900, 330, farbe(sp.get("pill_farbe", "cyan")), 28, a=eo(prog(t, 0.1, 0.3)))
     vals = ctx.serie(sp.get("serie", "tage90"))
     marken = sp.get("marken", [])
     lo = min([min(vals)] + [m["y"] for m in marken]); hi = max([max(vals)] + [m["y"] for m in marken])
