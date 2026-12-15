@@ -723,7 +723,85 @@ def sc_domino(f, t, d, sp, ctx):
         f.text(st["text"], (x0 + x1) / 2, y + 45, 28, col, "ExtraBold", sp=1.5, a=a)
 
 
-SZENEN = {"domino": sc_domino, "bild": sc_bild, "hook": sc_hook, "mascot": sc_mascot, "save": sc_save, "bigpct": sc_bigpct, "line": sc_line,
+def sc_chartmarken(f, t, d, sp, ctx):
+    """v3: Kurslinie läuft, danach werden Marken/Zonen direkt IM Chart eingezeichnet (nacheinander)."""
+    f.text(sp.get("titel", "90 TAGE"), 220, 330, 34, (225, 232, 250), "ExtraBold", sp=1.5, a=eo(prog(t, 0, 0.3)))
+    if sp.get("pill"):
+        f.pill(sp["pill"], 800, 330, farbe(sp.get("pill_farbe", "cyan")), 28, a=eo(prog(t, 0.1, 0.3)))
+    vals = ctx.serie(sp.get("serie", "tage90"))
+    marken = sp.get("marken", [])
+    lo = min([min(vals)] + [m["y"] for m in marken]); hi = max([max(vals)] + [m["y"] for m in marken])
+    X0, X1, Y0, Y1 = 130, 830, 470, 1130
+    lo, hi = lo * 0.97, hi * 1.02
+    pts = spark_pts(vals, X0, X1, Y0, Y1, lo, hi)
+    col = farbe(sp.get("farbe", "weiss"))
+    x = eo(prog(t, 0.1, sp.get("lauf", 1.4)))
+    L = f.lay((X0, Y0, X1 + 200, Y1), 40)
+    pe = draw_progress(L, pts, x, col, 6)
+    L.done(glow=8)
+    yy = lambda v: lerp(Y1, Y0, (v - lo) / (hi - lo + 1e-9))
+    t0 = sp.get("marken_ab", 1.7)
+    for i, m in enumerate(marken):
+        c = farbe(m.get("farbe", "gelb"))
+        a = eo(prog(t, t0 + 0.55 * i, 0.3))
+        if a <= 0:
+            continue
+        y = yy(m["y"])
+        wl = (X1 + 20 - X0) * eo(prog(t, t0 + 0.55 * i, 0.45))
+        L = f.lay((X0, y - 6, X1 + 20, y + 6), 20)
+        L.dash((X0, y), (X0 + wl, y), c, 5)
+        L.done(glow=8, alpha=a)
+        f.text(m["text"], X1 + 36, y, 30, c, "Black", glow=6, a=a, anchor="l")
+        if m.get("sub"):
+            f.text(m["sub"], X1 + 36, y + 34, 20, GRY, "Bold", a=a, anchor="l")
+    L = f.lay((pe[0] - 20, pe[1] - 20, pe[0] + 20, pe[1] + 20), 20)
+    L.ell(pe[0], pe[1], 12, fill=WHT, outline=col, w=4)
+    L.done(glow=10)
+    if sp.get("jetzt") and x > 0.97:
+        f.text(sp["jetzt"], pe[0] - 18, pe[1] + 54, 36, farbe(sp.get("jetzt_farbe", "rot")), "Black", glow=8,
+               a=eo(prog(t, 1.5, 0.3)), anchor="r")
+
+
+def haken(L, x, y, c, w=12):
+    L.line([(x - 26, y + 2), (x - 6, y + 24), (x + 32, y - 26)], c, w)
+
+
+def sc_treffer(f, t, d, sp, ctx):
+    """v3: Trefferquote – frühere Marke gegen den tatsächlichen Kurs geprüft (Haken / offen)."""
+    f.pill(sp.get("pill", "TREFFERCHECK"), 540, 330, CY, 28, a=eo(prog(t, 0, 0.3)))
+    f.text(sp.get("titel", ""), 540, 430, 40, WHT, "ExtraBold", sp=1.5, a=eo(prog(t, 0.1, 0.3)))
+    for i, r in enumerate(sp["zeilen"]):
+        t0 = 0.5 + 0.9 * i
+        a = eo(prog(t, t0, 0.3))
+        y = 600 + i * 270
+        ok = r.get("ok", False)
+        c = GRN if ok else YEL
+        L = f.lay((110, y - 100, 970, y + 100), 30)
+        L.rr(130, y - 95, 950, y + 95, 26, fill=DARK, outline=c, w=5 if ok else 3)
+        L.done(glow=14 if ok else 6, alpha=a)
+        f.text(r["text"], 180, y - 40, 36, WHT, "Black", a=a, anchor="l")
+        f.text(r["detail"], 180, y + 30, 28, GRY, "Bold", a=a, anchor="l")
+        cx = 845
+        L = f.lay((cx - 60, y - 60, cx + 60, y + 60), 20)
+        if ok:
+            hp = prog(t, t0 + 0.35, 0.35)
+            L.ell(cx, y, 52, outline=GRN, w=6, a=255 * eo(hp))
+            if hp > 0:
+                pa, pb, pc = (cx - 26, y + 2), (cx - 6, y + 24), (cx + 32, y - 26)
+                if hp < 0.5:
+                    k = hp / 0.5; L.line([pa, (lerp(pa[0], pb[0], k), lerp(pa[1], pb[1], k))], GRN, 12)
+                else:
+                    k = (hp - 0.5) / 0.5; L.line([pa, pb, (lerp(pb[0], pc[0], k), lerp(pb[1], pc[1], k))], GRN, 12)
+        else:
+            L.ell(cx, y, 52, outline=YEL, w=5, a=255 * eo(prog(t, t0 + 0.35, 0.3)))
+            L.dash((cx - 22, y), (cx + 22, y), YEL, 8, on=8, off=6)
+        L.done(glow=10, alpha=a)
+    if sp.get("fuss"):
+        f.text(sp["fuss"], 540, 600 + len(sp["zeilen"]) * 270 + 20, 46, GRN, "Black", glow=12,
+               a=eo(prog(t, 0.5 + 0.9 * len(sp["zeilen"]), 0.35)))
+
+
+SZENEN = {"chartmarken": sc_chartmarken, "treffer": sc_treffer, "domino": sc_domino, "bild": sc_bild, "hook": sc_hook, "mascot": sc_mascot, "save": sc_save, "bigpct": sc_bigpct, "line": sc_line,
           "rsi": sc_rsi, "elliott": sc_elliott, "szenario": sc_szenario, "ziele": sc_ziele, "level": sc_level,
           "zone": sc_zone, "marken": sc_marken, "warn": sc_warn, "vs": sc_vs, "final": sc_final}
 
@@ -890,6 +968,8 @@ def frame_bei(t_abs):
     if G.get("kamera", True) and idx > 0:
         f.im = kamera(f.im, t_abs - s0, d, idx)
     header(f, t_abs)
+    if G["story"].get("quelle"):
+        f.text(G["story"]["quelle"], 540, 1790, 21, GRY, "SemiBold", a=0.85)
     caption(f, t_abs, G["ch"])
     return f.im
 

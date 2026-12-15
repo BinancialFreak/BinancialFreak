@@ -64,7 +64,7 @@ def bauen(ordner):
             if versuch == 3:
                 raise
     if auftrag.get("pausen_kuerzen", auftrag.get("version") != "v1"):
-        mp3, woerter = pausen_kuerzen(mp3, woerter, text.split())
+        mp3, woerter = pausen_kuerzen(mp3, woerter, text.split(), satz=auftrag.get("pause_satz", 0.38))
     json.dump({"woerter": woerter}, open(wj, "w", encoding="utf-8"), ensure_ascii=False)
     subprocess.run([sys.executable, "render/binancial.py", "--story", p("story.json"), "--daten", p("daten.json"),
                     "--woerter", wj, "--text", p("text.txt"), "--stimme", mp3,
