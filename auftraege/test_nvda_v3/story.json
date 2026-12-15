@@ -81,7 +81,7 @@
    "farbe": "rot",
    "pill": "SEIT DEM HOCH VOM 06.10.",
    "label": "239,24 $ → 119,22 $",
-   "wort": 54
+   "wort": 88
   },
   {
    "typ": "bigpct",
@@ -90,19 +90,19 @@
    "pill": "SEIT 04.12. · 138,81 $",
    "label": "SEIT DEM LETZTEN VIDEO",
    "serie": "tage7",
-   "wort": 66
+   "wort": 100
   },
   {
    "typ": "rsi",
    "wert": 29,
-   "wort": 75
+   "wort": 109
   },
   {
    "typ": "warn",
    "z1": "ÜBERVERKAUFT",
    "z2": "HEISST NICHT: BODEN",
    "z3": "RSI SINKT AUCH NOCH WEITER",
-   "wort": 83
+   "wort": 117
   },
   {
    "typ": "level",
@@ -112,13 +112,13 @@
    "farbe": "weiss",
    "richtung": "hoch",
    "text": "WEIT WEG",
-   "wort": 88
+   "wort": 122
   },
   {
    "typ": "save",
    "z1": "HILFREICH?",
    "z2": "DANN LASS EIN LIKE DA",
-   "wort": 100
+   "wort": 134
   },
   {
    "typ": "szenario",
@@ -129,16 +129,6 @@
    "z2": "KAUF",
    "fuss": "ZIEL 2: 110,82 $ · OFFEN",
    "wort": 142
-  },
-  {
-   "typ": "hook",
-   "name": "NVIDIA",
-   "symbol": "N",
-   "farbe": "rot",
-   "sub": "HÄLT DIE NÄCHSTE?",
-   "sub_size": 60,
-   "sub_farbe": "gelb",
-   "wort": 143
   },
   {
    "typ": "szenario",
@@ -173,6 +163,16 @@
    "marken_ab": 1.0,
    "jetzt": "119,22 $",
    "wort": 170
+  },
+  {
+   "typ": "hook",
+   "name": "NVIDIA",
+   "symbol": "N",
+   "farbe": "rot",
+   "sub": "HÄLT DIE NÄCHSTE?",
+   "sub_size": 60,
+   "sub_farbe": "gelb",
+   "wort": 185
   }
  ]
 }
