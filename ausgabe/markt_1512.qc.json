@@ -1,32 +1,30 @@
 {
  "video": "markt_1512.mp4",
- "dauer_s": 70.46,
- "qualitaetsindex_vorlaeufig": 87.8,
- "stufe": "hoch",
- "freigabe": false,
- "blocker": [
-  "Wortzahl Stimme 204 != Text 203 (Untertitel asynchron)"
- ],
+ "dauer_s": 74.11,
+ "qualitaetsindex_vorlaeufig": 99.3,
+ "stufe": "referenzkandidat",
+ "freigabe": true,
+ "blocker": [],
  "hinweise": [],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 89,
-  "hook": 70,
+  "schnitt_dynamik": 97,
+  "hook": 100,
   "spannung_dramaturgie": 100,
-  "untertitel": 40,
+  "untertitel": 100,
   "musik_sound": 100
  },
  "gemessen": {
   "lufs": -14.2,
-  "true_peak_db": -1.9,
+  "true_peak_db": -1.8,
   "stille_luecken": 0,
-  "woerter_pro_min": 178,
+  "woerter_pro_min": 166,
   "pausen_ueber_055s": 0,
-  "laengste_pause_s": 0.16,
+  "laengste_pause_s": 0.3,
   "szenen": 19,
-  "szene_avg_s": 3.71,
-  "szene_max_s": 6.25,
-  "szenen_ueber_6s": 1
+  "szene_avg_s": 3.9,
+  "szene_max_s": 5.66,
+  "szenen_ueber_6s": 0
  },
  "nicht_technisch_geprueft": [
   "animationen_grafik",
