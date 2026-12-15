@@ -751,6 +751,50 @@
    "titel": "Hält der Boden, oder kommt der Rückfall?",
    "geplant_utc": null,
    "manuell": true
+  },
+  {
+   "name": "markt_1512",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-15T11:30:00Z",
+   "produktionsversion": "v2",
+   "stimme": "brian",
+   "sprechtempo": 1.25,
+   "laenge_s": 74.11,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 3.9,
+   "hook_typ": "zahl",
+   "animationen": [
+    "hook",
+    "level",
+    "level",
+    "bigpct",
+    "line",
+    "mascot",
+    "warn",
+    "vs",
+    "bigpct",
+    "mascot",
+    "domino",
+    "save",
+    "level",
+    "szenario",
+    "szenario",
+    "szenario",
+    "marken",
+    "save",
+    "final"
+   ],
+   "musikstil": "standard v2 (sidechain, -14 LUFS)",
+   "cover_typ": "hook (zahl + gesamtwert)",
+   "qualitaetsindex": 97.8,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Kryptomarkt −5,6 %: Wie tief noch?",
+   "geplant_utc": "2026-12-15T17:00:00Z",
+   "manuell": true
   }
  ]
 }
