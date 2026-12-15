@@ -1,0 +1,178 @@
+{
+ "nachlauf": 1.8,
+ "quelle": "QUELLE: YAHOO FINANCE · STAND 15.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "NVIDIA",
+   "symbol": "N",
+   "farbe": "rot",
+   "sub": "MARKE GERISSEN",
+   "sub_size": 60,
+   "sub_farbe": "rot",
+   "p0": 127.53,
+   "p1": 119.22,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM DONNERSTAG",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 124.5,
+     "text": "124,50 $",
+     "sub": "AUSLÖSER",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "119,22 $",
+   "wort": 10
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "NVIDIA · MARKEN VOM DONNERSTAG",
+   "zeilen": [
+    {
+     "text": "SCHLUSS UNTER 124,50 $",
+     "detail": "AM 14.12.: 123,62 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 1 · 120,28 $",
+     "detail": "AM 15.12.: 119,22 $",
+     "ok": true
+    }
+   ],
+   "fuss": "2 VON 2 ERFÜLLT",
+   "wort": 20
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 43
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "32 MRD. $",
+     "text": "ZUSAGEN AN CLOUD-PARTNER"
+    },
+    {
+     "preis": "GELD FEHLT",
+     "text": "BEIM BAU DER RECHENZENTREN"
+    }
+   ],
+   "wort": 54
+  },
+  {
+   "typ": "bigpct",
+   "wert": -50.2,
+   "farbe": "rot",
+   "pill": "SEIT DEM HOCH VOM 06.10.",
+   "label": "239,24 $ → 119,22 $",
+   "wort": 88
+  },
+  {
+   "typ": "bigpct",
+   "wert": -14.1,
+   "farbe": "rot",
+   "pill": "SEIT 04.12. · 138,81 $",
+   "label": "SEIT DEM LETZTEN VIDEO",
+   "serie": "tage7",
+   "wort": 100
+  },
+  {
+   "typ": "rsi",
+   "wert": 29,
+   "wort": 109
+  },
+  {
+   "typ": "warn",
+   "z1": "ÜBERVERKAUFT",
+   "z2": "HEISST NICHT: BODEN",
+   "z3": "RSI SINKT AUCH NOCH WEITER",
+   "wort": 117
+  },
+  {
+   "typ": "level",
+   "pill": "20-TAGE-SCHNITT",
+   "wert": "141,90 $",
+   "jetzt": "SCHLUSS 119,22 $",
+   "farbe": "weiss",
+   "richtung": "hoch",
+   "text": "WEIT WEG",
+   "wort": 122
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 134
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "rot",
+   "prozent": 60,
+   "z1": "ABVER-",
+   "z2": "KAUF",
+   "fuss": "ZIEL 2: 110,82 $ · OFFEN",
+   "wort": 142
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 40,
+   "z1": "ERHO-",
+   "z2": "LUNG",
+   "fuss": "AUSLÖSER: SCHLUSS > 124,50 $",
+   "wort": 164
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "DIE NÄCHSTEN MARKEN",
+   "pill": "NEU",
+   "pill_farbe": "gelb",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 124.5,
+     "text": "124,50 $",
+     "sub": "DREHT DAS BILD",
+     "farbe": "gruen"
+    },
+    {
+     "y": 110.82,
+     "text": "110,82 $",
+     "sub": "ZIEL 2 · OFFEN",
+     "farbe": "rot"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "119,22 $",
+   "wort": 170
+  },
+  {
+   "typ": "hook",
+   "name": "NVIDIA",
+   "symbol": "N",
+   "farbe": "rot",
+   "sub": "HÄLT DIE NÄCHSTE?",
+   "sub_size": 60,
+   "sub_farbe": "gelb",
+   "wort": 185
+  }
+ ]
+}
