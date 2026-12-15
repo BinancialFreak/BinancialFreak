@@ -708,6 +708,49 @@
    "titel": "Bitcoin vor der Marke: Hält der Kryptomarkt?",
    "geplant_utc": "2026-12-14T17:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "xrp_1512",
+   "thema": "XRP",
+   "erstellt": "2026-12-15T07:04:29Z",
+   "produktionsversion": "v2",
+   "stimme": "brian",
+   "sprechtempo": 1.25,
+   "laenge_s": 67.73,
+   "szenen": 18,
+   "szenen_laenge_avg_s": 3.76,
+   "hook_typ": "frage",
+   "animationen": [
+    "hook",
+    "save",
+    "bigpct",
+    "vs",
+    "line",
+    "rsi",
+    "domino",
+    "level",
+    "save",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "level",
+    "marken",
+    "final"
+   ],
+   "musikstil": "standard v2 (sidechain, -14 LUFS)",
+   "cover_typ": "hook (prozent + kurs)",
+   "qualitaetsindex": 96.7,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Hält der Boden, oder kommt der Rückfall?",
+   "geplant_utc": null,
+   "manuell": true
   }
  ]
 }
