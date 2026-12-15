@@ -1,0 +1,206 @@
+{
+ "nachlauf": 1.6,
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "XRP",
+   "symbol": "X",
+   "farbe": "cyan",
+   "sub": "-7 % IN 24H",
+   "sub_size": 56,
+   "sub_farbe": "rot",
+   "p0": 0.7867,
+   "p1": 0.7342,
+   "nk": 4,
+   "einheit": "$"
+  },
+  {
+   "wort": 14,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 24,
+   "typ": "bigpct",
+   "wert": -6.7,
+   "farbe": "rot",
+   "pill": "0,7342 $ JETZT",
+   "label": "24 STUNDEN"
+  },
+  {
+   "wort": 37,
+   "typ": "vs",
+   "frage": "HEUTE · 24 STUNDEN",
+   "a": "XRP −7 %",
+   "b": "MARKT −6 %"
+  },
+  {
+   "wort": 50,
+   "typ": "line",
+   "titel": "NEUNZIG TAGE",
+   "pill": "−54 % VOM HOCH",
+   "hoch": "1,58 $",
+   "jetzt": "0,7342 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true
+  },
+  {
+   "wort": 63,
+   "typ": "rsi",
+   "wert": 30
+  },
+  {
+   "wort": 74,
+   "typ": "domino",
+   "pill": "MEIN ZIEL SCHON ERREICHT",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "0,7341 $",
+     "text": "RÜCKFALL-ZIEL 1"
+    },
+    {
+     "preis": "0,7342 $",
+     "text": "KURS JETZT"
+    }
+   ]
+  },
+  {
+   "wort": 84,
+   "typ": "level",
+   "pill": "TAGESSCHLUSS OFFEN",
+   "wert": "0,7342 $",
+   "jetzt": "ZIEL FAST BERÜHRT",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "BESTÄTIGUNG FEHLT NOCH"
+  },
+  {
+   "wort": 99,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 107,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 30,
+   "z1": "DER",
+   "z2": "BODEN",
+   "fuss": "ÜBER 0,76 $ ZURÜCK"
+  },
+  {
+   "wort": 121,
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "richtung": "hoch",
+   "ziele": [
+    0.8294,
+    0.8397
+   ],
+   "nk": 4
+  },
+  {
+   "wort": 126,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 50,
+   "z1": "DER",
+   "z2": "RÜCKFALL",
+   "fuss": "RÜCKKAUF 0,71–0,73 $"
+  },
+  {
+   "wort": 141,
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "richtung": "runter",
+   "ziele": [
+    0.7341,
+    0.7082
+   ],
+   "nk": 4
+  },
+  {
+   "wort": 146,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "gelb",
+   "prozent": 20,
+   "z1": "DER",
+   "z2": "AUSBRUCH",
+   "fuss": "SCHLUSS ÜBER 0,84 $"
+  },
+  {
+   "wort": 156,
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "richtung": "hoch",
+   "ziele": [
+    0.8878,
+    0.9713
+   ],
+   "nk": 4
+  },
+  {
+   "wort": 161,
+   "typ": "level",
+   "pill": "ENTSCHEIDEND",
+   "wert": "0,7589 $",
+   "jetzt": "JETZT 0,7342 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "SCHON DARUNTER"
+  },
+  {
+   "wort": 172,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "0,8377 $",
+     "text": "AUSBRUCH",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "0,7589 $",
+     "text": "ENTSCHEIDEND",
+     "farbe": "gelb"
+    },
+    {
+     "preis": "0,7342 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "0,7011 $",
+     "text": "BODEN UNGÜLTIG",
+     "farbe": "rot",
+     "hl": true
+    }
+   ]
+  },
+  {
+   "wort": 179,
+   "typ": "final",
+   "z1": "HÄLT DER BODEN",
+   "z2": "ODER RÜCKFALL?",
+   "pills": [
+    "1 · BODEN 30 %",
+    "2 · RÜCKFALL 50 %",
+    "3 · AUSBRUCH 20 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
