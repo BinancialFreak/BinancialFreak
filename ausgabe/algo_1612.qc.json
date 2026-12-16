@@ -1,6 +1,6 @@
 {
  "video": "algo_1612.mp4",
- "dauer_s": 68.05,
+ "dauer_s": 75.53,
  "qualitaetsindex_vorlaeufig": 89.5,
  "stufe": "hoch",
  "freigabe": true,
@@ -18,12 +18,12 @@
   "lufs": -14.5,
   "true_peak_db": -1.7,
   "stille_luecken": 0,
-  "woerter_pro_min": 180,
+  "woerter_pro_min": 177,
   "pausen_ueber_055s": 0,
   "laengste_pause_s": 0.4,
-  "szenen": 17,
-  "szene_avg_s": 4.0,
-  "szene_max_s": 7.63,
+  "szenen": 18,
+  "szene_avg_s": 4.2,
+  "szene_max_s": 7.12,
   "szenen_ueber_6s": 3
  },
  "nicht_technisch_geprueft": [
