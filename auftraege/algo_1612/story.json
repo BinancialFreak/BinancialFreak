@@ -1,0 +1,208 @@
+{
+ "nachlauf": 1.8,
+ "quelle": "QUELLE: COINGECKO · STAND 16.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "ALGO",
+   "symbol": "A",
+   "farbe": "cyan",
+   "sub": "EXPLODIERT",
+   "sub_size": 60,
+   "sub_farbe": "gruen",
+   "p0": 0.0931,
+   "p1": 0.1236,
+   "nk": 4,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 13
+  },
+  {
+   "typ": "bigpct",
+   "wert": 6.34,
+   "farbe": "gruen",
+   "pill": "9,9 CENT JETZT",
+   "label": "HEUTE",
+   "wort": 23
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "ERSTE ANALYSE",
+   "hoch": "13,4 Cent",
+   "jetzt": "9,9 Cent",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "gruen",
+   "rot": false,
+   "wort": 34
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "DAS TIEF VOM 21.11.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 7.1,
+     "text": "7,1 Cent",
+     "sub": "TIEF",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "9,9 Cent",
+   "wort": 39
+  },
+  {
+   "typ": "rsi",
+   "wert": 53,
+   "wort": 51
+  },
+  {
+   "typ": "domino",
+   "pill": "RUNDREISE IN NEUN TAGEN",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "12,4 CENT",
+     "text": "AM 07.12."
+    },
+    {
+     "preis": "9,2 CENT",
+     "text": "AM 14.12. · FAST ZURÜCK"
+    }
+   ],
+   "wort": 56
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 84
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 50,
+   "z1": "DER",
+   "z2": "BODEN",
+   "fuss": "ZONE 9,1-12,5 CENT",
+   "wort": 92
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE BODEN",
+   "richtung": "hoch",
+   "ziele": [
+    11.1,
+    10.4
+   ],
+   "nk": 1,
+   "wort": 110
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 25,
+   "z1": "AUS-",
+   "z2": "BRUCH",
+   "fuss": "AUSLÖSER: SCHLUSS > 12,5 CENT",
+   "wort": 119
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "richtung": "hoch",
+   "ziele": [
+    13.8,
+    13.4
+   ],
+   "nk": 1,
+   "wort": 132
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 25,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 9,1 CENT",
+   "wort": 141
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "richtung": "runter",
+   "ziele": [
+    8.3,
+    7.1
+   ],
+   "nk": 1,
+   "wort": 154
+  },
+  {
+   "typ": "level",
+   "pill": "ENTSCHEIDENDE MARKE",
+   "wert": "9,1 Cent",
+   "jetzt": "JETZT 9,9 CENT",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "DARUNTER BODEN GEFÄHRDET",
+   "wort": 163
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "12,5 CENT",
+     "text": "AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "9,9 CENT",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "9,1 CENT",
+     "text": "BODEN GEFÄHRDET",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "7,1 CENT",
+     "text": "TIEF 21.11.",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 176
+  },
+  {
+   "typ": "final",
+   "z1": "BODEN, AUSBRUCH",
+   "z2": "ODER RÜCKFALL?",
+   "pills": [
+    "1 · BODEN 50 %",
+    "2 · AUSBRUCH 25 %",
+    "3 · RÜCKFALL 25 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG",
+   "wort": 183
+  }
+ ]
+}
