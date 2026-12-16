@@ -31,6 +31,13 @@
    "wort": 23
   },
   {
+   "typ": "vs",
+   "frage": "HEUTE · 24 STUNDEN",
+   "a": "ALGO +6,3 %",
+   "b": "GESAMTMARKT -2 %",
+   "wort": 34
+  },
+  {
    "typ": "line",
    "titel": "90 TAGE",
    "pill": "ERSTE ANALYSE",
@@ -44,7 +51,7 @@
    ],
    "farbe": "gruen",
    "rot": false,
-   "wort": 34
+   "wort": 43
   },
   {
    "typ": "chartmarken",
@@ -62,12 +69,12 @@
    ],
    "marken_ab": 1.0,
    "jetzt": "9,9 Cent",
-   "wort": 39
+   "wort": 48
   },
   {
    "typ": "rsi",
    "wert": 53,
-   "wort": 51
+   "wort": 60
   },
   {
    "typ": "domino",
@@ -83,13 +90,13 @@
      "text": "AM 14.12. · FAST ZURÜCK"
     }
    ],
-   "wort": 56
+   "wort": 70
   },
   {
    "typ": "save",
    "z1": "HILFREICH?",
    "z2": "DANN LASS EIN LIKE DA",
-   "wort": 84
+   "wort": 92
   },
   {
    "typ": "szenario",
@@ -99,7 +106,7 @@
    "z1": "DER",
    "z2": "BODEN",
    "fuss": "ZONE 9,1-12,5 CENT",
-   "wort": 92
+   "wort": 100
   },
   {
    "typ": "ziele",
@@ -110,7 +117,7 @@
     10.4
    ],
    "nk": 1,
-   "wort": 110
+   "wort": 118
   },
   {
    "typ": "szenario",
@@ -120,7 +127,7 @@
    "z1": "AUS-",
    "z2": "BRUCH",
    "fuss": "AUSLÖSER: SCHLUSS > 12,5 CENT",
-   "wort": 119
+   "wort": 127
   },
   {
    "typ": "ziele",
@@ -131,7 +138,7 @@
     13.4
    ],
    "nk": 1,
-   "wort": 132
+   "wort": 140
   },
   {
    "typ": "szenario",
@@ -141,7 +148,7 @@
    "z1": "RÜCK-",
    "z2": "FALL",
    "fuss": "AUSLÖSER: SCHLUSS < 9,1 CENT",
-   "wort": 141
+   "wort": 149
   },
   {
    "typ": "ziele",
@@ -152,7 +159,7 @@
     7.1
    ],
    "nk": 1,
-   "wort": 154
+   "wort": 162
   },
   {
    "typ": "level",
@@ -162,7 +169,7 @@
    "farbe": "gelb",
    "richtung": "runter",
    "text": "DARUNTER BODEN GEFÄHRDET",
-   "wort": 163
+   "wort": 171
   },
   {
    "typ": "marken",
@@ -190,7 +197,7 @@
      "farbe": "rot"
     }
    ],
-   "wort": 176
+   "wort": 184
   },
   {
    "typ": "final",
@@ -202,7 +209,7 @@
     "3 · RÜCKFALL 25 %"
    ],
    "stempel": "MEINE EINSCHÄTZUNG",
-   "wort": 183
+   "wort": 202
   }
  ]
 }
