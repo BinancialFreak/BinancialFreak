@@ -1,0 +1,230 @@
+{
+ "nachlauf": 1.8,
+ "quelle": "QUELLE: YAHOO FINANCE · ALPHA VANTAGE · STAND 15.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "ORACLE",
+   "symbol": "O",
+   "farbe": "gruen",
+   "sub": "+9,9 % TROTZ DOW-MINUS",
+   "sub_size": 52,
+   "sub_farbe": "gruen",
+   "p0": 98.6,
+   "p1": 108.32,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "vs",
+   "frage": "DIENSTAG 15.12.",
+   "a": "ORACLE +9,9 %",
+   "b": "DOW −1,6 % · 30 VON 30 ROT",
+   "wort": 11
+  },
+  {
+   "typ": "bigpct",
+   "wert": 9.9,
+   "farbe": "gruen",
+   "pill": "SCHLUSS 15.12. · 108,32 $",
+   "label": "VORTAG: 98,60 $",
+   "serie": "tage7",
+   "wort": 18
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE ERHOLUNGSMARKE",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 105.5,
+     "text": "105,50 $",
+     "sub": "AUSLÖSER ERHOLUNG",
+     "farbe": "gruen"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "108,32 $",
+   "jetzt_farbe": "gruen",
+   "wort": 24
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "ORACLE · SZENARIEN VOM 15.12.",
+   "zeilen": [
+    {
+     "text": "ERHOLUNG · 45 % · > 105,50 $",
+     "detail": "SCHLUSS 15.12.: 108,32 $",
+     "ok": true
+    },
+    {
+     "text": "NEUES TIEF · 55 % · < 94,80 $",
+     "detail": "TIEFSTER SCHLUSS: 98,60 $",
+     "ok": "nein"
+    }
+   ],
+   "fuss": "HAUPTSZENARIO LAG FALSCH",
+   "wort": 32
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 44
+  },
+  {
+   "typ": "bigpct",
+   "wert": 146,
+   "farbe": "gruen",
+   "pill": "CLOUD INFRASTRUKTUR",
+   "label": "LAUT QUARTALSZAHLEN",
+   "serie": "tage7",
+   "wort": 55
+  },
+  {
+   "typ": "warn",
+   "z1": "DAS ÜBERSEHEN VIELE",
+   "z2": "FREIER CASHFLOW",
+   "z3": "IM QUARTAL",
+   "wort": 68
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS DETAIL",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "MEHR AUSGABEN",
+     "text": "ALS EINNAHMEN"
+    },
+    {
+     "preis": "−24,4 MRD. $",
+     "text": "FREIER CASHFLOW"
+    }
+   ],
+   "wort": 78
+  },
+  {
+   "typ": "bigpct",
+   "wert": 14.3,
+   "farbe": "gruen",
+   "pill": "SEIT TIEF 07.12. · 94,80 $",
+   "label": "SCHLUSS 108,32 $",
+   "serie": "tage7",
+   "wort": 86
+  },
+  {
+   "typ": "rsi",
+   "wert": 49,
+   "wort": 99
+  },
+  {
+   "typ": "level",
+   "pill": "DAS HEISST",
+   "wert": "RSI 49",
+   "jetzt": "VORHER 39",
+   "farbe": "cyan",
+   "richtung": "hoch",
+   "text": "DRUCK RAUS, KEIN AUSBRUCH",
+   "wort": 106
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 119
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "ERHOLUNG",
+   "z2": "LÄUFT WEITER",
+   "fuss": "AUSLÖSER: SCHLUSS > 110 $",
+   "wort": 127
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE ERHOLUNG",
+   "richtung": "hoch",
+   "ziele": [
+    120.0,
+    112.0
+   ],
+   "nk": 0,
+   "wort": 135
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCKFALL",
+   "z2": "UNTER 105,50 $",
+   "fuss": "AUSLÖSER: SCHLUSS < 105,50 $",
+   "wort": 144
+  },
+  {
+   "typ": "level",
+   "pill": "ZIEL RÜCKFALL",
+   "wert": "95 $",
+   "jetzt": "SCHLUSS 108,32 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "NÄCHSTE UNTERSTÜTZUNG",
+   "wort": 150
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "DIE MARKEN",
+   "pill": "OFFEN",
+   "pill_farbe": "gelb",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 120,
+     "text": "120 $",
+     "sub": "ZIEL 2",
+     "farbe": "gruen"
+    },
+    {
+     "y": 112,
+     "text": "112 $",
+     "sub": "ZIEL 1",
+     "farbe": "gruen"
+    },
+    {
+     "y": 105.5,
+     "text": "105,50 $",
+     "sub": "UNTERSTÜTZUNG",
+     "farbe": "gelb"
+    },
+    {
+     "y": 94.8,
+     "text": "94,80 $",
+     "sub": "TIEF 07.12.",
+     "farbe": "rot"
+    }
+   ],
+   "marken_ab": 0.8,
+   "jetzt": "108,32 $",
+   "jetzt_farbe": "gruen",
+   "wort": 158
+  },
+  {
+   "typ": "hook",
+   "name": "ORACLE",
+   "symbol": "O",
+   "farbe": "gruen",
+   "sub": "HÄLT DIE ERHOLUNG?",
+   "sub_size": 58,
+   "sub_farbe": "gelb",
+   "wort": 165
+  }
+ ]
+}

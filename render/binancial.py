@@ -775,7 +775,9 @@ def sc_treffer(f, t, d, sp, ctx):
         a = eo(prog(t, t0, 0.3))
         y = 600 + i * 270
         ok = r.get("ok", False)
-        c = GRN if ok else YEL
+        nein = ok == "nein"
+        ok = ok is True
+        c = GRN if ok else (RED if nein else YEL)
         L = f.lay((110, y - 100, 970, y + 100), 30)
         L.rr(130, y - 95, 950, y + 95, 26, fill=DARK, outline=c, w=5 if ok else 3)
         L.done(glow=14 if ok else 6, alpha=a)
@@ -792,6 +794,11 @@ def sc_treffer(f, t, d, sp, ctx):
                     k = hp / 0.5; L.line([pa, (lerp(pa[0], pb[0], k), lerp(pa[1], pb[1], k))], GRN, 12)
                 else:
                     k = (hp - 0.5) / 0.5; L.line([pa, pb, (lerp(pb[0], pc[0], k), lerp(pb[1], pc[1], k))], GRN, 12)
+        elif nein:
+            xp = eo(prog(t, t0 + 0.35, 0.35))
+            L.ell(cx, y, 52, outline=RED, w=6, a=255 * xp)
+            L.line([(cx - 24, y - 24), (cx + 24, y + 24)], RED, 10, 255 * xp)
+            L.line([(cx + 24, y - 24), (cx - 24, y + 24)], RED, 10, 255 * xp)
         else:
             L.ell(cx, y, 52, outline=YEL, w=5, a=255 * eo(prog(t, t0 + 0.35, 0.3)))
             L.dash((cx - 22, y), (cx + 22, y), YEL, 8, on=8, off=6)
