@@ -795,6 +795,49 @@
    "titel": "Kryptomarkt −5,6 %: Wie tief noch?",
    "geplant_utc": "2026-12-15T17:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "algo_1612",
+   "thema": "Algorand (ALGO)",
+   "erstellt": "2026-12-16T07:34:00Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": 1.1,
+   "laenge_s": 75.53,
+   "szenen": 18,
+   "szenen_laenge_avg_s": 4.2,
+   "hook_typ": "zahl",
+   "animationen": [
+    "hook",
+    "save",
+    "bigpct",
+    "vs",
+    "line",
+    "chartmarken",
+    "rsi",
+    "domino",
+    "save",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "level",
+    "marken",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 90.3,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Algorand: Boden, Ausbruch oder Rückfall?",
+   "geplant_utc": "2026-12-16T08:00:00Z",
+   "manuell": true
   }
  ]
 }
