@@ -1,0 +1,252 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: COINGECKO · CRYPTO.NEWS · STAND 17.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "rot",
+   "sub": "-55 % VOM HOCH",
+   "sub_size": 52,
+   "sub_farbe": "rot",
+   "p0": 123.93,
+   "p1": 56.3,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 14.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 55.5,
+     "text": "55,50 $",
+     "sub": "RÜCKFALL-AUSLÖSER",
+     "farbe": "gelb"
+    },
+    {
+     "y": 54.1,
+     "text": "54,10 $",
+     "sub": "ZIEL 1",
+     "farbe": "rot"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "56,30 $",
+   "wort": 12
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "SOL · MARKEN VOM 14.12.",
+   "zeilen": [
+    {
+     "text": "SCHLUSS UNTER 55,50 $",
+     "detail": "16.12.: CA. 54 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 1 · 54,10 $",
+     "detail": "TIEF 53,10 $",
+     "ok": true
+    },
+    {
+     "text": "HAUPTSZENARIO BODEN (45 %)",
+     "detail": "LAG FALSCH",
+     "ok": "nein"
+    }
+   ],
+   "fuss": "RÜCKFALL-SZENARIO ERFÜLLT",
+   "wort": 24
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 46
+  },
+  {
+   "typ": "mascot",
+   "z1": "QUANTENSICHER",
+   "z2": "SOLL Q1 2027 KOMMEN",
+   "size2": 52,
+   "wort": 54
+  },
+  {
+   "typ": "bigpct",
+   "wert": 6.1,
+   "farbe": "gruen",
+   "pill": "53,10 $ TIEF VOM 16.12.",
+   "label": "VOM TIEF",
+   "wort": 65
+  },
+  {
+   "typ": "bigpct",
+   "wert": -2.9,
+   "farbe": "rot",
+   "pill": "SEIT 14.12. · 58,01 $",
+   "label": "SEIT DEM LETZTEN VIDEO",
+   "serie": "tage7",
+   "wort": 72
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-55 % VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "123,93 $",
+   "jetzt": "56,30 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true,
+   "serie": "tage90",
+   "wort": 83
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 36,
+   "wort": 96
+  },
+  {
+   "typ": "domino",
+   "pill": "KURS TIEFER, RSI HÖHER",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "34,7",
+     "text": "RSI 14.12."
+    },
+    {
+     "preis": "36,4",
+     "text": "RSI JETZT"
+    }
+   ],
+   "wort": 101
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "59,58 $",
+   "jetzt": "JETZT 56,30 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "NOCH DARUNTER",
+   "wort": 113
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 128
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 50,
+   "z1": "BODEN",
+   "z2": "HÄLT",
+   "fuss": "SCHLUSS > 55,50 $",
+   "wort": 136
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    59.6,
+    61.6
+   ],
+   "nk": 2,
+   "wort": 147
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 33,
+   "z1": "NEUES",
+   "z2": "TIEF",
+   "fuss": "SCHLUSS < 53,60 $",
+   "wort": 155
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    48.7,
+    41.9
+   ],
+   "nk": 2,
+   "wort": 167
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "gelb",
+   "prozent": 17,
+   "z1": "AUS-",
+   "z2": "BRUCH",
+   "fuss": "SCHLUSS > 63,50 $",
+   "wort": 175
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "63,5 $",
+     "text": "AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "56,3 $",
+     "text": "AKTUELL",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "55,5 $",
+     "text": "BODEN-GRENZE",
+     "farbe": "weiss",
+     "hl": true
+    },
+    {
+     "preis": "53,6 $",
+     "text": "NEUES TIEF",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 184
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 191
+  },
+  {
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "rot",
+   "sub": "HÄLT DER BODEN?",
+   "sub_size": 52,
+   "sub_farbe": "gelb",
+   "wort": 198
+  }
+ ]
+}
