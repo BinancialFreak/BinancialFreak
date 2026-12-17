@@ -882,6 +882,48 @@
    "titel": "Kryptomarkt −3 %: Wie tief noch?",
    "geplant_utc": "2026-12-16T17:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "hyperliquid_1712",
+   "thema": "Hyperliquid (HYPE)",
+   "erstellt": "2026-12-17T06:40:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 85.11,
+   "szenen": 17,
+   "szenen_laenge_avg_s": 5.01,
+   "hook_typ": "frage",
+   "animationen": [
+    "hook",
+    "chartmarken",
+    "treffer",
+    "save",
+    "domino",
+    "bigpct",
+    "bigpct",
+    "line",
+    "bigpct",
+    "rsi",
+    "level",
+    "save",
+    "szenario",
+    "szenario",
+    "ziele",
+    "marken",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "frage",
+   "qualitaetsindex": 85.8,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Hat Hyperliquid die Wende geschafft?",
+   "geplant_utc": "2026-12-17T08:00:00Z",
+   "manuell": true
   }
  ]
 }
