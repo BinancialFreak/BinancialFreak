@@ -924,6 +924,50 @@
    "titel": "Hat Hyperliquid die Wende geschafft?",
    "geplant_utc": "2026-12-17T08:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "markt_1712",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-17T11:30:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 89.07,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.69,
+   "hook_typ": "frage",
+   "animationen": [
+    "hook",
+    "level",
+    "level",
+    "level",
+    "bigpct",
+    "line",
+    "mascot",
+    "warn",
+    "vs",
+    "mascot",
+    "save",
+    "level",
+    "level",
+    "szenario",
+    "szenario",
+    "szenario",
+    "marken",
+    "save",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "frage",
+   "qualitaetsindex": 92.2,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Bitcoin +4,5 %: Ist das die Wende?",
+   "geplant_utc": "2026-12-17T17:00:00Z",
+   "manuell": true
   }
  ]
 }
