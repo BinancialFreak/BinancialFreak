@@ -1,0 +1,192 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · BENZINGA · IG · STAND 17.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "NIKE",
+   "symbol": "N",
+   "farbe": "rot",
+   "sub": "ZAHLEN HEUTE ABEND",
+   "sub_size": 52,
+   "sub_farbe": "gelb",
+   "p0": 45.85,
+   "p1": 33.85,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "bigpct",
+   "wert": -26.2,
+   "farbe": "rot",
+   "pill": "HOCH 45,85 $ VOM 17.06.",
+   "label": "SEIT DEM HOCH",
+   "wort": 13
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 24
+  },
+  {
+   "typ": "vs",
+   "frage": "GEWINN JE AKTIE",
+   "a": "VOR 1 JAHR 0,53 $",
+   "b": "ERWARTET 0,38 $",
+   "wort": 37
+  },
+  {
+   "typ": "bigpct",
+   "wert": -11,
+   "farbe": "rot",
+   "pill": "ERWARTET: 11,1 MRD. $ UMSATZ",
+   "label": "UMSATZ VS. VORJAHR",
+   "serie": "tage7",
+   "wort": 49
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-26 % VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "45,85 $",
+   "jetzt": "33,85 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true,
+   "serie": "tage90",
+   "wort": 59
+  },
+  {
+   "typ": "level",
+   "pill": "TIEF VOM 02.10.",
+   "wert": "31,97 $",
+   "jetzt": "JETZT 33,85 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "NUR 6 % DARUNTER",
+   "wort": 68
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 42,
+   "wort": 78
+  },
+  {
+   "typ": "bigpct",
+   "wert": -26,
+   "farbe": "rot",
+   "pill": "CHINA · QUARTAL DAVOR",
+   "label": "UMSATZ OHNE WÄHRUNG",
+   "wort": 88
+  },
+  {
+   "typ": "mascot",
+   "z1": "DEZEMBER UND MÄRZ",
+   "z2": "STÄRKER GEFALLEN ALS ERWARTET",
+   "size2": 40,
+   "wort": 100
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 116
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 45,
+   "z1": "ERHOLUNG",
+   "z2": "NACH ZAHLEN",
+   "fuss": "SCHLUSS > 34,80 $",
+   "wort": 124
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    36.5,
+    38.0
+   ],
+   "nk": 2,
+   "wort": 139
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 55,
+   "z1": "RÜCKFALL",
+   "z2": "NACH ZAHLEN",
+   "fuss": "SCHLUSS < 32,90 $",
+   "wort": 146
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    31.97,
+    30.0
+   ],
+   "nk": 2,
+   "wort": 157
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "36,5 $",
+     "text": "ZIEL ERHOLUNG",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "34,8 $",
+     "text": "SCHNITT 20 TAGE",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "33,85 $",
+     "text": "AKTUELL",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "32,9 $",
+     "text": "RÜCKFALL-MARKE",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 164
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 171
+  },
+  {
+   "typ": "hook",
+   "name": "NIKE",
+   "symbol": "N",
+   "farbe": "rot",
+   "sub": "ERHOLUNG ODER RÜCKFALL?",
+   "sub_size": 48,
+   "sub_farbe": "gelb",
+   "wort": 178
+  }
+ ]
+}
