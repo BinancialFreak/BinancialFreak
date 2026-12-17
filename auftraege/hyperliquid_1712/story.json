@@ -1,0 +1,200 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO \u00b7 STAND 17.12.2026 \u00b7 KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "HYPE",
+   "symbol": "H",
+   "farbe": "gruen",
+   "sub": "WENDE GESCHAFFT?",
+   "sub_size": 58,
+   "sub_farbe": "gelb",
+   "p0": 62.80,
+   "p1": 65.54,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 10.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 62.70,
+     "text": "62,70 $",
+     "sub": "AUSLÖSER",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "65,54 $",
+   "wort": 7
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "HYPE \u00b7 MARKE VOM 10.12.",
+   "zeilen": [
+    {
+     "text": "SCHLUSS ÜBER 62,70 $",
+     "detail": "AM 16.12.: 63,86 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 1 \u00b7 64,82 $",
+     "detail": "HEUTE: 65,54 $",
+     "ok": true
+    }
+   ],
+   "fuss": "2 VON 2 ERFÜLLT",
+   "wort": 18
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 32
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "1,07 MRD. $",
+     "text": "HANDELSVOLUMEN IN 24H"
+    },
+    {
+     "preis": "7 %",
+     "text": "DER GESAMTEN MARKTKAPITALISIERUNG"
+    }
+   ],
+   "wort": 40
+  },
+  {
+   "typ": "bigpct",
+   "wert": 13.8,
+   "farbe": "gruen",
+   "pill": "57,60 $ TIEF VOM 09.12.",
+   "label": "VOM TIEF",
+   "wort": 54
+  },
+  {
+   "typ": "bigpct",
+   "wert": 4.4,
+   "farbe": "gruen",
+   "pill": "SEIT 10.12. \u00b7 62,80 $",
+   "label": "SEIT DEM LETZTEN VIDEO",
+   "serie": "tage7",
+   "wort": 65
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-32 % VOM HOCH",
+   "hoch": "96,51 $",
+   "jetzt": "65,54 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true,
+   "wort": 72
+  },
+  {
+   "typ": "bigpct",
+   "wert": -32.1,
+   "farbe": "rot",
+   "pill": "SEIT DEM HOCH \u00b7 96,51 $",
+   "label": "IMMER NOCH IM MINUS",
+   "wort": 79
+  },
+  {
+   "typ": "rsi",
+   "wert": 56,
+   "wort": 92
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 50 TAGE",
+   "wert": "64,18 $",
+   "jetzt": "JETZT 65,54 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "WIEDER DARÜBER",
+   "wort": 104
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 116
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 65,
+   "z1": "WENDE",
+   "z2": "LÄUFT",
+   "fuss": "ZIEL 2: 69,30 $ \u00b7 OFFEN",
+   "wort": 124
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 35,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 62,70 $",
+   "wort": 137
+  },
+  {
+   "typ": "ziele",
+   "pill": "NÄCHSTE ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    96.51,
+    69.30
+   ],
+   "nk": 2,
+   "wort": 152
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE WICHTIGSTE MARKE",
+   "zeilen": [
+    {
+     "preis": "62,70 $",
+     "text": "HÄLT DIE WENDE",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "69,30 $",
+     "text": "NÄCHSTES ZIEL",
+     "farbe": "gruen"
+    }
+   ],
+   "wort": 165
+  },
+  {
+   "typ": "hook",
+   "name": "HYPE",
+   "symbol": "H",
+   "farbe": "gruen",
+   "sub": "HÄLT SIE AM WOCHENENDE?",
+   "sub_size": 48,
+   "sub_farbe": "gelb",
+   "wort": 187
+  }
+ ]
+}
