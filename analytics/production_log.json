@@ -968,6 +968,48 @@
    "titel": "Bitcoin +4,5 %: Ist das die Wende?",
    "geplant_utc": "2026-12-17T17:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "bitcoin_1812",
+   "thema": "Bitcoin",
+   "erstellt": "2026-12-18T07:40:00Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": 1.1,
+   "laenge_s": 79.61,
+   "szenen": 17,
+   "szenen_laenge_avg_s": 4.68,
+   "hook_typ": "zahl",
+   "animationen": [
+    "hook",
+    "chartmarken",
+    "treffer",
+    "save",
+    "domino",
+    "bigpct",
+    "bigpct",
+    "line",
+    "bigpct",
+    "rsi",
+    "level",
+    "save",
+    "szenario",
+    "szenario",
+    "ziele",
+    "marken",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 89.7,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Bitcoin kämpft um die Wende – schafft er sie diesmal?",
+   "geplant_utc": "2026-12-18T08:00:00Z",
+   "manuell": true
   }
  ]
 }
