@@ -78,34 +78,34 @@
    "pill": "17.12. · SCHLUSS 137,50 $",
    "label": "3. REKORDSCHLUSS IN FOLGE",
    "serie": "tage7",
-   "wort": 74
+   "wort": 77
   },
   {
    "typ": "mascot",
    "z1": "BÖRSENWERT",
    "z2": "CA. 1,8 BILLIONEN $",
    "size2": 56,
-   "wort": 85
+   "wort": 88
   },
   {
    "typ": "save",
    "z1": "HILFREICH?",
    "z2": "DANN LASS EIN LIKE DA",
-   "wort": 94
+   "wort": 97
   },
   {
    "typ": "vs",
    "frage": "ANALYSTEN-ZIEL",
    "a": "SCHNITT 133,50 $",
    "b": "KURS 137,50 $",
-   "wort": 102
+   "wort": 105
   },
   {
    "typ": "mascot",
    "z1": "ZIELE DER ANALYSTEN",
    "z2": "90 BIS 300 $",
    "size2": 60,
-   "wort": 113
+   "wort": 116
   },
   {
    "typ": "bigpct",
@@ -113,21 +113,21 @@
    "farbe": "rot",
    "pill": "VERLUST 1. HALBJAHR 2026",
    "label": "MRD. $ VERLUST",
-   "wort": 121
+   "wort": 124
   },
   {
    "typ": "mascot",
-   "z1": "SPERRFRIST",
-   "z2": "ALTAKTIONÄRE KÖNNEN VERKAUFEN",
-   "size2": 44,
-   "wort": 134
+   "z1": "SPERRFRIST-ENDE",
+   "z2": "TERMIN OFFEN",
+   "size2": 56,
+   "wort": 137
   },
   {
    "typ": "mascot",
    "z1": "OPENAI-BÖRSENGANG",
    "z2": "ANFANG 2027 GEPLANT",
    "size2": 56,
-   "wort": 142
+   "wort": 145
   },
   {
    "typ": "szenario",
@@ -137,7 +137,7 @@
    "z1": "AUSBRUCH",
    "z2": "WEITER HOCH",
    "fuss": "SCHLUSS > 139,90 $",
-   "wort": 151
+   "wort": 154
   },
   {
    "typ": "ziele",
@@ -149,7 +149,7 @@
     150.0
    ],
    "nk": 2,
-   "wort": 162
+   "wort": 165
   },
   {
    "typ": "szenario",
@@ -159,7 +159,7 @@
    "z1": "RÜCKSETZER",
    "z2": "NACH REKORD",
    "fuss": "SCHLUSS < 131,40 $",
-   "wort": 167
+   "wort": 170
   },
   {
    "typ": "ziele",
@@ -171,7 +171,7 @@
     121.64
    ],
    "nk": 2,
-   "wort": 178
+   "wort": 181
   },
   {
    "typ": "marken",
@@ -200,13 +200,13 @@
      "farbe": "rot"
     }
    ],
-   "wort": 184
+   "wort": 187
   },
   {
    "typ": "warn",
    "z1": "NUR MEINE EINSCHÄTZUNG",
    "z2": "KEINE ANLAGEBERATUNG",
-   "wort": 191
+   "wort": 194
   },
   {
    "typ": "hook",
@@ -216,7 +216,7 @@
    "sub": "WEITER HOCH ODER RÜCKSETZER?",
    "sub_size": 44,
    "sub_farbe": "gelb",
-   "wort": 198
+   "wort": 201
   }
  ]
 }
