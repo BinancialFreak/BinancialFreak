@@ -1010,6 +1010,50 @@
    "titel": "Bitcoin kämpft um die Wende – schafft er sie diesmal?",
    "geplant_utc": "2026-12-18T08:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "markt_1812",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-18T11:30:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 88.69,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.67,
+   "hook_typ": "zahl",
+   "animationen": [
+    "hook",
+    "level",
+    "level",
+    "level",
+    "bigpct",
+    "line",
+    "mascot",
+    "warn",
+    "vs",
+    "mascot",
+    "save",
+    "level",
+    "level",
+    "szenario",
+    "szenario",
+    "szenario",
+    "marken",
+    "save",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 93.7,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Bitcoin unter 45.000 $: Kippt der Kryptomarkt?",
+   "geplant_utc": "2026-12-18T17:00:00Z",
+   "manuell": true
   }
  ]
 }
