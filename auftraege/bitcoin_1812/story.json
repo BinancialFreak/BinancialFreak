@@ -1,0 +1,195 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO \u00b7 STAND 18.12.2026 \u00b7 KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "NEUES TIEF 42.667 $",
+   "sub_size": 46,
+   "sub_farbe": "rot",
+   "p0": 46891,
+   "p1": 44800,
+   "nk": 0,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 11.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 46796,
+     "text": "46.796 $",
+     "sub": "WIDERSTAND",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "44.800 $",
+   "wort": 9
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "BTC \u00b7 MARKE VOM 11.12.",
+   "zeilen": [
+    {
+     "text": "HALTEN ÜBER 46.796 $",
+     "detail": "HEUTE: 44.800 $",
+     "ok": false
+    }
+   ],
+   "fuss": "0 VON 1 ERFÜLLT",
+   "wort": 17
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 28
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "29,76 MRD. $",
+     "text": "HANDELSVOLUMEN IN 24H"
+    },
+    {
+     "preis": "3,3 %",
+     "text": "DER MARKTKAPITALISIERUNG"
+    }
+   ],
+   "wort": 39
+  },
+  {
+   "typ": "bigpct",
+   "wert": 5.0,
+   "farbe": "gruen",
+   "pill": "42.667 $ TIEF VOM 16.12.",
+   "label": "VOM TIEF",
+   "wort": 52
+  },
+  {
+   "typ": "bigpct",
+   "wert": -4.5,
+   "farbe": "rot",
+   "pill": "SEIT 11.12. \u00b7 46.891 $",
+   "label": "SEIT DEM LETZTEN VIDEO",
+   "wort": 62
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-48 % VOM HOCH",
+   "hoch": "86.348 $",
+   "jetzt": "44.800 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "orange",
+   "rot": true,
+   "wort": 72
+  },
+  {
+   "typ": "bigpct",
+   "wert": -48.1,
+   "farbe": "rot",
+   "pill": "SEIT DEM HOCH \u00b7 86.348 $",
+   "label": "IMMER NOCH IM MINUS",
+   "wort": 79
+  },
+  {
+   "typ": "rsi",
+   "wert": 36,
+   "wort": 91
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "46.910 $",
+   "jetzt": "JETZT 44.800 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "WEITER DARUNTER",
+   "wort": 101
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 115
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "ERHOLUNG",
+   "z2": "GEHT WEITER",
+   "fuss": "ZIEL 46.796$",
+   "wort": 123
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "ZIEL 36.941$",
+   "wort": 134
+  },
+  {
+   "typ": "ziele",
+   "pill": "NÄCHSTE ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    49.628,
+    46.796
+   ],
+   "nk": 0,
+   "wort": 147
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE WICHTIGSTE MARKE",
+   "zeilen": [
+    {
+     "preis": "41.796 $",
+     "text": "HÄLT DIE ERHOLUNG",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "49.628 $",
+     "text": "NÄCHSTES ZIEL",
+     "farbe": "gruen"
+    }
+   ],
+   "wort": 156
+  },
+  {
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "SCHAFFT ER DIE WENDE?",
+   "sub_size": 48,
+   "sub_farbe": "gelb",
+   "wort": 176
+  }
+ ]
+}
