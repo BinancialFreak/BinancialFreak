@@ -1,0 +1,222 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · ALPHA VANTAGE · AKTIENCHECK · STAND 17.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "ANTHROPIC",
+   "symbol": "A",
+   "farbe": "gruen",
+   "sub": "1 MONAT AN DER BÖRSE",
+   "sub_size": 52,
+   "sub_farbe": "gelb",
+   "p0": 83.0,
+   "p1": 137.5,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "bigpct",
+   "wert": 65.7,
+   "farbe": "gruen",
+   "pill": "AUSGABEPREIS 83 $ · JETZT 137,50 $",
+   "label": "SEIT DEM BÖRSENGANG",
+   "wort": 12
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 19
+  },
+  {
+   "typ": "vs",
+   "frage": "TAG 1 · 19.11.",
+   "a": "ERSTER KURS 111,50 $",
+   "b": "SCHLUSS 97,17 $",
+   "wort": 27
+  },
+  {
+   "typ": "level",
+   "pill": "TIEFSTER SCHLUSS · 24.11.",
+   "wert": "81,91 $",
+   "jetzt": "UNTER AUSGABEPREIS 83 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "KURZ UNTER DEM AUSGABEPREIS",
+   "wort": 41
+  },
+  {
+   "typ": "bigpct",
+   "wert": 67.9,
+   "farbe": "gruen",
+   "pill": "81,91 $ → 137,50 $",
+   "label": "SEIT DEM TIEF",
+   "wort": 52
+  },
+  {
+   "typ": "line",
+   "titel": "SEIT BÖRSENGANG",
+   "pill": "REKORDSCHLUSS",
+   "pill_farbe": "gruen",
+   "hoch": "137,50 $",
+   "jetzt": "137,50 $",
+   "achse": [
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "gruen",
+   "rot": false,
+   "serie": "tage90",
+   "wort": 59
+  },
+  {
+   "typ": "bigpct",
+   "wert": 4.6,
+   "farbe": "gruen",
+   "pill": "17.12. · SCHLUSS 137,50 $",
+   "label": "3. REKORDSCHLUSS IN FOLGE",
+   "serie": "tage7",
+   "wort": 74
+  },
+  {
+   "typ": "mascot",
+   "z1": "BÖRSENWERT",
+   "z2": "CA. 1,8 BILLIONEN $",
+   "size2": 56,
+   "wort": 85
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 94
+  },
+  {
+   "typ": "vs",
+   "frage": "ANALYSTEN-ZIEL",
+   "a": "SCHNITT 133,50 $",
+   "b": "KURS 137,50 $",
+   "wort": 102
+  },
+  {
+   "typ": "mascot",
+   "z1": "ZIELE DER ANALYSTEN",
+   "z2": "90 BIS 300 $",
+   "size2": 60,
+   "wort": 113
+  },
+  {
+   "typ": "bigpct",
+   "wert": -80,
+   "farbe": "rot",
+   "pill": "VERLUST 1. HALBJAHR 2026",
+   "label": "MRD. $ VERLUST",
+   "wort": 121
+  },
+  {
+   "typ": "mascot",
+   "z1": "SPERRFRIST",
+   "z2": "ALTAKTIONÄRE KÖNNEN VERKAUFEN",
+   "size2": 44,
+   "wort": 134
+  },
+  {
+   "typ": "mascot",
+   "z1": "OPENAI-BÖRSENGANG",
+   "z2": "ANFANG 2027 GEPLANT",
+   "size2": 56,
+   "wort": 142
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "AUSBRUCH",
+   "z2": "WEITER HOCH",
+   "fuss": "SCHLUSS > 139,90 $",
+   "wort": 151
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    160.0,
+    150.0
+   ],
+   "nk": 2,
+   "wort": 162
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCKSETZER",
+   "z2": "NACH REKORD",
+   "fuss": "SCHLUSS < 131,40 $",
+   "wort": 167
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    126.0,
+    121.64
+   ],
+   "nk": 2,
+   "wort": 178
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "139,9 $",
+     "text": "TAGESHOCH 17.12.",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "137,5 $",
+     "text": "AKTUELL",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "131,4 $",
+     "text": "WICHTIGSTE MARKE",
+     "farbe": "weiss",
+     "hl": true
+    },
+    {
+     "preis": "126,0 $",
+     "text": "ALTER REKORDSCHLUSS",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 184
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 191
+  },
+  {
+   "typ": "hook",
+   "name": "ANTHROPIC",
+   "symbol": "A",
+   "farbe": "gruen",
+   "sub": "WEITER HOCH ODER RÜCKSETZER?",
+   "sub_size": 44,
+   "sub_farbe": "gelb",
+   "wort": 198
+  }
+ ]
+}
