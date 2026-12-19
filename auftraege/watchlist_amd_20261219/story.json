@@ -7,17 +7,17 @@
   {"typ":"save","z1":"VIDEO SPEICHERN!","z2":"KEINE ANLAGEBERATUNG","wort":14},
   {"typ":"bigpct","wert":-21.0,"farbe":"rot","pill":"SEIT DEM HOCH VOM 06.10.","pill_farbe":"cyan","label":"649,42 $ \u2192 512,84 $","serie":"tage90","wort":22},
   {"typ":"chartmarken","titel":"90 TAGE","pill":"TIEF 05.11.","pill_farbe":"gelb","farbe":"weiss","marken":[{"y":404.40,"text":"404,40 $","sub":"TIEF 05.11.","farbe":"rot"},{"y":649.42,"text":"649,42 $","sub":"HOCH 06.10.","farbe":"gruen"}],"marken_ab":1.0,"jetzt":"512,84 $","jetzt_farbe":"gruen","wort":31},
-  {"typ":"level","pill":"20-TAGE-SCHNITT","pill_farbe":"cyan","wert":"441,22 $","jetzt":"KURS 512,84 $","farbe":"gruen","richtung":"hoch","text":"ZURUECKEROBERT","wort":46},
-  {"typ":"level","pill":"50-TAGE-SCHNITT","pill_farbe":"cyan","wert":"494,03 $","jetzt":"KURS 512,84 $","farbe":"gruen","richtung":"hoch","text":"AUCH DARUEBER","wort":52},
+  {"typ":"level","pill":"20-TAGE-SCHNITT","pill_farbe":"cyan","wert":"441,22 $","jetzt":"KURS 512,84 $","farbe":"gruen","richtung":"hoch","text":"ZURÜCKEROBERT","wort":46},
+  {"typ":"level","pill":"50-TAGE-SCHNITT","pill_farbe":"cyan","wert":"494,03 $","jetzt":"KURS 512,84 $","farbe":"gruen","richtung":"hoch","text":"AUCH DARÜBER","wort":52},
   {"typ":"rsi","wert":58,"wort":59},
-  {"typ":"domino","pill":"DAS UEBERSEHEN VIELE","richtung":"hoch","stufen":[{"preis":"6.-9. JANUAR","text":"CES IN LAS VEGAS"},{"preis":"ZEN 6 & RDNA 5","text":"TEASER OHNE DETAILS"}],"wort":72},
+  {"typ":"domino","pill":"DAS ÜBERSEHEN VIELE","richtung":"hoch","stufen":[{"preis":"6.-9. JANUAR","text":"CES IN LAS VEGAS"},{"preis":"ZEN 6 & RDNA 5","text":"TEASER OHNE DETAILS"}],"wort":72},
   {"typ":"save","z1":"WAR DAS HILFREICH?","z2":"DANN LASS EIN LIKE DA","wort":98},
   {"typ":"szenario","pill":"SZENARIO 1","farbe":"gruen","prozent":55,"z1":"ERHO-","z2":"LUNG","fuss":"ZIEL 650,00 $ \u00b7 OKTOBERHOCH","wort":106},
-  {"typ":"marken","titel":"AUSLOESER","zeilen":[{"preis":"650,00 $","text":"ZIEL OKTOBERHOCH","farbe":"gruen","hl":true},{"preis":"6. JANUAR","text":"CES LAS VEGAS","farbe":"gelb"}],"wort":119},
-  {"typ":"szenario","pill":"SZENARIO 2","farbe":"rot","prozent":45,"z1":"RUECK-","z2":"FALL","fuss":"RISIKO: SMA50 BEI 494,03 $","wort":132},
-  {"typ":"marken","titel":"DIE NAECHSTEN MARKEN","zeilen":[{"preis":"650,00 $","text":"ZIEL OBEN","farbe":"gruen"},{"preis":"450,00 $","text":"ZIEL UNTEN","farbe":"rot"}],"wort":149},
-  {"typ":"warn","z1":"UEBERKAUFT IST SIE NICHT","z2":"ABER SICHER IST NICHTS","z3":"RSI KANN JEDERZEIT DREHEN","wort":157},
-  {"typ":"final","z1":"AMD","z2":"WENDE IM BLICK","pills":["+22% IN 7 TAGEN","SMA 20/50 ZURUECKEROBERT","CES AM 6. JANUAR"],"stempel":"BEOBACHTEN \u00b7 KEIN SIGNAL","wort":169},
-  {"typ":"hook","name":"AMD","symbol":"A","farbe":"gruen","sub":"HAELT DIE WENDE BIS CES?","sub_size":52,"sub_farbe":"gelb","wort":187}
+  {"typ":"marken","titel":"AUSLÖSER","zeilen":[{"preis":"650,00 $","text":"ZIEL OKTOBERHOCH","farbe":"gruen","hl":true},{"preis":"6. JANUAR","text":"CES LAS VEGAS","farbe":"gelb"}],"wort":119},
+  {"typ":"szenario","pill":"SZENARIO 2","farbe":"rot","prozent":45,"z1":"RÜCK-","z2":"FALL","fuss":"RISIKO: SMA50 BEI 494,03 $","wort":132},
+  {"typ":"marken","titel":"DIE NÄCHSTEN MARKEN","zeilen":[{"preis":"650,00 $","text":"ZIEL OBEN","farbe":"gruen"},{"preis":"450,00 $","text":"ZIEL UNTEN","farbe":"rot"}],"wort":149},
+  {"typ":"warn","z1":"ÜBERKAUFT IST SIE NICHT","z2":"ABER SICHER IST NICHTS","z3":"RSI KANN JEDERZEIT DREHEN","wort":157},
+  {"typ":"final","z1":"AMD","z2":"WENDE IM BLICK","pills":["+22% IN 7 TAGEN","SMA 20/50 ZURÜCKEROBERT","CES AM 6. JANUAR"],"stempel":"BEOBACHTEN \u00b7 KEIN SIGNAL","wort":169},
+  {"typ":"hook","name":"AMD","symbol":"A","farbe":"gruen","sub":"HÄLT DIE WENDE BIS CES?","sub_size":52,"sub_farbe":"gelb","wort":187}
  ]
 }

@@ -2,21 +2,21 @@
  "nachlauf": 1.8,
  "quelle": "QUELLE: ALPHA VANTAGE \u00b7 STAND 18.12.2026 \u00b7 KEINE ANLAGEBERATUNG",
  "szenen": [
-  {"typ":"hook","name":"COIN","symbol":"C","farbe":"rot","sub":"BODEN ODER RUECKFALL?","sub_size":50,"sub_farbe":"gelb","wort":0},
+  {"typ":"hook","name":"COIN","symbol":"C","farbe":"rot","sub":"BODEN ODER RÜCKFALL?","sub_size":50,"sub_farbe":"gelb","wort":0},
   {"typ":"save","z1":"VIDEO SPEICHERN!","z2":"KEINE ANLAGEBERATUNG","wort":6},
   {"typ":"chartmarken","titel":"90 TAGE","pill":"NEUES TIEF 16.12.","pill_farbe":"rot","farbe":"weiss","marken":[{"y":86.57,"text":"86,57 $","sub":"TIEF 16.12.","farbe":"rot"},{"y":201.07,"text":"201,07 $","sub":"HOCH 22.09.","farbe":"gruen"}],"marken_ab":1.0,"jetzt":"93,67 $","jetzt_farbe":"rot","wort":14},
   {"typ":"bigpct","wert":-53.4,"farbe":"rot","pill":"SEIT DEM HOCH VOM 22.09.","pill_farbe":"cyan","label":"201,07 $ \u2192 93,67 $","serie":"tage90","wort":27},
-  {"typ":"marken","titel":"BITCOIN ETF ZUFLUESSE","zeilen":[{"preis":"571 Mio $","text":"ZUFLUSS IN 1 WOCHE","farbe":"gruen","hl":true},{"preis":"6 WOCHEN","text":"ENDE DER ABFLUSS-SERIE","farbe":"gelb"}],"wort":38},
+  {"typ":"marken","titel":"BITCOIN ETF ZUFLÜSSE","zeilen":[{"preis":"571 Mio $","text":"ZUFLUSS IN 1 WOCHE","farbe":"gruen","hl":true},{"preis":"6 WOCHEN","text":"ENDE DER ABFLUSS-SERIE","farbe":"gelb"}],"wort":38},
   {"typ":"vs","frage":"DIVERGENZ ZUM BITCOIN","a":"BTC-ETFS +571 MIO $","b":"COIN NEUES TIEF","wort":56},
   {"typ":"rsi","wert":38,"wort":64},
   {"typ":"level","pill":"20-TAGE-SCHNITT","pill_farbe":"cyan","wert":"99,75 $","jetzt":"KURS 93,67 $","farbe":"rot","richtung":"hoch","text":"UNTER DEM SCHNITT","wort":72},
-  {"typ":"domino","pill":"DAS UEBERSEHEN VIELE","richtung":"hoch","stufen":[{"preis":"9. DEZEMBER","text":"GROESSTER TAGESZUFLUSS SEIT 1 MONAT"},{"preis":"418 Mio $","text":"AN EINEM EINZIGEN TAG"}],"wort":80},
+  {"typ":"domino","pill":"DAS ÜBERSEHEN VIELE","richtung":"hoch","stufen":[{"preis":"9. DEZEMBER","text":"GRÖSSTER TAGESZUFLUSS SEIT 1 MONAT"},{"preis":"418 Mio $","text":"AN EINEM EINZIGEN TAG"}],"wort":80},
   {"typ":"save","z1":"WAR DAS HILFREICH?","z2":"DANN LASS EIN LIKE DA","wort":106},
-  {"typ":"szenario","pill":"SZENARIO 1","farbe":"gruen","prozent":50,"z1":"BODEN","z2":"HAELT","fuss":"ZIEL 100,00 $ \u00b7 SMA20","wort":114},
-  {"typ":"szenario","pill":"SZENARIO 2","farbe":"rot","prozent":50,"z1":"RUECK-","z2":"FALL","fuss":"ZIEL 80,00 $ \u00b7 NEUES TIEF","wort":130},
-  {"typ":"marken","titel":"DIE NAECHSTEN MARKEN","zeilen":[{"preis":"100,00 $","text":"ZIEL OBEN","farbe":"gruen"},{"preis":"80,00 $","text":"ZIEL UNTEN","farbe":"rot"}],"wort":144},
-  {"typ":"warn","z1":"EIN TIEF IST KEIN BODEN","z2":"ERST UEBER DEM SCHNITT","z3":"WAERE DAS ERSTE SIGNAL","wort":152},
-  {"typ":"final","z1":"COIN","z2":"DIVERGENZ IM BLICK","pills":["-53% SEIT SEPTEMBER","ETF-ZUFLUESSE +571 MIO $","RSI BEI 38"],"stempel":"BEOBACHTEN \u00b7 KEIN SIGNAL","wort":170},
-  {"typ":"hook","name":"COIN","symbol":"C","farbe":"rot","sub":"HAELT SICH DER BODEN?","sub_size":50,"sub_farbe":"gelb","wort":187}
+  {"typ":"szenario","pill":"SZENARIO 1","farbe":"gruen","prozent":50,"z1":"BODEN","z2":"HÄLT","fuss":"ZIEL 100,00 $ \u00b7 SMA20","wort":114},
+  {"typ":"szenario","pill":"SZENARIO 2","farbe":"rot","prozent":50,"z1":"RÜCK-","z2":"FALL","fuss":"ZIEL 80,00 $ \u00b7 NEUES TIEF","wort":130},
+  {"typ":"marken","titel":"DIE NÄCHSTEN MARKEN","zeilen":[{"preis":"100,00 $","text":"ZIEL OBEN","farbe":"gruen"},{"preis":"80,00 $","text":"ZIEL UNTEN","farbe":"rot"}],"wort":144},
+  {"typ":"warn","z1":"EIN TIEF IST KEIN BODEN","z2":"ERST ÜBER DEM SCHNITT","z3":"WÄRE DAS ERSTE SIGNAL","wort":152},
+  {"typ":"final","z1":"COIN","z2":"DIVERGENZ IM BLICK","pills":["-53% SEIT SEPTEMBER","ETF-ZUFLÜSSE +571 MIO $","RSI BEI 38"],"stempel":"BEOBACHTEN \u00b7 KEIN SIGNAL","wort":170},
+  {"typ":"hook","name":"COIN","symbol":"C","farbe":"rot","sub":"HÄLT SICH DER BODEN?","sub_size":50,"sub_farbe":"gelb","wort":187}
  ]
 }
