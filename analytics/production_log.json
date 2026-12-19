@@ -1054,6 +1054,50 @@
    "titel": "Bitcoin unter 45.000 $: Kippt der Kryptomarkt?",
    "geplant_utc": "2026-12-18T12:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "eth_1912",
+   "thema": "Ethereum",
+   "erstellt": "2026-12-19T06:48:55Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 101.16,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 5.32,
+   "hook_typ": "frage",
+   "animationen": [
+    "hook",
+    "save",
+    "bigpct",
+    "vs",
+    "line",
+    "chartmarken",
+    "rsi",
+    "domino",
+    "domino",
+    "save",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "level",
+    "marken",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "frage",
+   "qualitaetsindex": 80.8,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Explodiert Ethereum gerade die Wende?",
+   "geplant_utc": "2026-12-19T08:00:00Z",
+   "manuell": true
   }
  ]
 }
