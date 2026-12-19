@@ -1,0 +1,226 @@
+{
+ "nachlauf": 1.8,
+ "quelle": "QUELLE: COINGECKO · STAND 19.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "Ethereum",
+   "symbol": "E",
+   "farbe": "blau",
+   "sub": "EXPLODIERT",
+   "sub_size": 60,
+   "sub_farbe": "gruen",
+   "p0": 1430,
+   "p1": 1564,
+   "nk": 0,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 5
+  },
+  {
+   "typ": "bigpct",
+   "wert": 9.4,
+   "farbe": "gruen",
+   "pill": "1.564 $ JETZT",
+   "label": "IN 24 STUNDEN",
+   "wort": 16
+  },
+  {
+   "typ": "vs",
+   "frage": "HEUTE · 24 STUNDEN",
+   "a": "ETH +9,4 %",
+   "b": "GESAMTMARKT +1,5 %",
+   "wort": 32
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "ERSTE ANALYSE",
+   "hoch": "2.757 $",
+   "jetzt": "1.564 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "gruen",
+   "rot": false,
+   "wort": 44
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 1499,
+     "text": "1.499 $",
+     "sub": "AUSLÖSER",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "1.564 $",
+   "wort": 59
+  },
+  {
+   "typ": "rsi",
+   "wert": 53,
+   "wort": 73
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "12,42 MRD. $",
+     "text": "HANDELSVOLUMEN IN 24H"
+    }
+   ],
+   "wort": 82
+  },
+  {
+   "typ": "domino",
+   "pill": "UNGEWÖHNLICH HOCH",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "6,5 %",
+     "text": "DER MARKTKAPITALISIERUNG"
+    }
+   ],
+   "wort": 95
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 108
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "DIE",
+   "z2": "WENDE",
+   "fuss": "AUSLÖSER: SCHLUSS > 1.499$",
+   "wort": 116
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE WENDE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    1607,
+    1805
+   ],
+   "nk": 0,
+   "wort": 122
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 30,
+   "z1": "GEGEN-",
+   "z2": "BEWEGUNG",
+   "fuss": "ZONE 1.273-1.499$",
+   "wort": 131
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE BEREITS ERREICHT",
+   "pill_farbe": "gelb",
+   "richtung": "hoch",
+   "ziele": [
+    1409,
+    1485
+   ],
+   "nk": 0,
+   "wort": 137
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 15,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 1.273$",
+   "wort": 147
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    1145,
+    966
+   ],
+   "nk": 0,
+   "wort": 153
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "1.442 $",
+   "jetzt": "JETZT 1.564 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KURS KLAR DARÜBER",
+   "wort": 162
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "1.805 $",
+     "text": "ZIEL WENDE",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "1.499 $",
+     "text": "ENTSCHEIDENDE MARKE",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "1.624 $",
+     "text": "SCHNITT 50 TAGE",
+     "farbe": "grau"
+    },
+    {
+     "preis": "1.287 $",
+     "text": "TIEF 05.12.",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 176
+  },
+  {
+   "typ": "final",
+   "z1": "WENDE ODER",
+   "z2": "RÜCKSCHLAG?",
+   "pills": [
+    "1 · WENDE 55 %",
+    "2 · GEGENBEWEGUNG 30 %",
+    "3 · RÜCKFALL 15 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG",
+   "wort": 189
+  }
+ ]
+}
