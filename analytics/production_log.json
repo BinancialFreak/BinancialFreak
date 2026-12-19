@@ -1184,6 +1184,50 @@
    "manuell": false,
    "watchlist": true,
    "korrektur_build": "Tempo 1,1 -> 1,02 wegen 68,3 s < 70 s Mindestlaenge"
+  },
+  {
+   "name": "markt_1912",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-19T11:50:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 89.43,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.71,
+   "hook_typ": "frage",
+   "animationen": [
+    "hook",
+    "level",
+    "level",
+    "level",
+    "bigpct",
+    "line",
+    "mascot",
+    "warn",
+    "vs",
+    "mascot",
+    "save",
+    "level",
+    "level",
+    "szenario",
+    "szenario",
+    "szenario",
+    "marken",
+    "save",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 91.0,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Krypto +6 %: Hält die Erholung?",
+   "geplant_utc": "2026-12-19T17:00:00Z",
+   "manuell": true
   }
  ]
 }
