@@ -1,0 +1,200 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 20.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "+9% VOM TIEF",
+   "sub_size": 50,
+   "sub_farbe": "gruen",
+   "p0": 42667,
+   "p1": 46641,
+   "nk": 0,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 18.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 46796,
+     "text": "46.796 $",
+     "sub": "ZIEL",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "46.641 $",
+   "wort": 10
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "BTC · MARKEN VOM 18.12.",
+   "zeilen": [
+    {
+     "text": "HALTEN ÜBER 41.796 $",
+     "detail": "SEITDEM NIE UNTERSCHRITTEN",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 46.796 $",
+     "detail": "HEUTE: 46.641 $",
+     "ok": false
+    }
+   ],
+   "fuss": "1 VON 2 ERFÜLLT",
+   "wort": 19
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 32
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "46.663 $",
+     "text": "SCHNITT DER LETZTEN 20 TAGE"
+    },
+    {
+     "preis": "46.641 $",
+     "text": "FAST EXAKT DER AKTUELLE KURS"
+    }
+   ],
+   "wort": 43
+  },
+  {
+   "typ": "bigpct",
+   "wert": 9.3,
+   "farbe": "gruen",
+   "pill": "42.667 $ TIEF VOM 16.12.",
+   "label": "VOM TIEF",
+   "wort": 61
+  },
+  {
+   "typ": "bigpct",
+   "wert": 4.1,
+   "farbe": "gruen",
+   "pill": "SEIT 18.12. · 44.800 $",
+   "label": "SEIT DEM LETZTEN VIDEO",
+   "wort": 73
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-46 % VOM HOCH",
+   "hoch": "86.597 $",
+   "jetzt": "46.641 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "orange",
+   "rot": true,
+   "wort": 83
+  },
+  {
+   "typ": "bigpct",
+   "wert": -46.1,
+   "farbe": "rot",
+   "pill": "SEIT DEM HOCH · 86.597 $",
+   "label": "IMMER NOCH IM MINUS",
+   "wort": 90
+  },
+  {
+   "typ": "rsi",
+   "wert": 42,
+   "wort": 100
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 50 TAGE",
+   "wert": "54.508 $",
+   "jetzt": "JETZT 46.641 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "NOCH WEIT WEG",
+   "wort": 112
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 124
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "AUS-",
+   "z2": "BRUCH",
+   "fuss": "ZIEL 50.894$",
+   "wort": 132
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER 46.007$",
+   "wort": 146
+  },
+  {
+   "typ": "ziele",
+   "pill": "NÄCHSTE ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    50894,
+    51403
+   ],
+   "nk": 0,
+   "wort": 159
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE WICHTIGSTE MARKE",
+   "zeilen": [
+    {
+     "preis": "46.007 $",
+     "text": "MUSS HALTEN",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "42.218 $",
+     "text": "SONST DROHT DAS",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 168
+  },
+  {
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "SCHAFFT ER DEN AUSBRUCH?",
+   "sub_size": 46,
+   "sub_farbe": "gelb",
+   "wort": 188
+  }
+ ]
+}
