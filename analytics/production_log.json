@@ -1270,6 +1270,50 @@
    "titel": "Bitcoin kämpft um den Ausbruch – schafft er ihn diesmal?",
    "geplant_utc": "2026-12-20T08:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "markt_2012",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-20T11:30:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 87.53,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.61,
+   "hook_typ": "zahl",
+   "animationen": [
+    "hook",
+    "level",
+    "level",
+    "level",
+    "bigpct",
+    "line",
+    "mascot",
+    "warn",
+    "vs",
+    "mascot",
+    "save",
+    "level",
+    "level",
+    "szenario",
+    "szenario",
+    "szenario",
+    "marken",
+    "save",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 91.3,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "titel": "Kryptomarkt −3 %: War die Erholung zu früh?",
+   "geplant_utc": "2026-12-20T17:00:00Z",
+   "manuell": true
   }
  ]
 }
