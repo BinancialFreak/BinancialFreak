@@ -77,7 +77,7 @@ def main(datum=None):
     def d(a, b):
         return "n. v." if a is None or b in (None, 0) else f"{(a - b) / b * 100:+.0f} %"
     top = sorted(tv, key=lambda r: r[2]["aufrufe"], reverse=True)
-    zeile = lambda r: f"| {r[0]['thema'][:28]} | {str(r[1]) + " h" if isinstance(r[1], int) else ("Endstand" if r[1] == "historisch" else "Stand 13.12.")} | {r[2]['aufrufe']} | {round(r[2]['likes'] / r[2]['aufrufe'] * 100, 2) if r[2]['aufrufe'] else 'n. v.'} | {r[2]['kommentare']} | {r[0].get('qualitaetsindex') or 'n. v.'} |"
+    zeile = lambda r: f"| {r[0]['thema'][:28]} | {str(r[1]) + " h" if isinstance(r[1], int) else ("Endstand" if r[1] == "historisch" else "Wochenstand")} | {r[2]['aufrufe']} | {round(r[2]['likes'] / r[2]['aufrufe'] * 100, 2) if r[2]['aufrufe'] else 'n. v.'} | {r[2]['kommentare']} | {r[0].get('qualitaetsindex') or 'n. v.'} |"
     md = [f"# Wochenbericht {ende.strftime('%d.%m.%Y')}", "", f"![Grafiken]({tag}.png)", "",
           "| Kennzahl | Woche | Vorwoche | Veränderung |", "|---|---|---|---|"]
     for k, n in (("videos", "Videos"), ("aufrufe_org", "Organische Aufrufe"), ("aufrufe_bezahlt_vermutet", "Aufrufe bezahlt (vermutet)"),

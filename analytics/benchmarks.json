@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T18:39+00:00",
+ "stand": "2026-12-20T18:38+00:00",
  "regeln": [
   "Regeln (config/optimization_rules.json -> performance_index):",
   "- Vergleich nur bei gleicher Messmarke (6/12/24 h bzw. 'historisch').",

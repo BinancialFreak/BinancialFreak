@@ -20,6 +20,11 @@
      "urteil": "nicht entscheidbar, weiter testen",
      "daten": "12/24-h-Werte nur für 4 Videos (spacex_0812 254, bitcoin_1211 295, markt_1112 66, Nvidia 151); keine Vorher-Gruppe gleicher Marke. Wiedergabedauer nicht verfügbar.",
      "hinweis": "Stimme Florian seit 09.12. vom Nutzer gestrichen (nur Brian/Ava): E1 prüft nur noch das Format. Median Aufrufe (Wochenstand, anderes Messalter, nur eingeschränkt vergleichbar): Woche 292,5 (meist >= 70 s) vs. Vorwoche 318,5 (alle < 55 s) - kein Beleg für mehr Reichweite durch Länge."
+    },
+    {
+     "datum": "2026-12-20",
+     "urteil": "nicht entscheidbar, weiter testen",
+     "daten": "Kein Video der Woche hat eine 12/24-h-Marke (nur Wochenstand, Messalter 2-7 Tage, nicht vergleichbar). Wochenstand organisch: 8 Videos, Median 284,5 Aufrufe vs. 292,5 (Vorwoche der Berichte: 318,5). BELEG: kein Reichweitenvorteil sichtbar, Stichprobe klein."
     }
    ]
   },
@@ -39,6 +44,11 @@
      "datum": "2026-12-13",
      "urteil": "nicht entscheidbar, weiter testen",
      "daten": "Qualitätsindex Ø 93 bei zugeordneten Videos (Ziel >= 80 erfüllt); Bindung nicht messbar. Likes je 100: 2,32 (Standardproduktion, 8 Videos) vs. 1,98 (ohne Protokoll, 6) - Vermutung."
+    },
+    {
+     "datum": "2026-12-20",
+     "urteil": "nicht entscheidbar, weiter testen",
+     "daten": "Qualitätsindex Ø 87,8 (Woche) vs. 94,1; Bindung (Wiedergabedauer) weiter nicht verfügbar. Kein Beleg für Wirkung auf Aufrufe."
     }
    ]
   },
@@ -55,6 +65,28 @@
    "erwartet": "Performance-Index 24 h der Zahlen-Hooks >= +15 % gegenüber Frage-Hooks über je >= 3 Videos",
    "beleg_vorher": "VERMUTUNG: Woche 07.-13.12. Likes je 100: Zahl 3,2 (3 Videos) vs. Frage 0,51 (2 Videos); Stichprobe klein, Stimme und Zeit vermischt.",
    "protokoll": "hook_typ in production_log.json je Video exakt 'zahl' oder 'frage'",
+   "bewertung_nach": ">= 3 Videos je Variante mit 24h-Messung",
+   "ergebnis": [
+    {
+     "datum": "2026-12-20",
+     "urteil": "nicht entscheidbar, weiter testen",
+     "daten": "Nur 2 Videos mit hook_typ und Messwert (frage 303 Aufrufe/5 Likes, zahl 166/2); Ziel >= 3 je Variante mit 24-h-Messung nicht erreicht. Videos vom 19./20.12. in Metricool noch nicht sichtbar."
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "status": "aktiv",
+   "start": "2026-12-21",
+   "aus_warteschlange": "Q6",
+   "hypothese": "Eine reine Kommentar-Aufforderung mit Entweder-oder-Frage bringt mehr Kommentare als die Like-Aufforderung nach dem Aha-Detail.",
+   "veraenderung": [
+    "cta_typ 'kommentar': keine Like-Aufforderung, nur Entweder-oder-Frage am Ende (im Wechsel mit 'like' = bisheriger Standard)"
+   ],
+   "konstant": "Format v3, Stimme Brian/Ava, Hook-Typ laufend nach E3, Abstand >= 3 h",
+   "erwartet": "Kommentare je 100 Aufrufe der Variante 'kommentar' >= 1,15x 'like'; Likes je 100 nicht schlechter als -15 %",
+   "beleg_vorher": "BELEG (eigene Daten): Woche 14.-20.12. 0 Kommentare bei 2.211 organischen Aufrufen. FREMDDATEN (Metricool-Studie 2026, alle Branchen): CTA 'Kommentiere' +14 % Engagement, 'Like' -60 %.",
+   "protokoll": "cta_typ in production_log.json je Video exakt 'kommentar' oder 'like'",
    "bewertung_nach": ">= 3 Videos je Variante mit 24h-Messung",
    "ergebnis": null
   }
@@ -90,7 +122,8 @@
   {
    "id": "Q6",
    "faktor": "CTA-Art",
-   "test": "Like-Aufforderung nach dem Aha-Detail vs. nur Kommentar-Aufforderung mit Entweder-oder-Frage (Metricool-Studie 2026: 'Kommentiere' +14 % Engagement, 'Like' -60 %; Fremddaten) - nach E3"
+   "test": "Like-Aufforderung nach dem Aha-Detail vs. nur Kommentar-Aufforderung mit Entweder-oder-Frage (Metricool-Studie 2026: 'Kommentiere' +14 % Engagement, 'Like' -60 %; Fremddaten) - nach E3",
+   "status": "aktiv als E4 (21.12.)"
   }
  ]
 }
