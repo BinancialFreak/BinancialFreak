@@ -7,7 +7,7 @@
 "name": "KRYPTO",
 "symbol": "K",
 "farbe": "orange",
-"sub": "1,68 BIO. $ · −2 %",
+"sub": "KRYPTOMARKT −2 %",
 "sub_size": 60,
 "sub_farbe": "rot",
 "p0": 1.72,
@@ -24,7 +24,7 @@
 "farbe": "rot",
 "richtung": "runter",
 "text": "FÄLLT ER WEITER?",
-"wort": 12
+"wort": 17
 },
 {
 "typ": "level",
@@ -34,7 +34,7 @@
 "farbe": "rot",
 "richtung": "runter",
 "text": "−2 % ZU GESTERN",
-"wort": 20
+"wort": 25
 },
 {
 "typ": "level",
@@ -44,7 +44,7 @@
 "farbe": "gelb",
 "richtung": "runter",
 "text": "−2 % ZUR VORWOCHE",
-"wort": 33
+"wort": 38
 },
 {
 "typ": "bigpct",
@@ -54,7 +54,7 @@
 "label": "RUND 45.100 $",
 "serie": "tage24",
 "size": 210,
-"wort": 41
+"wort": 46
 },
 {
 "typ": "line",
@@ -70,49 +70,49 @@
 ],
 "farbe": "rot",
 "rot": true,
-"wort": 52
+"wort": 57
 },
 {
 "typ": "mascot",
 "z1": "BITCOIN-DOMINANZ",
 "z2": "53,9 %",
-"wort": 59
+"wort": 64
 },
 {
 "typ": "vs",
 "frage": "DIE GROSSEN · 24H",
 "a": "ETHEREUM −3,8 %",
 "b": "LEO −0,2 %",
-"wort": 68
+"wort": 73
 },
 {
 "typ": "mascot",
 "z1": "TETHER + USDC",
 "z2": "GUT 14 % DES MARKTES",
-"wort": 87
+"wort": 92
 },
 {
 "typ": "warn",
 "z1": "STABLECOINS",
 "z2": "BEWEGEN SICH",
 "z3": "KAUM",
-"wort": 101
+"wort": 106
 },
 {
 "typ": "save",
 "z1": "HILFREICH?",
 "z2": "DANN LASS EIN LIKE DA",
-"wort": 113
+"wort": 118
 },
 {
 "typ": "level",
 "pill": "ANGSTINDEX",
 "wert": "14",
-"jetzt": "VON 100 · LAUT ALTERNATIVE.ME",
+"jetzt": "VON 100 · LAUT MEDIENBERICHTEN",
 "farbe": "rot",
 "richtung": "runter",
 "text": "EXTREME ANGST",
-"wort": 121
+"wort": 126
 },
 {
 "typ": "szenario",
@@ -122,7 +122,7 @@
 "z1": "SEITWÄRTS",
 "z2": "IN DER SPANNE",
 "fuss": "BTC 41.800–51.400 $",
-"wort": 130
+"wort": 135
 },
 {
 "typ": "szenario",
@@ -132,7 +132,7 @@
 "z1": "KRÄFTIGER",
 "z2": "AUSBRUCH",
 "fuss": "BTC-SCHLUSS > 51.400 $",
-"wort": 141
+"wort": 146
 },
 {
 "typ": "szenario",
@@ -142,7 +142,7 @@
 "z1": "RÜCKFALL",
 "z2": "UNTER MARKE",
 "fuss": "BLICK 38.900 $",
-"wort": 151
+"wort": 156
 },
 {
 "typ": "marken",
@@ -170,13 +170,13 @@
 "farbe": "rot"
 }
 ],
-"wort": 162
+"wort": 167
 },
 {
 "typ": "save",
 "z1": "KEINE ANLAGEBERATUNG",
 "z2": "NUR MEINE ANALYSE",
-"wort": 174
+"wort": 179
 },
 {
 "typ": "hook",
@@ -186,7 +186,7 @@
 "sub": "HÄLT DER MARKT?",
 "sub_size": 56,
 "sub_farbe": "gelb",
-"wort": 181
+"wort": 186
 }
 ]
 }
