@@ -1,0 +1,44 @@
+{
+ "video": "markt_2112.mp4",
+ "dauer_s": 80.67,
+ "qualitaetsindex_vorlaeufig": 82.1,
+ "stufe": "veroeffentlichungsfaehig",
+ "freigabe": false,
+ "blocker": [
+  "Wortzahl Stimme 197 != Text 196 (Untertitel asynchron)"
+ ],
+ "hinweise": [
+  "Sprechtempo 149 Wörter/min außerhalb 150-230"
+ ],
+ "teilnoten": {
+  "stimme_klang": 100,
+  "schnitt_dynamik": 70,
+  "hook": 60,
+  "spannung_dramaturgie": 100,
+  "untertitel": 40,
+  "musik_sound": 100
+ },
+ "gemessen": {
+  "lufs": -14.3,
+  "true_peak_db": -1.7,
+  "stille_luecken": 0,
+  "woerter_pro_min": 149,
+  "pausen_ueber_055s": 0,
+  "laengste_pause_s": 0.18,
+  "szenen": 18,
+  "szene_avg_s": 4.48,
+  "szene_max_s": 6.78,
+  "szenen_ueber_6s": 3
+ },
+ "nicht_technisch_geprueft": [
+  "animationen_grafik",
+  "inhalt_richtigkeit",
+  "cover_marke"
+ ],
+ "manuell": {
+  "animationen_grafik": null,
+  "inhalt_richtigkeit": null,
+  "cover_marke": null
+ },
+ "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat."
+}
