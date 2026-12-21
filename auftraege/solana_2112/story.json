@@ -1,0 +1,228 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 21.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "gruen",
+   "sub": "HÄLT DIE BASIS?",
+   "sub_size": 50,
+   "sub_farbe": "gelb",
+   "p0": 53.08,
+   "p1": 59.43,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 14.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 54.1,
+     "text": "54,10 $",
+     "sub": "BODEN",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "59,43 $",
+   "wort": 10
+  },
+  {
+   "typ": "level",
+   "pill": "BODEN KURZ GERISSEN",
+   "wert": "54,10 $",
+   "jetzt": "TIEF 53,08 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "NEUES TIEF AM 16.12.",
+   "wort": 19
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "SOL · MARKE VOM 14.12.",
+   "zeilen": [
+    {
+     "text": "ZIEL 1 · 54,10 $",
+     "detail": "TIEF 16.12.: 53,08 $",
+     "ok": true
+    }
+   ],
+   "fuss": "1 VON 1 ERFÜLLT",
+   "wort": 34
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 37
+  },
+  {
+   "typ": "bigpct",
+   "wert": 12.0,
+   "farbe": "gruen",
+   "pill": "53,08 $ TIEF VOM 16.12.",
+   "label": "VOM TIEF",
+   "wort": 48
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-52% VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "123,14 $",
+   "jetzt": "59,43 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "cyan",
+   "rot": true,
+   "wort": 56
+  },
+  {
+   "typ": "bigpct",
+   "wert": -51.7,
+   "farbe": "rot",
+   "pill": "SEIT DEM HOCH · 123,14 $",
+   "label": "IMMER NOCH IM MINUS",
+   "wort": 64
+  },
+  {
+   "typ": "rsi",
+   "wert": 46,
+   "wort": 78
+  },
+  {
+   "typ": "warn",
+   "z1": "NEUTRAL",
+   "z2": "NOCH NICHT ENTSCHIEDEN",
+   "wort": 86
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "58,26 $",
+   "jetzt": "JETZT 59,43 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KNAPP DARÜBER",
+   "wort": 90
+  },
+  {
+   "typ": "vs",
+   "frage": "SCHNITT VS. KURS",
+   "a": "SMA20 58,26 $",
+   "b": "KURS 59,43 $",
+   "wort": 101
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 48,
+   "z1": "BASIS",
+   "z2": "HÄLT",
+   "fuss": "ZIELE 62,88/66,30",
+   "wort": 106
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE BASIS",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    62.88,
+    66.3
+   ],
+   "nk": 2,
+   "wort": 119
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 27,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "ZIELE 49,34/47,02",
+   "wort": 128
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    49.34,
+    47.02
+   ],
+   "nk": 2,
+   "wort": 138
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "gelb",
+   "prozent": 25,
+   "z1": "AUS",
+   "z2": "BRUCH",
+   "fuss": "ZIELE 66,30/70,84",
+   "wort": 148
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gelb",
+   "richtung": "hoch",
+   "ziele": [
+    66.3,
+    70.84
+   ],
+   "nk": 2,
+   "wort": 157
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "63,51 $",
+     "text": "AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "59,43 $",
+     "text": "JETZT",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "52,55 $",
+     "text": "BASIS-GRENZE",
+     "farbe": "weiss"
+    }
+   ],
+   "wort": 170
+  },
+  {
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "gruen",
+   "sub": "BASIS ODER AUSBRUCH?",
+   "sub_size": 44,
+   "sub_farbe": "gelb",
+   "wort": 177
+  }
+ ]
+}
