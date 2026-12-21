@@ -1,31 +1,31 @@
 {
  "video": "solana_2112.mp4",
- "dauer_s": 82.07,
- "qualitaetsindex_vorlaeufig": 84.5,
- "stufe": "veroeffentlichungsfaehig",
- "freigabe": false,
- "blocker": [
-  "Wortzahl Stimme 204 != Text 205 (Untertitel asynchron)"
+ "dauer_s": 86.12,
+ "qualitaetsindex_vorlaeufig": 88.5,
+ "stufe": "hoch",
+ "freigabe": true,
+ "blocker": [],
+ "hinweise": [
+  "Sprechtempo 146 Wörter/min außerhalb 150-230"
  ],
- "hinweise": [],
  "teilnoten": {
   "stimme_klang": 100,
   "schnitt_dynamik": 82,
   "hook": 60,
   "spannung_dramaturgie": 100,
-  "untertitel": 40,
+  "untertitel": 100,
   "musik_sound": 100
  },
  "gemessen": {
   "lufs": -14.1,
-  "true_peak_db": -1.6,
+  "true_peak_db": -1.8,
   "stille_luecken": 0,
-  "woerter_pro_min": 152,
+  "woerter_pro_min": 146,
   "pausen_ueber_055s": 0,
-  "laengste_pause_s": 0.18,
+  "laengste_pause_s": 0.5,
   "szenen": 20,
-  "szene_avg_s": 4.1,
-  "szene_max_s": 10.41,
+  "szene_avg_s": 4.31,
+  "szene_max_s": 11.32,
   "szenen_ueber_6s": 2
  },
  "nicht_technisch_geprueft": [
