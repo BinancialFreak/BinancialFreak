@@ -1314,6 +1314,53 @@
    "titel": "Kryptomarkt −3 %: War die Erholung zu früh?",
    "geplant_utc": "2026-12-20T17:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "solana_2112",
+   "thema": "Solana",
+   "erstellt": "2026-12-21T07:49:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 146,
+   "laenge_s": 86.12,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 4.31,
+   "hook_typ": "frage",
+   "cta_typ": "kommentar",
+   "animationen": [
+    "hook",
+    "chartmarken",
+    "level",
+    "treffer",
+    "save",
+    "bigpct",
+    "line",
+    "bigpct",
+    "rsi",
+    "warn",
+    "level",
+    "vs",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "marken",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "frage_mit_kurs",
+   "qualitaetsindex": 89.4,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Hält die Basis, oder reißt Solana jetzt doch noch ab?",
+   "geplant_utc": "2026-12-21T08:00:00Z",
+   "manuell": true
   }
  ]
 }
