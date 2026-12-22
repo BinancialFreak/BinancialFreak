@@ -1,32 +1,32 @@
 {
  "video": "markt_2212.mp4",
- "dauer_s": 89.98,
- "qualitaetsindex_vorlaeufig": 82.6,
- "stufe": "veroeffentlichungsfaehig",
+ "dauer_s": 89.85,
+ "qualitaetsindex_vorlaeufig": 92.0,
+ "stufe": "hoch",
  "freigabe": true,
  "blocker": [],
  "hinweise": [
-  "Sprechtempo 138 Wörter/min außerhalb 150-230"
+  "Sprechtempo 139 Wörter/min außerhalb 150-230"
  ],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 53,
-  "hook": 60,
+  "schnitt_dynamik": 60,
+  "hook": 100,
   "spannung_dramaturgie": 100,
   "untertitel": 100,
   "musik_sound": 100
  },
  "gemessen": {
-  "lufs": -14.2,
-  "true_peak_db": -1.9,
+  "lufs": -14.3,
+  "true_peak_db": -2.0,
   "stille_luecken": 0,
-  "woerter_pro_min": 138,
+  "woerter_pro_min": 139,
   "pausen_ueber_055s": 0,
   "laengste_pause_s": 0.5,
-  "szenen": 18,
-  "szene_avg_s": 5.0,
-  "szene_max_s": 8.43,
-  "szenen_ueber_6s": 7
+  "szenen": 20,
+  "szene_avg_s": 4.49,
+  "szene_max_s": 7.42,
+  "szenen_ueber_6s": 5
  },
  "nicht_technisch_geprueft": [
   "animationen_grafik",
