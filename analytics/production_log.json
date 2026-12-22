@@ -1453,6 +1453,53 @@
    "titel": "Hält die Basis noch einmal, oder kommt der Rückfall jetzt endgültig?",
    "geplant_utc": "2026-12-22T08:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "markt_2212",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-22T12:40:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 139,
+   "laenge_s": 89.85,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 4.49,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "animationen": [
+    "hook",
+    "level",
+    "level",
+    "level",
+    "bigpct",
+    "line",
+    "mascot",
+    "vs",
+    "mascot",
+    "mascot",
+    "warn",
+    "save",
+    "level",
+    "warn",
+    "szenario",
+    "szenario",
+    "szenario",
+    "marken",
+    "save",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl_mit_marke",
+   "qualitaetsindex": 91.8,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Kryptomarkt 1,69 Billionen: Hält Bitcoin die Marke?",
+   "geplant_utc": "2026-12-22T17:00:00Z",
+   "manuell": true
   }
  ]
 }
