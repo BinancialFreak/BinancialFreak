@@ -1406,6 +1406,53 @@
    "titel": "Kryptomarkt −2 %: Hält der Markt oder fällt er weiter?",
    "geplant_utc": "2026-12-21T17:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "xrp_2212",
+   "thema": "XRP",
+   "erstellt": "2026-12-22T07:50:00Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": 166,
+   "laenge_s": 75.79,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 3.79,
+   "hook_typ": "zahl",
+   "cta_typ": "like",
+   "animationen": [
+    "hook",
+    "save",
+    "bigpct",
+    "chartmarken",
+    "vs",
+    "line",
+    "rsi",
+    "treffer",
+    "level",
+    "domino",
+    "save",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "level",
+    "marken",
+    "final"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl_mit_marke",
+   "qualitaetsindex": 97.2,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Hält die Basis noch einmal, oder kommt der Rückfall jetzt endgültig?",
+   "geplant_utc": "2026-12-22T08:00:00Z",
+   "manuell": true
   }
  ]
 }
