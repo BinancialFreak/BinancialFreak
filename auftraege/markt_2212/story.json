@@ -24,7 +24,7 @@
    "farbe": "gelb",
    "richtung": "hoch",
    "text": "HÄLT DIE MARKE?",
-   "wort": 14
+   "wort": 16
   },
   {
    "typ": "level",
@@ -34,7 +34,7 @@
    "farbe": "gelb",
    "richtung": "hoch",
    "text": "KAUM VERÄNDERT",
-   "wort": 22
+   "wort": 24
   },
   {
    "typ": "level",
@@ -44,7 +44,7 @@
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "+1 % ZUR VORWOCHE",
-   "wort": 34
+   "wort": 36
   },
   {
    "typ": "bigpct",
@@ -54,7 +54,7 @@
    "label": "RUND 45.500 $",
    "serie": "tage24",
    "size": 210,
-   "wort": 48
+   "wort": 50
   },
   {
    "typ": "line",
@@ -64,45 +64,51 @@
    "jetzt": "45.600 $",
    "achse": [
     "SEP",
-  "OKT",
+    "OKT",
     "NOV",
     "DEZ"
    ],
    "farbe": "rot",
    "rot": true,
-   "wort": 59
+   "wort": 61
   },
   {
    "typ": "mascot",
    "z1": "BITCOIN-DOMINANZ",
    "z2": "54,3 %",
-   "wort": 65
+   "wort": 67
   },
   {
    "typ": "vs",
    "frage": "DIE GROSSEN · 24H",
    "a": "ZCASH −4,6 %",
    "b": "LEO +1,7 %",
-   "wort": 73
+   "wort": 75
+  },
+  {
+   "typ": "mascot",
+   "z1": "STÄRKSTER GEWINNER",
+   "z2": "LEO +1,7 %",
+   "wort": 86
   },
   {
    "typ": "mascot",
    "z1": "BITCOIN STEIGT",
    "z2": "ETHEREUM FÄLLT",
-   "wort": 93
+   "wort": 95
   },
   {
    "typ": "warn",
    "z1": "DER GRÖSSTE COIN",
    "z2": "HÄLT BESSER",
    "z3": "ALS DER REST",
-   "wort": 100
+   "wort": 102
   },
   {
    "typ": "save",
    "z1": "HILFREICH?",
    "z2": "DANN LASS EIN LIKE DA",
-   "wort": 110
+   "wort": 112
   },
   {
    "typ": "level",
@@ -112,7 +118,14 @@
    "farbe": "rot",
    "richtung": "runter",
    "text": "EXTREME ANGST",
-   "wort": 118
+   "wort": 120
+  },
+  {
+   "typ": "warn",
+   "z1": "GRÜNDE LAUT",
+   "z2": "MEDIENBERICHTEN",
+   "z3": "ZINSEN · ETF-ABFLÜSSE",
+   "wort": 130
   },
   {
    "typ": "szenario",
@@ -122,7 +135,7 @@
    "z1": "SEITWÄRTS",
    "z2": "IN DER SPANNE",
    "fuss": "BTC 41.800–51.400 $",
-   "wort": 135
+   "wort": 137
   },
   {
    "typ": "szenario",
@@ -132,7 +145,7 @@
    "z1": "KRÄFTIGER",
    "z2": "AUSBRUCH",
    "fuss": "BTC-SCHLUSS > 51.400 $",
-   "wort": 146
+   "wort": 148
   },
   {
    "typ": "szenario",
@@ -142,7 +155,7 @@
    "z1": "RÜCKFALL",
    "z2": "UNTER MARKE",
    "fuss": "BLICK 38.900 $",
-   "wort": 156
+   "wort": 158
   },
   {
    "typ": "marken",
@@ -170,13 +183,13 @@
      "farbe": "rot"
     }
    ],
-   "wort": 167
+   "wort": 169
   },
   {
    "typ": "save",
    "z1": "KEINE ANLAGEBERATUNG",
    "z2": "NUR MEINE ANALYSE",
-   "wort": 179
+   "wort": 181
   },
   {
    "typ": "hook",
@@ -186,7 +199,7 @@
    "sub": "IN DER SPANNE?",
    "sub_size": 56,
    "sub_farbe": "gelb",
-   "wort": 186
+   "wort": 188
   }
  ]
 }
