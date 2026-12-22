@@ -1,0 +1,26 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO \u00b7 STAND 22.12.2026 \u00b7 KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {"wort": 0, "typ": "hook", "name": "XRP", "symbol": "X", "farbe": "cyan", "sub": "-4,1 % IN 24H", "sub_size": 56, "sub_farbe": "rot", "p0": 0.7720, "p1": 0.7402, "nk": 4, "einheit": "$"},
+  {"wort": 16, "typ": "save", "z1": "VIDEO SPEICHERN!", "z2": "KEINE ANLAGEBERATUNG"},
+  {"wort": 27, "typ": "bigpct", "wert": -4.1, "farbe": "rot", "pill": "0,7402 $ JETZT", "label": "24 STUNDEN"},
+  {"wort": 33, "typ": "chartmarken", "titel": "MEINE MARKE VOM 19.12.", "pill": "GERISSEN", "pill_farbe": "rot", "farbe": "weiss", "marken": [{"y": 0.76, "text": "0,7600 $", "sub": "AUSL\u00d6SER", "farbe": "gelb"}], "marken_ab": 1.0, "jetzt": "0,7402 $"},
+  {"wort": 44, "typ": "vs", "frage": "HEUTE \u00b7 24 STUNDEN", "a": "XRP \u22124,1 %", "b": "MARKT \u22123,2 %"},
+  {"wort": 58, "typ": "line", "titel": "NEUNZIG TAGE", "pill": "\u221254 % VOM HOCH", "hoch": "1,6257 $", "jetzt": "0,7402 $", "achse": ["SEP", "OKT", "NOV", "DEZ"], "farbe": "rot", "rot": true},
+  {"wort": 71, "typ": "rsi", "wert": 38},
+  {"wort": 81, "typ": "treffer", "pill": "TREFFERCHECK", "titel": "XRP \u00b7 MARKE VOM 19.12.", "zeilen": [{"text": "SCHLUSS \u00dcBER 0,76 $", "detail": "AM 19.12.: 0,7924 $", "ok": true}, {"text": "ZIEL 1 \u00b7 0,8294 $", "detail": "BISHER NUR 0,7964 $", "ok": false}], "fuss": "1 VON 2 ERF\u00dcLLT"},
+  {"wort": 94, "typ": "level", "pill": "ZIEL OFFEN", "wert": "0,8294 $", "jetzt": "JETZT 0,7402 $", "farbe": "gelb", "richtung": "hoch", "text": "NICHT ERREICHT"},
+  {"wort": 101, "typ": "domino", "pill": "AHA-DETAIL", "richtung": "runter", "stufen": [{"preis": "965 MIO. $", "text": "T\u00c4GLICHES VOLUMEN"}, {"preis": "NUR 2 %", "text": "DER MARKTKAPITALISIERUNG"}]},
+  {"wort": 114, "typ": "save", "z1": "HILFREICH?", "z2": "DANN LASS EIN LIKE DA"},
+  {"wort": 122, "typ": "szenario", "pill": "SZENARIO 1", "farbe": "gruen", "prozent": 30, "z1": "DIE", "z2": "BASIS", "fuss": "\u00dcBER 0,76 $ ZUR\u00dcCK"},
+  {"wort": 133, "typ": "ziele", "pill": "ZIELE", "richtung": "hoch", "ziele": [0.8294, 0.8878], "nk": 4},
+  {"wort": 138, "typ": "szenario", "pill": "SZENARIO 2", "farbe": "rot", "prozent": 50, "z1": "DER", "z2": "R\u00dcCKFALL", "fuss": "R\u00dcCKKAUF NAHE 0,70 $"},
+  {"wort": 146, "typ": "ziele", "pill": "ZIELE R\u00dcCKFALL", "richtung": "runter", "ziele": [0.6619, 0.6333], "nk": 4},
+  {"wort": 151, "typ": "szenario", "pill": "SZENARIO 3", "farbe": "gelb", "prozent": 20, "z1": "DER", "z2": "AUSBRUCH", "fuss": "SCHLUSS \u00dcBER 0,89 $"},
+  {"wort": 160, "typ": "ziele", "pill": "ZIELE AUSBRUCH", "richtung": "hoch", "ziele": [0.8878, 0.9258], "nk": 4},
+  {"wort": 165, "typ": "level", "pill": "ENTSCHEIDEND", "wert": "0,7011 $", "jetzt": "JETZT 0,7402 $", "farbe": "rot", "richtung": "runter", "text": "BASIS DANN WEG"},
+  {"wort": 177, "typ": "marken", "titel": "DIE MARKEN", "zeilen": [{"preis": "0,8294 $", "text": "BASIS-ZIEL", "farbe": "gruen"}, {"preis": "0,7600 $", "text": "AUSL\u00d6SER \u00b7 GERISSEN", "farbe": "gelb"}, {"preis": "0,7402 $", "text": "JETZT", "farbe": "grau"}, {"preis": "0,7011 $", "text": "BASIS UNG\u00dcLTIG", "farbe": "rot", "hl": true}]},
+  {"wort": 184, "typ": "final", "z1": "H\u00c4LT DIE BASIS", "z2": "ODER R\u00dcCKFALL?", "pills": ["1 \u00b7 BASIS 30 %", "2 \u00b7 R\u00dcCKFALL 50 %", "3 \u00b7 AUSBRUCH 20 %"], "stempel": "MEINE EINSCH\u00c4TZUNG"}
+ ]
+}
