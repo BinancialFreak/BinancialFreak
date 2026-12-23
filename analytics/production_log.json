@@ -1500,6 +1500,51 @@
    "titel": "Kryptomarkt 1,69 Billionen: Hält Bitcoin die Marke?",
    "geplant_utc": "2026-12-22T17:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "algo_2312",
+   "thema": "Algorand",
+   "erstellt": "2026-12-23T06:43:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 150,
+   "laenge_s": 83.19,
+   "szenen": 18,
+   "szenen_laenge_avg_s": 4.62,
+   "hook_typ": "frage",
+   "cta_typ": "kommentar",
+   "animationen": [
+    "hook",
+    "save",
+    "bigpct",
+    "vs",
+    "line",
+    "rsi",
+    "treffer",
+    "level",
+    "domino",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "level",
+    "marken",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "frage_mit_preis",
+   "qualitaetsindex": 87.4,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Boden oder schafft Algorand jetzt doch den Ausbruch?",
+   "geplant_utc": "2026-12-23T08:00:00Z",
+   "manuell": true
   }
  ]
 }
