@@ -1,0 +1,252 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · FINANZEN.NET · SCHLUSS 21.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "NVIDIA",
+   "symbol": "N",
+   "farbe": "rot",
+   "sub": "-41 % VOM HOCH",
+   "sub_size": 52,
+   "sub_farbe": "rot",
+   "p0": 239.2,
+   "p1": 141.44,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "bigpct",
+   "wert": -1.1,
+   "farbe": "rot",
+   "pill": "22.12. · NASDAQ COMPOSITE",
+   "label": "KI-CHIP-EXPORTGESETZ",
+   "serie": "tage7",
+   "wort": 11
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 25
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "NVIDIA · MARKEN VOM 16.12.",
+   "zeilen": [
+    {
+     "text": "ZIEL 1 · 120,28 $",
+     "detail": "TIEF 15.12.: 119,22 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 2 · 110,82 $",
+     "detail": "NICHT ERREICHT",
+     "ok": "nein"
+    }
+   ],
+   "fuss": "SZENARIO 1 TEILWEISE ERFÜLLT",
+   "wort": 32
+  },
+  {
+   "typ": "bigpct",
+   "wert": 14.4,
+   "farbe": "gruen",
+   "pill": "SCHLUSS 21.12. · 141,44 $",
+   "label": "SEIT 14.12.",
+   "serie": "tage7",
+   "wort": 48
+  },
+  {
+   "typ": "vs",
+   "frage": "ANTHROPIC VOM HOCH",
+   "a": "SCHLUSS 148,50 $",
+   "b": "NUR -4 % · RSI 72",
+   "wort": 58
+  },
+  {
+   "typ": "vs",
+   "frage": "SPACEX VOM HOCH",
+   "a": "SCHLUSS 151,77 $",
+   "b": "-12 % · 90 TAGE",
+   "wort": 71
+  },
+  {
+   "typ": "marken",
+   "titel": "ABSTAND ZUM 90-TAGE-HOCH",
+   "zeilen": [
+    {
+     "preis": "-22 %",
+     "text": "AMD · 504,94 $",
+     "farbe": "rot"
+    },
+    {
+     "preis": "-17 %",
+     "text": "MICROSOFT · 458,76 $",
+     "farbe": "gelb"
+    },
+    {
+     "preis": "-17 %",
+     "text": "XPENG · 10,08 $",
+     "farbe": "gelb"
+    }
+   ],
+   "wort": 78
+  },
+  {
+   "typ": "bigpct",
+   "wert": 7.8,
+   "farbe": "gruen",
+   "pill": "21.12. · SCHLUSS 10,08 $",
+   "label": "XPENG, BESTER WERT",
+   "serie": "tage7",
+   "wort": 86
+  },
+  {
+   "typ": "mascot",
+   "z1": "AM SCHWÄCHSTEN",
+   "z2": "NVIDIA -41 % · BYD -40 %",
+   "size2": 48,
+   "wort": 96
+  },
+  {
+   "typ": "line",
+   "titel": "NVIDIA · 90 TAGE",
+   "pill": "-41 % VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "239 $",
+   "jetzt": "141 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true,
+   "serie": "tage90",
+   "wort": 103
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "140,20 $",
+   "jetzt": "JETZT 141,44 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "KNAPP DARÜBER",
+   "wort": 113
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 46,
+   "wort": 120
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 126
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "ERHOLUNG",
+   "z2": "WEITER HOCH",
+   "fuss": "SCHLUSS > 150 $",
+   "wort": 134
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    172.0,
+    160.0
+   ],
+   "nk": 0,
+   "wort": 143
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCKFALL",
+   "z2": "UNTER DEN SCHNITT",
+   "fuss": "SCHLUSS < 135 $",
+   "wort": 148
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    128.0,
+    119.0
+   ],
+   "nk": 0,
+   "wort": 158
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "172 $",
+     "text": "SCHNITT 50 TAGE",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "150 $",
+     "text": "AUSLÖSER ERHOLUNG",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "141 $",
+     "text": "AKTUELL",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "135 $",
+     "text": "AUSLÖSER RÜCKFALL",
+     "farbe": "rot"
+    },
+    {
+     "preis": "119 $",
+     "text": "TIEF VOM 15.12.",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 163
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 169
+  },
+  {
+   "typ": "hook",
+   "name": "NVIDIA",
+   "symbol": "N",
+   "farbe": "rot",
+   "sub": "HÄLT DER SCHNITT?",
+   "sub_size": 52,
+   "sub_farbe": "gelb",
+   "p0": 239.2,
+   "p1": 141.44,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 176
+  }
+ ]
+}
