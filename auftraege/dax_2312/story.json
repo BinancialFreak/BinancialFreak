@@ -1,0 +1,251 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · DPA-AFX · SCHLUSS 22.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "DAX",
+   "symbol": "D",
+   "farbe": "gruen",
+   "sub": "+4,5 % IN VIER TAGEN",
+   "sub_size": 52,
+   "sub_farbe": "gruen",
+   "p0": 24823.37,
+   "p1": 25939.93,
+   "nk": 0,
+   "einheit": "PKT",
+   "wort": 0
+  },
+  {
+   "typ": "mascot",
+   "z1": "WEIHNACHTSRALLY",
+   "z2": "ODER BULLENFALLE?",
+   "size2": 56,
+   "wort": 9
+  },
+  {
+   "typ": "bigpct",
+   "wert": 4.5,
+   "farbe": "gruen",
+   "pill": "SCHLUSS 22.12. · 25.940 PUNKTE",
+   "label": "SEIT SCHLUSS 16.12.",
+   "serie": "tage24",
+   "wort": 12
+  },
+  {
+   "typ": "vs",
+   "frage": "HEUTE 12:06 UHR",
+   "a": "40 VON 40 IM PLUS",
+   "b": "0 IM MINUS",
+   "wort": 24
+  },
+  {
+   "typ": "level",
+   "pill": "STAND HEUTE MITTAG",
+   "wert": "26.281",
+   "jetzt": "SCHLUSS 22.12.: 25.940",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "+1,3 % AM MITTAG",
+   "wort": 34
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 39
+  },
+  {
+   "typ": "mascot",
+   "z1": "DAS ÜBERRASCHENDE",
+   "z2": "DER ANSTIEG STOPPTE",
+   "size2": 54,
+   "wort": 51
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "90 TAGE",
+   "pill": "NUR 3 PUNKTE",
+   "farbe": "weiss",
+   "lauf": 1.0,
+   "marken_ab": 1.2,
+   "marken": [
+    {
+     "y": 26072.25,
+     "text": "26.072",
+     "sub": "HOCH 09.12.",
+     "farbe": "gelb"
+    }
+   ],
+   "wort": 58
+  },
+  {
+   "typ": "bigpct",
+   "wert": -5.0,
+   "farbe": "rot",
+   "pill": "HOCH 09.12. BIS TIEF 16.12.",
+   "label": "LETZTE 14 HANDELSTAGE",
+   "serie": "tage7",
+   "wort": 67
+  },
+  {
+   "typ": "vs",
+   "frage": "US-INFLATION",
+   "a": "ERWARTET 3,7 %",
+   "b": "GEMELDET 3,8 %",
+   "wort": 81
+  },
+  {
+   "typ": "mascot",
+   "z1": "KEIN RÜCKGANG",
+   "z2": "ZINSSORGEN BLEIBEN",
+   "size2": 54,
+   "wort": 95
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 100
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "4 % BIS ZUM REKORD",
+   "pill_farbe": "cyan",
+   "hoch": "SCHLUSSHOCH 26.772",
+   "jetzt": "25.940",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "gruen",
+   "rot": false,
+   "serie": "tage90",
+   "wort": 108
+  },
+  {
+   "typ": "level",
+   "pill": "REKORDHOCH VOM 12.11.",
+   "wert": "27.002",
+   "jetzt": "SCHLUSS 22.12.: 25.940",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "RUND 4 % ENTFERNT",
+   "wort": 117
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 50 TAGE",
+   "wert": "25.678",
+   "jetzt": "SCHLUSS 22.12.: 25.940",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KURS LIEGT DARÜBER",
+   "wort": 121
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 56,
+   "wort": 133
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 60,
+   "z1": "RALLY LÄUFT WEITER",
+   "z2": "RICHTUNG REKORDHOCH",
+   "fuss": "SCHLUSS > 26.100",
+   "wort": 145
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    27000.0,
+    26600.0
+   ],
+   "nk": 0,
+   "einheit": "PKT",
+   "wort": 155
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 40,
+   "z1": "BULLENFALLE",
+   "z2": "UNTER DEN SCHNITT",
+   "fuss": "SCHLUSS < 25.650",
+   "wort": 160
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    25500.0,
+    24800.0
+   ],
+   "nk": 0,
+   "einheit": "PKT",
+   "wort": 169
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "27.002",
+     "text": "REKORDHOCH 12.11.",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "26.100",
+     "text": "AUSLÖSER RALLY",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "25.940",
+     "text": "SCHLUSS 22.12.",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "25.650",
+     "text": "AUSLÖSER RÜCKFALL",
+     "farbe": "rot"
+    },
+    {
+     "preis": "24.823",
+     "text": "TIEFSTER SCHLUSS 16.12.",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 174
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 186
+  },
+  {
+   "typ": "hook",
+   "name": "DAX",
+   "symbol": "D",
+   "farbe": "gruen",
+   "sub": "RALLY ODER FALLE?",
+   "sub_size": 52,
+   "sub_farbe": "gelb",
+   "wort": 193
+  }
+ ]
+}

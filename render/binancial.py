@@ -871,11 +871,20 @@ def anzeige_einheiten(woerter):
         low = base.lower()
         if low == "dollar" and ein and ein[-1]["zahl"]:
             ein[-1]["txt"] += " $"
+            ein[-1]["ende"] = satz_ende
             continue
         if low == "prozent" and ein and ein[-1]["zahl"]:
             ein[-1]["txt"] += " %"
+            ein[-1]["ende"] = satz_ende
+            continue
+        if low == "komma" and ein and ein[-1]["zahl"] and i + 1 < len(woerter):
+            ein[-1]["txt"] += ","          # "drei Komma acht" -> "3,8"
             continue
         n = de_zahl(low) if low not in ("ein", "eine") else None
+        if n is not None and ein and ein[-1]["txt"].endswith(","):
+            ein[-1]["txt"] += str(n)
+            ein[-1]["ende"] = satz_ende
+            continue
         if n is not None:
             txt = fmt_zahl(n)
             ein.append(dict(i=i, txt=txt, zahl=True, ende=satz_ende))
