@@ -1,34 +1,32 @@
 {
  "video": "nvda_2312.mp4",
- "dauer_s": 85.63,
- "qualitaetsindex_vorlaeufig": 90.7,
- "stufe": "hoch",
- "freigabe": false,
- "blocker": [
-  "Wortzahl Stimme 193 != Text 191 (Untertitel asynchron)"
- ],
+ "dauer_s": 92.17,
+ "qualitaetsindex_vorlaeufig": 98.9,
+ "stufe": "referenzkandidat",
+ "freigabe": true,
+ "blocker": [],
  "hinweise": [
-  "Sprechtempo 138 Wörter/min außerhalb 150-230"
+  "Sprechtempo 130 Wörter/min außerhalb 150-230"
  ],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 73,
+  "schnitt_dynamik": 95,
   "hook": 100,
   "spannung_dramaturgie": 100,
-  "untertitel": 40,
+  "untertitel": 100,
   "musik_sound": 100
  },
  "gemessen": {
   "lufs": -14.1,
   "true_peak_db": -2.0,
   "stille_luecken": 0,
-  "woerter_pro_min": 138,
+  "woerter_pro_min": 130,
   "pausen_ueber_055s": 0,
-  "laengste_pause_s": 0.18,
-  "szenen": 21,
-  "szene_avg_s": 4.08,
-  "szene_max_s": 7.36,
-  "szenen_ueber_6s": 3
+  "laengste_pause_s": 0.5,
+  "szenen": 22,
+  "szene_avg_s": 4.19,
+  "szene_max_s": 5.58,
+  "szenen_ueber_6s": 0
  },
  "nicht_technisch_geprueft": [
   "animationen_grafik",
