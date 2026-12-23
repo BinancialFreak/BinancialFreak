@@ -1640,6 +1640,57 @@
    "titel": "Kryptomarkt 1,76 Billionen: Hält die Erholung?",
    "geplant_utc": "2026-12-23T17:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "dax_2312",
+   "thema": "DAX (16-Uhr-Aktienvideo)",
+   "erstellt": "2026-12-23T13:45:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 135,
+   "laenge_s": 92.81,
+   "szenen": 23,
+   "szenen_laenge_avg_s": 4.04,
+   "hook_typ": "zahl",
+   "cta_typ": "like",
+   "animationen": [
+    "hook",
+    "mascot",
+    "bigpct",
+    "vs",
+    "level",
+    "save",
+    "mascot",
+    "chartmarken",
+    "bigpct",
+    "vs",
+    "mascot",
+    "save",
+    "line",
+    "level",
+    "level",
+    "rsi",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "marken",
+    "warn",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 95.6,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "DAX: Weihnachtsrally oder Bullenfalle?",
+   "geplant_utc": "2026-12-23T15:00:00Z",
+   "manuell": true,
+   "auswahlgrund": "Weihnachtsrally, 26.000er-Marke, letzter Xetra-Handelstag vor Weihnachten, alle 40 Werte am Mittag im Plus"
   }
  ]
 }
