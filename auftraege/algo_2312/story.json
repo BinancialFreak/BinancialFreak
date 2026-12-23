@@ -1,0 +1,24 @@
+{
+ "nachlauf": 1.8,
+ "quelle": "QUELLE: COINGECKO · STAND 23.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {"wort": 0, "typ": "hook", "name": "ALGO", "symbol": "A", "farbe": "cyan", "sub": "BODEN ODER AUSBRUCH?", "sub_size": 52, "sub_farbe": "gelb", "p0": 0.0989, "p1": 0.1070, "nk": 4, "einheit": "$"},
+  {"wort": 8, "typ": "save", "z1": "VIDEO SPEICHERN!", "z2": "KEINE ANLAGEBERATUNG"},
+  {"wort": 19, "typ": "bigpct", "wert": 11.9, "farbe": "gruen", "pill": "10,7 CENT JETZT", "label": "24 STUNDEN"},
+  {"wort": 32, "typ": "vs", "frage": "HEUTE · 24 STUNDEN", "a": "ALGO +11,9 %", "b": "MARKT -0,8 %"},
+  {"wort": 40, "typ": "line", "titel": "NEUNZIG TAGE", "pill": "+8 % SEIT 16.12.", "hoch": "13,4 Cent", "jetzt": "10,7 Cent", "achse": ["SEP", "OKT", "NOV", "DEZ"], "farbe": "gruen", "rot": false},
+  {"wort": 55, "typ": "rsi", "wert": 56},
+  {"wort": 66, "typ": "treffer", "pill": "TREFFERCHECK", "titel": "ALGO · MARKE VOM 16.12.", "zeilen": [{"text": "ZIEL 1 · 10,4 CENT", "detail": "JETZT: 10,7 CENT", "ok": true}, {"text": "ZIEL 2 · 11,1 CENT", "detail": "BISHER NUR 10,7 CENT", "ok": false}], "fuss": "1 VON 2 ERFÜLLT"},
+  {"wort": 78, "typ": "level", "pill": "ZIEL OFFEN", "wert": "11,1 CENT", "jetzt": "JETZT 10,7 CENT", "farbe": "gelb", "richtung": "hoch", "text": "NOCH NICHT ERREICHT"},
+  {"wort": 94, "typ": "domino", "pill": "AHA-DETAIL", "richtung": "hoch", "stufen": [{"preis": "105 MIO. $", "text": "TÄGLICHES VOLUMEN"}, {"preis": "FAST 11 %", "text": "DER MARKTKAPITALISIERUNG"}]},
+  {"wort": 107, "typ": "szenario", "pill": "SZENARIO 1", "farbe": "gruen", "prozent": 45, "z1": "DER", "z2": "BODEN", "fuss": "ZONE 9,1-12,5 CENT"},
+  {"wort": 122, "typ": "ziele", "pill": "ZIELE BODEN", "richtung": "hoch", "ziele": [11.1], "nk": 1},
+  {"wort": 127, "typ": "szenario", "pill": "SZENARIO 2", "farbe": "gelb", "prozent": 32, "z1": "AUS-", "z2": "BRUCH", "fuss": "AUSLÖSER: SCHLUSS > 12,5 CENT"},
+  {"wort": 140, "typ": "ziele", "pill": "ZIELE AUSBRUCH", "richtung": "hoch", "ziele": [13.4, 13.8], "nk": 1},
+  {"wort": 149, "typ": "szenario", "pill": "SZENARIO 3", "farbe": "rot", "prozent": 23, "z1": "RÜCK-", "z2": "FALL", "fuss": "AUSLÖSER: SCHLUSS < 9,1 CENT"},
+  {"wort": 162, "typ": "ziele", "pill": "ZIELE RÜCKFALL", "richtung": "runter", "ziele": [8.3, 7.2], "nk": 1},
+  {"wort": 171, "typ": "level", "pill": "ENTSCHEIDENDE MARKE", "wert": "9,1 CENT", "jetzt": "JETZT 10,7 CENT", "farbe": "gelb", "richtung": "runter", "text": "DARUNTER BODEN GEFÄHRDET"},
+  {"wort": 184, "typ": "marken", "titel": "DIE MARKEN", "zeilen": [{"preis": "13,4 CENT", "text": "AUSBRUCH-ZIEL", "farbe": "gruen"}, {"preis": "12,5 CENT", "text": "AUSLÖSER AUSBRUCH", "farbe": "gruen"}, {"preis": "10,7 CENT", "text": "JETZT", "farbe": "grau"}, {"preis": "9,1 CENT", "text": "BODEN GEFÄHRDET", "farbe": "gelb", "hl": true}, {"preis": "7,2 CENT", "text": "TIEF 90 TAGE", "farbe": "rot"}]},
+  {"wort": 191, "typ": "final", "z1": "BODEN ODER", "z2": "AUSBRUCH?", "pills": ["1 · BODEN 45 %", "2 · AUSBRUCH 32 %", "3 · RÜCKFALL 23 %"], "stempel": "MEINE EINSCHÄTZUNG"}
+ ]
+}
