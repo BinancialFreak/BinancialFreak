@@ -87,9 +87,9 @@
   },
   {
    "typ": "mascot",
-   "z1": "STÄRKSTER GEWINNER",
-   "z2": "ZCASH +15,1 %",
-   "wort": 82
+   "z1": "SCHWÄCHSTER GROSSER",
+   "z2": "LEO −1,8 %",
+   "wort": 85
   },
   {
    "typ": "mascot",
@@ -102,13 +102,13 @@
    "z1": "DIE ERHOLUNG",
    "z2": "TRÄGT FAST",
    "z3": "DEN GANZEN MARKT",
-   "wort": 105
+   "wort": 102
   },
   {
    "typ": "save",
    "z1": "HILFREICH?",
    "z2": "DANN LASS EIN LIKE DA",
-   "wort": 116
+   "wort": 113
   },
   {
    "typ": "level",
@@ -118,7 +118,7 @@
    "farbe": "rot",
    "richtung": "runter",
    "text": "EXTREME ANGST · NICHT NEU BELEGT",
-   "wort": 124
+   "wort": 121
   },
   {
    "typ": "szenario",
@@ -128,7 +128,7 @@
    "z1": "SEITWÄRTS",
    "z2": "IN DER SPANNE",
    "fuss": "BTC 41.800–51.400 $",
-   "wort": 138
+   "wort": 135
   },
   {
    "typ": "szenario",
@@ -138,7 +138,7 @@
    "z1": "KRÄFTIGER",
    "z2": "AUSBRUCH",
    "fuss": "BTC-SCHLUSS > 51.400 $",
-   "wort": 149
+   "wort": 146
   },
   {
    "typ": "szenario",
@@ -148,7 +148,7 @@
    "z1": "RÜCKFALL",
    "z2": "UNTER MARKE",
    "fuss": "BLICK 38.900 $",
-   "wort": 159
+   "wort": 156
   },
   {
    "typ": "marken",
@@ -176,13 +176,13 @@
      "farbe": "rot"
     }
    ],
-   "wort": 170
+   "wort": 167
   },
   {
    "typ": "save",
    "z1": "KEINE ANLAGEBERATUNG",
    "z2": "NUR MEINE ANALYSE",
-   "wort": 182
+   "wort": 179
   },
   {
    "typ": "hook",
@@ -192,7 +192,7 @@
    "sub": "HÄLT DIE ERHOLUNG?",
    "sub_size": 52,
    "sub_farbe": "gelb",
-   "wort": 189
+   "wort": 186
   }
  ]
 }
