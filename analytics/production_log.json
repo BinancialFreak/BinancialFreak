@@ -1545,6 +1545,55 @@
    "titel": "Boden oder schafft Algorand jetzt doch den Ausbruch?",
    "geplant_utc": "2026-12-23T08:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "nvda_2312",
+   "thema": "KI/Tech-Überblick (Nvidia, Anthropic, SpaceX, AMD, Microsoft, Xpeng, BYD)",
+   "erstellt": "2026-12-23T09:30:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 130,
+   "laenge_s": 92.17,
+   "szenen": 22,
+   "szenen_laenge_avg_s": 4.19,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": [
+    "hook",
+    "bigpct",
+    "mascot",
+    "save",
+    "treffer",
+    "bigpct",
+    "vs",
+    "vs",
+    "marken",
+    "bigpct",
+    "mascot",
+    "line",
+    "level",
+    "rsi",
+    "save",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "marken",
+    "warn",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "frage_mit_preis",
+   "qualitaetsindex": 96.5,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "KI-Aktien im Check: Nvidia, AMD, Microsoft & Co – wer hält?",
+   "geplant_utc": "2026-12-23T11:00:00Z",
+   "manuell": true
   }
  ]
 }
