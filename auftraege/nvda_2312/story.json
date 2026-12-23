@@ -23,13 +23,20 @@
    "pill": "22.12. · NASDAQ COMPOSITE",
    "label": "KI-CHIP-EXPORTGESETZ",
    "serie": "tage7",
-   "wort": 11
+   "wort": 12
+  },
+  {
+   "typ": "mascot",
+   "z1": "ABSTIMMUNG 331 ZU 0",
+   "z2": "DAZU STEIGENDE ZINSEN",
+   "size2": 48,
+   "wort": 25
   },
   {
    "typ": "save",
    "z1": "VIDEO SPEICHERN!",
    "z2": "KEINE ANLAGEBERATUNG",
-   "wort": 25
+   "wort": 32
   },
   {
    "typ": "treffer",
@@ -48,7 +55,7 @@
     }
    ],
    "fuss": "SZENARIO 1 TEILWEISE ERFÜLLT",
-   "wort": 32
+   "wort": 41
   },
   {
    "typ": "bigpct",
@@ -57,21 +64,21 @@
    "pill": "SCHLUSS 21.12. · 141,44 $",
    "label": "SEIT 14.12.",
    "serie": "tage7",
-   "wort": 48
+   "wort": 53
   },
   {
    "typ": "vs",
    "frage": "ANTHROPIC VOM HOCH",
    "a": "SCHLUSS 148,50 $",
    "b": "NUR -4 % · RSI 72",
-   "wort": 58
+   "wort": 63
   },
   {
    "typ": "vs",
    "frage": "SPACEX VOM HOCH",
    "a": "SCHLUSS 151,77 $",
    "b": "-12 % · 90 TAGE",
-   "wort": 71
+   "wort": 76
   },
   {
    "typ": "marken",
@@ -93,7 +100,7 @@
      "farbe": "gelb"
     }
    ],
-   "wort": 78
+   "wort": 83
   },
   {
    "typ": "bigpct",
@@ -102,14 +109,14 @@
    "pill": "21.12. · SCHLUSS 10,08 $",
    "label": "XPENG, BESTER WERT",
    "serie": "tage7",
-   "wort": 86
+   "wort": 91
   },
   {
    "typ": "mascot",
    "z1": "AM SCHWÄCHSTEN",
    "z2": "NVIDIA -41 % · BYD -40 %",
    "size2": 48,
-   "wort": 96
+   "wort": 101
   },
   {
    "typ": "line",
@@ -127,7 +134,7 @@
    "farbe": "rot",
    "rot": true,
    "serie": "tage90",
-   "wort": 103
+   "wort": 108
   },
   {
    "typ": "level",
@@ -137,19 +144,19 @@
    "farbe": "gelb",
    "richtung": "runter",
    "text": "KNAPP DARÜBER",
-   "wort": 113
+   "wort": 118
   },
   {
    "typ": "rsi",
    "pill": "RSI (14)",
    "wert": 46,
-   "wort": 120
+   "wort": 129
   },
   {
    "typ": "save",
    "z1": "HILFREICH?",
    "z2": "DANN LASS EIN LIKE DA",
-   "wort": 126
+   "wort": 135
   },
   {
    "typ": "szenario",
@@ -159,7 +166,7 @@
    "z1": "ERHOLUNG",
    "z2": "WEITER HOCH",
    "fuss": "SCHLUSS > 150 $",
-   "wort": 134
+   "wort": 143
   },
   {
    "typ": "ziele",
@@ -171,7 +178,7 @@
     160.0
    ],
    "nk": 0,
-   "wort": 143
+   "wort": 152
   },
   {
    "typ": "szenario",
@@ -181,7 +188,7 @@
    "z1": "RÜCKFALL",
    "z2": "UNTER DEN SCHNITT",
    "fuss": "SCHLUSS < 135 $",
-   "wort": 148
+   "wort": 157
   },
   {
    "typ": "ziele",
@@ -193,7 +200,7 @@
     119.0
    ],
    "nk": 0,
-   "wort": 158
+   "wort": 167
   },
   {
    "typ": "marken",
@@ -226,13 +233,13 @@
      "farbe": "rot"
     }
    ],
-   "wort": 163
+   "wort": 172
   },
   {
    "typ": "warn",
    "z1": "NUR MEINE EINSCHÄTZUNG",
    "z2": "KEINE ANLAGEBERATUNG",
-   "wort": 169
+   "wort": 178
   },
   {
    "typ": "hook",
@@ -246,7 +253,7 @@
    "p1": 141.44,
    "nk": 2,
    "einheit": "$",
-   "wort": 176
+   "wort": 185
   }
  ]
 }
