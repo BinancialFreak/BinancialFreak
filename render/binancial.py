@@ -561,7 +561,7 @@ def sc_ziele(f, t, d, sp, ctx):
         L = f.lay((400, y - 20, 950, y + 60), 20)
         L.dash((420, y + 46), (930, y + 46), col, 3)
         L.done(alpha=a)
-        f.text(f"{fmt_zahl(lv, sp.get("nk", 0))} $", 700, y, 62, WHT, "Black", glow=8, a=a)
+        f.text(f"{fmt_zahl(lv, sp.get("nk", 0))} {sp.get("einheit", "$")}", 700, y, 62, WHT, "Black", glow=8, a=a)
         f.text(f"ZIEL {len(sp['ziele']) - i if col == GRN else i + 1}", 480, y + 78, 22, col, "Bold", sp=1, a=a)
 
 
