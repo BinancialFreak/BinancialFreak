@@ -1594,6 +1594,52 @@
    "titel": "KI-Aktien im Check: Nvidia, AMD, Microsoft & Co – wer hält?",
    "geplant_utc": "2026-12-23T11:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "markt_2312",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-23T11:30:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 141,
+   "laenge_s": 88.05,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.63,
+   "hook_typ": "zahl",
+   "cta_typ": "like",
+   "animationen": [
+    "hook",
+    "level",
+    "level",
+    "level",
+    "bigpct",
+    "line",
+    "mascot",
+    "vs",
+    "mascot",
+    "mascot",
+    "warn",
+    "save",
+    "level",
+    "szenario",
+    "szenario",
+    "szenario",
+    "marken",
+    "save",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 91.7,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Kryptomarkt 1,76 Billionen: Hält die Erholung?",
+   "geplant_utc": "2026-12-23T17:00:00Z",
+   "manuell": true
   }
  ]
 }
