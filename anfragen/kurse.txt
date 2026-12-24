@@ -1,1 +1,3 @@
-ANT
+^DJI
+COIN
+HOOD
