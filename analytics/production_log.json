@@ -1785,6 +1785,56 @@
    "geplant_utc": "2026-12-24T11:00:00Z",
    "manuell": true,
    "auswahlgrund": "Anthropic +10,9 % am 23.12. (laut Medien fast elf Prozent, kein klarer Grund genannt), Rekordschluss 155,07 $ am 18.12."
+  },
+  {
+   "name": "dow_2412",
+   "thema": "Dow Jones (16-Uhr-Aktienvideo)",
+   "erstellt": "2026-12-24T13:42:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 133,
+   "laenge_s": 86.92,
+   "szenen": 22,
+   "szenen_laenge_avg_s": 3.95,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "animationen": [
+    "hook",
+    "bigpct",
+    "vs",
+    "mascot",
+    "level",
+    "vs",
+    "mascot",
+    "save",
+    "line",
+    "level",
+    "level",
+    "bigpct",
+    "rsi",
+    "chartmarken",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "vs",
+    "marken",
+    "warn",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "frage_mit_kurs",
+   "qualitaetsindex": 95.3,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Dow Jones: Zurück über 50.000 – hält das?",
+   "geplant_utc": "2026-12-24T15:00:00Z",
+   "manuell": true,
+   "auswahlgrund": "Dow schloss am 23.12. erstmals seit 09.12. wieder über 50.000 Punkten (50.106, +0,65 %); verkürzter Handel an Heiligabend"
   }
  ]
 }
