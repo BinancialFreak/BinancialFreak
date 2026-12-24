@@ -1,0 +1,218 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · STAND 23.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "ANTHROPIC",
+   "symbol": "A",
+   "farbe": "gruen",
+   "sub": "+10,9 % AN EINEM TAG",
+   "sub_size": 52,
+   "sub_farbe": "gelb",
+   "p0": 137.85,
+   "p1": 152.91,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "bigpct",
+   "wert": 10.9,
+   "farbe": "gruen",
+   "pill": "23.12. · SCHLUSS 152,91 $",
+   "label": "AN EINEM TAG",
+   "serie": "tage7",
+   "wort": 9
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 23
+  },
+  {
+   "typ": "vs",
+   "frage": "ERSTER TAG IM NASDAQ 100",
+   "a": "MO 21.12. · −4,2 %",
+   "b": "DI 22.12. · −7,2 %",
+   "wort": 31
+  },
+  {
+   "typ": "bigpct",
+   "wert": 1.4,
+   "farbe": "gruen",
+   "pill": "SCHLUSS 152,91 $ · REKORD 155,07 $",
+   "label": "UNTER DEM REKORDSCHLUSS",
+   "wort": 48
+  },
+  {
+   "typ": "bigpct",
+   "wert": 87,
+   "farbe": "gruen",
+   "pill": "137,85 $ → 152,91 $",
+   "label": "DES RÜCKGANGS IN EINEM TAG ZURÜCK",
+   "wort": 56
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 69
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "ANTHROPIC · MARKEN VOM 18.12.",
+   "zeilen": [
+    {
+     "text": "SCHLUSS ÜBER 139,90 $",
+     "detail": "18.12.: 155,07 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 1 · 150 $",
+     "detail": "ERREICHT",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 2 · 160 $",
+     "detail": "HOCH 155,99 $",
+     "ok": "nein"
+    },
+    {
+     "text": "KEIN RÜCKFALL UNTER 131,40 $",
+     "detail": "TIEFSTER SCHLUSS 137,85 $",
+     "ok": true
+    }
+   ],
+   "fuss": "SZENARIO 1 TEILWEISE ERFÜLLT",
+   "wort": 77
+  },
+  {
+   "typ": "mascot",
+   "z1": "ZIEL 150 $ ERREICHT",
+   "z2": "ZIEL 160 $ NICHT",
+   "size2": 52,
+   "wort": 88
+  },
+  {
+   "typ": "line",
+   "titel": "SEIT BÖRSENGANG",
+   "pill": "+84 % ÜBER AUSGABEPREIS",
+   "pill_farbe": "gruen",
+   "hoch": "155,07 $",
+   "jetzt": "152,91 $",
+   "achse": [
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "gruen",
+   "rot": false,
+   "serie": "tage90",
+   "wort": 102
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 69,
+   "wort": 110
+  },
+  {
+   "typ": "vs",
+   "frage": "20-TAGE-SCHNITT",
+   "a": "SCHNITT 122,76 $",
+   "b": "KURS 152,91 $",
+   "wort": 118
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "REKORD",
+   "z2": "WEITER HOCH",
+   "fuss": "SCHLUSS > 156 $",
+   "wort": 128
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    165.0,
+    160.0
+   ],
+   "nk": 2,
+   "wort": 136
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCKSETZER",
+   "z2": "ZURÜCK NACH UNTEN",
+   "fuss": "SCHLUSS < 137,85 $",
+   "wort": 141
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    131.4,
+    126.0
+   ],
+   "nk": 2,
+   "wort": 150
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "156 $",
+     "text": "ÜBER REKORDHOCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "152,9 $",
+     "text": "AKTUELL",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "137,9 $",
+     "text": "WICHTIGSTE MARKE",
+     "farbe": "weiss",
+     "hl": true
+    },
+    {
+     "preis": "131,4 $",
+     "text": "ZIEL 1 RUNTER",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 156
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 163
+  },
+  {
+   "typ": "hook",
+   "name": "ANTHROPIC",
+   "symbol": "A",
+   "farbe": "gruen",
+   "sub": "NEUER REKORD ODER RÜCKFALL?",
+   "sub_size": 44,
+   "sub_farbe": "gelb",
+   "wort": 170
+  }
+ ]
+}
