@@ -1,5 +1,5 @@
 # Binancial Times – Kurzfassung für jede Sitzung (zuerst lesen)
-Stand: 20.12.2026 · wird von Auswertung (bei neuen Erkenntnissen) und Wochenbericht (sonntags) aktualisiert. Max. ~60 Zeilen.
+Stand: 24.12.2026 · wird von Auswertung (bei neuen Erkenntnissen) und Wochenbericht (sonntags) aktualisiert. Max. ~60 Zeilen.
 
 ## Ziel
 50 €/Woche bis Anfang Januar 2027. Aktuell 0 €. Follower 38 (17.12.). 30-Tage-Aufrufe (20.11.–18.12.) ca. 44.300, organisch ca. 18.900 (Nvidia 04.12. vermutlich bezahlt).
@@ -27,9 +27,16 @@ E1 Format 70–90 s · E2 Renderer v2 (beide noch nicht entscheidbar) · E3 Zahl
 - FREMDDATEN (Metricool-Studie, alle Branchen): Kommentar-CTA +14 %, Like-CTA −60 %; Peak 18–21 Uhr. Nicht auf Krypto übertragbar belegt.
 - VERMUTUNG: 50 €/Woche über TikTok-Programme bis Januar nicht erreichbar (Follower 38 von 10.000).
 
-## Regeln für den Betrieb
-Höchstens 2 Videos/Tag mit ≥ 3 h Abstand (Vorschlag 13.12.). Jedes Video in production_log.json eintragen.
+## Steuerung (ab 25.12.2026, Auftrag des Nutzers vom 24.12.)
+- config/content_plan.json bestimmt Thema, Uhrzeit, Häufigkeit und Vorbild. Gepflegt von analytics/tools/steuerung.py: täglich Messung, sonntags Anpassung.
+- BELEG (63 organische Videos, 35 Tage, Stand 24.12.): Solana am stärksten (Wertung 148, 9 Videos), Nvidia 121 (3). Schwach: Gesamtmarkt 90, Nike 94, Anthropic 94, Ethereum 95.
+- BELEG: 10-Uhr-Videos Median 389 Aufrufe, 9 Uhr 304. Ohne Solana und Pi Network verschwindet der Unterschied (295 zu 297) → VERMUTUNG, dass die Uhrzeit wenig ausmacht; das Thema zählt mehr.
+- BELEG: Tage mit 4 und mehr Videos liefen nicht schlechter als Tage mit 2 bis 3.
+- BELEG: Qualitätsindex und Erfolg hängen bisher nicht zusammen (Korrelation -0,21, 20 Videos).
+- Vorbilder: solana_1209, pi_1012, solana_2112, solana_1205, nvidia_1612. Aufbauregeln: config/video_standard.json → benchmark_prinzip.
+Jedes Video in production_log.json eintragen (mit Feld vorbild). Abstand mindestens 2 h, 2 bis 4 Videos am Tag.
 
 ## Datenlage
+Hauptquelle ab 25.12.: vidIQ (aktuell, 5 Credits je Abruf, einmal täglich). Metricool-Analytik hinkt mehrere Tage hinterher (am 24.12. nichts nach 21.12.).
 Metricool: Aufrufe, Likes, Kommentare, Shares, Länge, Follower (lückenhaft); Analytik hinkt teils > 24 h hinterher. Nicht verfügbar: Wiedergabedauer, Speicherungen, Follower je Video, 3-s-Absprung, Einnahmen.
 Die geplante Auswertungs-Aufgabe konnte am 09./10./12.12. nicht pushen (Repo nicht freigegeben).

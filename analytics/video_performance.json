@@ -55,9 +55,61 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 465.1,
+     "aufrufe": 377,
+     "likes": 4,
+     "kommentare": 6,
+     "shares": 1,
+     "quelle": "vidiq"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "caption": "Bitcoin crasht heute wegen Angst vor Quantencomputern, Algorand steigt dabei 7 % – positioniert als „quantensicheres“ Netzwerk, RSI bei 73. Neue Story oder nur ein überkaufter Ausreißer? Keine Anlageberatung, nur meine persönliche Einschätzung. #watchlist #chartanalyse #algorand #krypto",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 465.1,
+    "aufrufe": 377,
+    "likes": 4,
+    "kommentare": 6,
+    "shares": 1
+   },
+   "name": "watchlist_algo_20261205",
+   "merkmale": {
+    "woerter": 132,
+    "woerter_je_satz": 9.4,
+    "lange_zahlwoerter": 0,
+    "hook": "Bitcoin verliert heute elf Prozent, Grund laut Analysten",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 16.4,
+    "szenenfolge": [
+     "hook",
+     "warn",
+     "mascot",
+     "bigpct",
+     "rsi",
+     "line",
+     "mascot",
+     "warn",
+     "level",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Algorand",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 377,
+    "likes": 4,
+    "kommentare": 6,
+    "shares": 1
+   },
+   "steuer_index": 123.8
   },
   {
    "video_id": "7715774483839094038",
@@ -112,9 +164,60 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 466.5,
+     "aufrufe": 292,
+     "likes": 3,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "caption": "Während der Kryptomarkt heute zweistellig crasht, verliert Hyperliquid nur 3 % – mitten im Rechtsstreit zwischen CME und der US-Börsenaufsicht CFTC um Perpetual Futures. Hält die relative Stärke? Keine Anlageberatung, nur meine persönliche Einschätzung. #watchlist #chartanalyse #hyperliquid #krypto",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 466.5,
+    "aufrufe": 292,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "watchlist_hype_20261205",
+   "merkmale": {
+    "woerter": 143,
+    "woerter_je_satz": 9.5,
+    "lange_zahlwoerter": 0,
+    "hook": "Bitcoin verliert heute elf Prozent, Solana dreizehn, NEAR sogar vierzehn",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 13.2,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "rsi",
+     "line",
+     "mascot",
+     "warn",
+     "warn",
+     "level",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Hyperliquid",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 292,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 77.0
   },
   {
    "video_id": "7715742318749289767",
@@ -169,9 +272,58 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 468.6,
+     "aufrufe": 507,
+     "likes": 19,
+     "kommentare": 5,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "caption": "Solana#solana #cryptotrading ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 468.6,
+    "aufrufe": 507,
+    "likes": 19,
+    "kommentare": 5,
+    "shares": 0
+   },
+   "name": "solana_1205",
+   "merkmale": {
+    "woerter": 108,
+    "woerter_je_satz": 6.0,
+    "lange_zahlwoerter": 0,
+    "hook": "Solana verliert in vierundzwanzig Stunden rund dreizehn Prozent",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 2.4,
+    "szenenfolge": [
+     "hook",
+     "line",
+     "rsi",
+     "level",
+     "domino",
+     "level",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Solana",
+   "bereich": "krypto",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 507,
+    "likes": 19,
+    "kommentare": 5,
+    "shares": 0
+   },
+   "steuer_index": 227.5
   },
   {
    "video_id": "7715502643363286305",
@@ -228,9 +380,60 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 484.1,
+     "aufrufe": 339,
+     "likes": 9,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "caption": "#cryptotrading #bitcoin ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 484.1,
+    "aufrufe": 339,
+    "likes": 9,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "bitcoin_1204b",
+   "merkmale": {
+    "woerter": 108,
+    "woerter_je_satz": 6.8,
+    "lange_zahlwoerter": 2,
+    "hook": "Bitcoin fällt auf fünfzigtausend Dollar",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": null,
+    "szenenfolge": [
+     "hook",
+     "bild",
+     "bigpct",
+     "rsi",
+     "level",
+     "bild",
+     "bild",
+     "level",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 339,
+    "likes": 9,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 119.5
   },
   {
    "video_id": "7715502566875991335",
@@ -287,9 +490,52 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 484.1,
+     "aufrufe": 25469,
+     "likes": 10,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "caption": "#nvidia #jensenhuang #ai ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 484.1,
+    "aufrufe": 25469,
+    "likes": 10,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "nvidia_1204b",
+   "merkmale": {
+    "woerter": 111,
+    "woerter_je_satz": 6.9,
+    "lange_zahlwoerter": 0,
+    "hook": "Nvidia verliert heute rund acht Prozent, und im Chart klafft eine Lücke",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": null,
+    "szenenfolge": [
+     "hook",
+     "bild",
+     "warn",
+     "bild",
+     "rsi",
+     "bild",
+     "bild",
+     "bild",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Nvidia",
+   "bereich": "ki_tech"
   },
   {
    "video_id": "7715371974008081686",
@@ -347,9 +593,53 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 492.5,
+     "aufrufe": 4,
+     "likes": 2,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "caption": "Bitcoin verliert über neun Prozent — hält die Marke bei 51.563 Dollar, oder kommt jetzt der nächste Rutsch? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #bitcoin",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 492.5,
+    "aufrufe": 4,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "bitcoin_1204",
+   "merkmale": {
+    "woerter": 124,
+    "woerter_je_satz": 8.9,
+    "lange_zahlwoerter": 5,
+    "hook": "Bitcoin verliert gerade über neun Prozent in vierundzwanzig Stunden",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 18.8,
+    "szenenfolge": [
+     "hook",
+     "warn",
+     "bigpct",
+     "rsi",
+     "line",
+     "level",
+     "level",
+     "vs",
+     "level",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto"
   },
   {
    "video_id": "7715125084368801063",
@@ -406,9 +696,53 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 508.5,
+     "aufrufe": 2,
+     "likes": 2,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "caption": "",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 508.5,
+    "aufrufe": 2,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "gefragt_dot_20261203",
+   "merkmale": {
+    "woerter": 137,
+    "woerter_je_satz": 9.1,
+    "lange_zahlwoerter": 0,
+    "hook": "Polkadot rutscht heute zweistellig ab",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 13.1,
+    "szenenfolge": [
+     "hook",
+     "warn",
+     "bigpct",
+     "line",
+     "warn",
+     "level",
+     "vs",
+     "level",
+     "level",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Sonstiges",
+   "bereich": "sonst"
   },
   {
    "video_id": "7715123365387734311",
@@ -465,7 +799,17 @@
      "einnahmen": null
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Nvidia",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 431,
+    "likes": 6,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 117.4
   },
   {
    "video_id": "7715066787649375521",
@@ -522,7 +866,17 @@
      "einnahmen": null
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "XRP",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 482,
+    "likes": 4,
+    "kommentare": 1,
+    "shares": 0
+   },
+   "steuer_index": 132.2
   },
   {
    "video_id": "7715066492697496865",
@@ -579,7 +933,17 @@
      "einnahmen": null
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Ethereum",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 272,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 66.3
   },
   {
    "video_id": "7715065446365400353",
@@ -636,7 +1000,17 @@
      "einnahmen": null
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 327,
+    "likes": 6,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 102.7
   },
   {
    "video_id": "7715002283225795843",
@@ -693,7 +1067,40 @@
      "einnahmen": null
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "name": "cardano_1203",
+   "merkmale": {
+    "woerter": 124,
+    "woerter_je_satz": 8.9,
+    "lange_zahlwoerter": 0,
+    "hook": "Cardano verliert in vierundzwanzig Stunden fast fünf Prozent",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 15.6,
+    "szenenfolge": [
+     "hook",
+     "warn",
+     "bigpct",
+     "rsi",
+     "line",
+     "level",
+     "level",
+     "vs",
+     "level",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Cardano",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 389,
+    "likes": 4,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 100.0
   },
   {
    "video_id": "7714754200109878550",
@@ -750,7 +1157,42 @@
      "einnahmen": null
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "name": "near_1202",
+   "merkmale": {
+    "woerter": 132,
+    "woerter_je_satz": 9.4,
+    "lange_zahlwoerter": 0,
+    "hook": "NEAR verliert in vierundzwanzig Stunden fast fünf Prozent",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 10.8,
+    "szenenfolge": [
+     "hook",
+     "warn",
+     "bigpct",
+     "rsi",
+     "line",
+     "level",
+     "level",
+     "level",
+     "ziele",
+     "vs",
+     "level",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "NEAR",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 316,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 94.1
   },
   {
    "video_id": "7714383060501859606",
@@ -807,7 +1249,17 @@
      "einnahmen": null
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "XRP",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 300,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 105.3
   },
   {
    "video_id": "7714259637914094870",
@@ -864,7 +1316,17 @@
      "einnahmen": null
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Solana",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 363,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 99.1
   },
   {
    "video_id": "7713298344054934787",
@@ -907,7 +1369,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Solana",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 335,
+    "likes": 6,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 77.0
   },
   {
    "video_id": "7712155008229281063",
@@ -950,7 +1422,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 238,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 1
+   },
+   "steuer_index": 61.0
   },
   {
    "video_id": "7711412901050912022",
@@ -993,7 +1475,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Solana",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 211,
+    "likes": 6,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 65.7
   },
   {
    "video_id": "7711041568483904770",
@@ -1036,7 +1528,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "SpaceX/Tesla",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 245,
+    "likes": 6,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 63.3
   },
   {
    "video_id": "7711041340942945558",
@@ -1079,7 +1581,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Solana",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 281,
+    "likes": 19,
+    "kommentare": 1,
+    "shares": 0
+   },
+   "steuer_index": 141.5
   },
   {
    "video_id": "7710932974467861782",
@@ -1122,7 +1634,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Sonstiges",
+   "bereich": "sonst",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 215,
+    "likes": 6,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 57.8
   },
   {
    "video_id": "7710670015359388950",
@@ -1165,7 +1687,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "SpaceX/Tesla",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 672,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 80.8
   },
   {
    "video_id": "7710669702539889942",
@@ -1208,7 +1740,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Ethereum",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 744,
+    "likes": 6,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 87.5
   },
   {
    "video_id": "7710639641862409494",
@@ -1251,7 +1793,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Sonstiges",
+   "bereich": "sonst",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 776,
+    "likes": 7,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 93.4
   },
   {
    "video_id": "7710317623409593603",
@@ -1294,7 +1846,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Take-Two",
+   "bereich": "aktie",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 750,
+    "likes": 9,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 97.8
   },
   {
    "video_id": "7710317397898464534",
@@ -1337,7 +1899,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Anthropic",
+   "bereich": "ki_tech",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 769,
+    "likes": 23,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 152.3
   },
   {
    "video_id": "7709933091783036182",
@@ -1380,7 +1952,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Cardano",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 755,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 73.3
   },
   {
    "video_id": "7709621611917348118",
@@ -1423,7 +2005,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Anthropic",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 722,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 76.0
   },
   {
    "video_id": "7709621421990923523",
@@ -1466,7 +2058,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Take-Two",
+   "bereich": "aktie",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 754,
+    "likes": 17,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 108.4
   },
   {
    "video_id": "7709619187475418390",
@@ -1509,7 +2111,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Anthropic",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 695,
+    "likes": 4,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 60.4
   },
   {
    "video_id": "7709557442912324886",
@@ -1552,7 +2164,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "NEAR",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 728,
+    "likes": 9,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 74.0
   },
   {
    "video_id": "7709187266526170390",
@@ -1595,7 +2217,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "XRP",
+   "bereich": "krypto",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 740,
+    "likes": 15,
+    "kommentare": 0,
+    "shares": 1
+   },
+   "steuer_index": 95.7
   },
   {
    "video_id": "7709065768096238870",
@@ -1638,7 +2270,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Nike",
+   "bereich": "aktie",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 783,
+    "likes": 9,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 74.7
   },
   {
    "video_id": "7708816248619994390",
@@ -1681,7 +2323,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Anthropic",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 721,
+    "likes": 8,
+    "kommentare": 1,
+    "shares": 1
+   },
+   "steuer_index": 83.9
   },
   {
    "video_id": "7708692807489228054",
@@ -1724,7 +2376,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Take-Two",
+   "bereich": "aktie",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 808,
+    "likes": 10,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 77.2
   },
   {
    "video_id": "7708321949117631747",
@@ -1767,7 +2429,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Sonstiges",
+   "bereich": "sonst",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 858,
+    "likes": 15,
+    "kommentare": 0,
+    "shares": 1
+   },
+   "steuer_index": 98.9
   },
   {
    "video_id": "7708091582880206102",
@@ -1810,7 +2482,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Solana",
+   "bereich": "krypto",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 981,
+    "likes": 18,
+    "kommentare": 4,
+    "shares": 3
+   },
+   "steuer_index": 147.5
   },
   {
    "video_id": "7708073916152941846",
@@ -1853,7 +2535,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "XRP",
+   "bereich": "krypto",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 1424,
+    "likes": 18,
+    "kommentare": 1,
+    "shares": 0
+   },
+   "steuer_index": 163.7
   },
   {
    "video_id": "7708064744472710422",
@@ -1896,7 +2588,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Ethereum",
+   "bereich": "krypto",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 734,
+    "likes": 19,
+    "kommentare": 1,
+    "shares": 0
+   },
+   "steuer_index": 126.5
   },
   {
    "video_id": "7707695593539390742",
@@ -1939,7 +2641,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 685,
+    "likes": 16,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 100.6
   },
   {
    "video_id": "7707679627094936854",
@@ -1982,7 +2694,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Anthropic",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 767,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 66.4
   },
   {
    "video_id": "7707418523659668758",
@@ -2025,7 +2747,17 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Nvidia",
+   "bereich": "ki_tech",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 834,
+    "likes": 21,
+    "kommentare": 0,
+    "shares": 3
+   },
+   "steuer_index": 149.5
   },
   {
    "video_id": "7707407437975817494",
@@ -2068,7 +2800,16 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 691,
+    "likes": 20,
+    "kommentare": 0,
+    "shares": 0
+   }
   },
   {
    "video_id": "7707341803170680086",
@@ -2111,7 +2852,16 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Nvidia",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 927,
+    "likes": 14,
+    "kommentare": 1,
+    "shares": 3
+   }
   },
   {
    "video_id": "7707332451487599894",
@@ -2154,7 +2904,16 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Cardano",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 944,
+    "likes": 13,
+    "kommentare": 1,
+    "shares": 0
+   }
   },
   {
    "video_id": "7706961481853570326",
@@ -2197,7 +2956,16 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 249,
+    "likes": 6,
+    "kommentare": 0,
+    "shares": 0
+   }
   },
   {
    "video_id": "7706658599916915990",
@@ -2240,7 +3008,16 @@
      "hinweis": "Nachträglich erfasster Gesamtstand, kein 6/12/24h-Wert – nur eingeschränkt vergleichbar"
     }
    ],
-   "erkenntnisse": []
+   "erkenntnisse": [],
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 902,
+    "likes": 12,
+    "kommentare": 0,
+    "shares": 0
+   }
   },
   {
    "video_id": "7718095695458159894",
@@ -2283,6 +3060,16 @@
      "kommentare": 0,
      "shares": 0,
      "aufrufe_pro_h": 6.2
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 316.4,
+     "aufrufe": 268,
+     "likes": 8,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -2290,7 +3077,57 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Nvidia nur noch einen Dollar vom Novembertief – Abverkauf oder Erholung? Keine Anlageberatung, nur meine persönliche Einschätzung. #nvidia #nvda #aktien #chartanalyse",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 316.4,
+    "aufrufe": 268,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "nvidia_1112",
+   "merkmale": {
+    "woerter": 194,
+    "woerter_je_satz": 6.3,
+    "lange_zahlwoerter": 1,
+    "hook": "Nvidia",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 23.6,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "save",
+     "mascot",
+     "vs",
+     "bigpct",
+     "line",
+     "level",
+     "rsi",
+     "domino",
+     "save",
+     "level",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "mascot",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Nvidia",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 268,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 102.8
   },
   {
    "video_id": "7718094831171407126",
@@ -2333,6 +3170,16 @@
      "kommentare": 0,
      "shares": 0,
      "aufrufe_pro_h": 2.7
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 316.4,
+     "aufrufe": 256,
+     "likes": 3,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -2377,7 +3224,57 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Krypto minus sechs Prozent in sieben Tagen – hält diese Marke oder kommt der nächste Rutsch? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #kryptomarkt #chartanalyse #bitcoin",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 316.4,
+    "aufrufe": 256,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 204,
+    "woerter_je_satz": 5.5,
+    "lange_zahlwoerter": 3,
+    "hook": "Minus sechs Prozent in einer Woche",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 21.6,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "warn",
+     "level",
+     "bigpct",
+     "line",
+     "mascot",
+     "vs",
+     "domino",
+     "save",
+     "level",
+     "warn",
+     "level",
+     "szenario",
+     "ziele",
+     "szenario",
+     "szenario",
+     "marken",
+     "mascot",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Krypto-Gesamtmarkt",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 256,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 70.9
   },
   {
    "video_id": "7717976755704810774",
@@ -2420,6 +3317,16 @@
      "kommentare": 0,
      "shares": 0,
      "aufrufe_pro_h": 11.8
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 324.0,
+     "aufrufe": 298,
+     "likes": 1,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -2461,7 +3368,54 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Bitcoin testet gerade seine wichtigste Marke bei 46.796 Dollar – hält die Wende oder kommt der Rückfall? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #bitcoin",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 324.0,
+    "aufrufe": 298,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 198,
+    "woerter_je_satz": 6.8,
+    "lange_zahlwoerter": 10,
+    "hook": "Minus vier Prozent in vierundzwanzig Stunden",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 23.0,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "level",
+     "vs",
+     "line",
+     "rsi",
+     "elliott",
+     "domino",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "szenario",
+     "marken",
+     "warn",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 298,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 67.2
   },
   {
    "video_id": "7717723076531719463",
@@ -2498,6 +3452,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 340.5,
+     "aufrufe": 244,
+     "likes": 3,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -2505,7 +3469,57 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "#adobe #trading ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 340.5,
+    "aufrufe": 244,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "adobe_1012",
+   "merkmale": {
+    "woerter": 192,
+    "woerter_je_satz": 6.4,
+    "lange_zahlwoerter": 1,
+    "hook": "Adobe verliert in zwei Tagen über acht Prozent",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 20.8,
+    "szenenfolge": [
+     "hook",
+     "mascot",
+     "save",
+     "vs",
+     "mascot",
+     "bigpct",
+     "line",
+     "rsi",
+     "level",
+     "vs",
+     "save",
+     "szenario",
+     "level",
+     "szenario",
+     "level",
+     "level",
+     "mascot",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Adobe",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 244,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 68.5
   },
   {
    "video_id": "7717598174260530454",
@@ -2542,6 +3556,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 348.5,
+     "aufrufe": 1126,
+     "likes": 12,
+     "kommentare": 2,
+     "shares": 2,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -2549,7 +3573,57 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Pi Network: 17 Mio. Coins werden freigeschaltet - Crash oder Panikmache? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #pinetwork",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 348.5,
+    "aufrufe": 1126,
+    "likes": 12,
+    "kommentare": 2,
+    "shares": 2
+   },
+   "name": "pi_1012",
+   "merkmale": {
+    "woerter": 212,
+    "woerter_je_satz": 7.3,
+    "lange_zahlwoerter": 1,
+    "hook": "Pi Network trendet heute, und siebzehn Millionen Coins werden freigeschaltet",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 11.8,
+    "szenenfolge": [
+     "hook",
+     "mascot",
+     "save",
+     "bigpct",
+     "line",
+     "vs",
+     "mascot",
+     "rsi",
+     "bigpct",
+     "mascot",
+     "save",
+     "elliott",
+     "szenario",
+     "ziele",
+     "szenario",
+     "szenario",
+     "level",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Pi Network",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 1126,
+    "likes": 12,
+    "kommentare": 2,
+    "shares": 2
+   },
+   "steuer_index": 237.8
   },
   {
    "video_id": "7717585698697530663",
@@ -2586,6 +3660,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 349.3,
+     "aufrufe": 310,
+     "likes": 2,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -2628,7 +3712,55 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Hyperliquid im Freien Fall?#ai #cryptotrading ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 349.3,
+    "aufrufe": 310,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 205,
+    "woerter_je_satz": 6.0,
+    "lange_zahlwoerter": 0,
+    "hook": "Hyperliquid steht bei zweiundsechzig Komma acht Dollar, plus sechs Prozent in vierundzwanzig Stunden",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 14.2,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "vs",
+     "line",
+     "rsi",
+     "level",
+     "level",
+     "save",
+     "elliott",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "szenario",
+     "domino",
+     "marken",
+     "warn",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Hyperliquid",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 310,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 74.4
   },
   {
    "video_id": "7717350040867491105",
@@ -2665,6 +3797,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 364.6,
+     "aufrufe": 318,
+     "likes": 9,
+     "kommentare": 1,
+     "shares": 1,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -2672,7 +3814,58 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Tesla X SpaceX#spacex #tesla ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 364.6,
+    "aufrufe": 318,
+    "likes": 9,
+    "kommentare": 1,
+    "shares": 1
+   },
+   "name": "tesla_0912",
+   "merkmale": {
+    "woerter": 207,
+    "woerter_je_satz": 6.5,
+    "lange_zahlwoerter": 7,
+    "hook": "Tesla verliert in drei Handelstagen knapp vierzehn Prozent",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 28.1,
+    "szenenfolge": [
+     "hook",
+     "mascot",
+     "save",
+     "vs",
+     "bigpct",
+     "bigpct",
+     "level",
+     "line",
+     "rsi",
+     "save",
+     "mascot",
+     "level",
+     "szenario",
+     "level",
+     "szenario",
+     "level",
+     "ziele",
+     "mascot",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "SpaceX/Tesla",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 318,
+    "likes": 9,
+    "kommentare": 1,
+    "shares": 1
+   },
+   "steuer_index": 136.7
   },
   {
    "video_id": "7717226045774073110",
@@ -2709,6 +3902,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 372.6,
+     "aufrufe": 295,
+     "likes": 2,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -2750,7 +3953,53 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Ab 15. Dezember werden Millionen Anthropic-Aktien aus der Haltefrist frei - zieht die Index-Aufnahme trotzdem Käufer an? Keine Anlageberatung, nur meine persönliche Einschätzung. #aktien #chartanalyse #boersengang #anthropic",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 372.6,
+    "aufrufe": 295,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 186,
+    "woerter_je_satz": 9.3,
+    "lange_zahlwoerter": 2,
+    "hook": "Anthropic steht bei einhundertsechzehn Komma acht Dollar, knapp ein Prozent im Plus",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 14.2,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "bigpct",
+     "line",
+     "warn",
+     "level",
+     "save",
+     "mascot",
+     "level",
+     "level",
+     "szenario",
+     "ziele",
+     "szenario",
+     "domino",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Anthropic",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 295,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 69.4
   },
   {
    "video_id": "7717225267659410711",
@@ -2787,6 +4036,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 372.7,
+     "aufrufe": 799,
+     "likes": 35,
+     "kommentare": 1,
+     "shares": 2,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -2829,7 +4088,53 @@
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
    },
-   "zuordnung_korrigiert": "2026-12-13 (nach Länge und Uhrzeit)"
+   "zuordnung_korrigiert": "2026-12-13 (nach Länge und Uhrzeit)",
+   "caption": "Erstes Ziel aus dem letzten Video schon erreicht - geht die Gegenbewegung bei Solana jetzt weiter? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #solana",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 372.7,
+    "aufrufe": 799,
+    "likes": 35,
+    "kommentare": 1,
+    "shares": 2
+   },
+   "merkmale": {
+    "woerter": 195,
+    "woerter_je_satz": 6.3,
+    "lange_zahlwoerter": 1,
+    "hook": "Solana steht bei sechzig Dollar, null Komma neun Prozent im Plus in vierundzwanzig Stunden",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": true,
+    "erster_chart_s": 16.1,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "bigpct",
+     "line",
+     "rsi",
+     "level",
+     "save",
+     "elliott",
+     "szenario",
+     "ziele",
+     "szenario",
+     "domino",
+     "szenario",
+     "level",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Solana",
+   "bereich": "krypto",
+   "ziel_500_15": true,
+   "wert": {
+    "aufrufe": 799,
+    "likes": 35,
+    "kommentare": 1,
+    "shares": 2
+   },
+   "steuer_index": 273.8
   },
   {
    "video_id": "7717212215983541526",
@@ -2906,6 +4211,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 373.5,
+     "aufrufe": 286,
+     "likes": 5,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -2947,7 +4262,53 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "NEAR hält trotz des Rückgangs eine entscheidende Marke – wie geht es weiter? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #near",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 373.5,
+    "aufrufe": 286,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 202,
+    "woerter_je_satz": 5.9,
+    "lange_zahlwoerter": 0,
+    "hook": "NEAR fällt vier Komma sechs Prozent in vierundzwanzig Stunden",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": true,
+    "erster_chart_s": 15.8,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "bigpct",
+     "line",
+     "rsi",
+     "level",
+     "save",
+     "elliott",
+     "szenario",
+     "ziele",
+     "szenario",
+     "domino",
+     "szenario",
+     "level",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "NEAR",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 286,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 77.9
   },
   {
    "video_id": "7717010687607704865",
@@ -2973,6 +4334,16 @@
      "kommentare": 0,
      "shares": 0,
      "aufrufe_pro_h": 9.3
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 386.5,
+     "aufrufe": 295,
+     "likes": 8,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3010,7 +4381,55 @@
     "Q3"
    ],
    "titel": "SpaceX: 800 Mio. Aktien werden frei – Abverkauf oder Erholung?",
-   "zuordnung_korrigiert": "2026-12-13 (nach Länge und Uhrzeit)"
+   "zuordnung_korrigiert": "2026-12-13 (nach Länge und Uhrzeit)",
+   "caption": "SpaceX#spacex #ai #elonmusk ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 386.5,
+    "aufrufe": 295,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 188,
+    "woerter_je_satz": 6.7,
+    "lange_zahlwoerter": 3,
+    "hook": "Heute Abend werden bei SpaceX bis zu achthundert Millionen Aktien frei",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 27.6,
+    "szenenfolge": [
+     "hook",
+     "mascot",
+     "save",
+     "vs",
+     "mascot",
+     "bigpct",
+     "level",
+     "line",
+     "rsi",
+     "save",
+     "mascot",
+     "szenario",
+     "level",
+     "szenario",
+     "level",
+     "mascot",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "SpaceX/Tesla",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 295,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 97.3
   },
   {
    "video_id": "7716840944003288343",
@@ -3047,6 +4466,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 397.5,
+     "aufrufe": 376,
+     "likes": 8,
+     "kommentare": 1,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3084,7 +4513,56 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "XRP hält sich im Plus, während Bitcoin fällt – Gegenbewegung oder Wende? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #xrp",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 397.5,
+    "aufrufe": 376,
+    "likes": 8,
+    "kommentare": 1,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 204,
+    "woerter_je_satz": 6.2,
+    "lange_zahlwoerter": 0,
+    "hook": "XRP ist heute stärker als Bitcoin",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 21.5,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "save",
+     "bigpct",
+     "vs",
+     "line",
+     "rsi",
+     "mascot",
+     "level",
+     "save",
+     "elliott",
+     "szenario",
+     "ziele",
+     "szenario",
+     "level",
+     "ziele",
+     "level",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "XRP",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 376,
+    "likes": 8,
+    "kommentare": 1,
+    "shares": 0
+   },
+   "steuer_index": 132.1
   },
   {
    "video_id": "7716485994245098774",
@@ -3121,6 +4599,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 420.5,
+     "aufrufe": 424,
+     "likes": 10,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3128,7 +4616,46 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Solana erholt sich +5% - hält die Marke bei 62,26 $ oder ist es nur eine Verschnaufpause? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #solana",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 420.5,
+    "aufrufe": 424,
+    "likes": 10,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "solana_1207",
+   "merkmale": {
+    "woerter": 144,
+    "woerter_je_satz": 8.0,
+    "lange_zahlwoerter": 0,
+    "hook": "Solana springt um über fünf Prozent in vierundzwanzig Stunden",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 5.2,
+    "szenenfolge": [
+     "hook",
+     "line",
+     "rsi",
+     "level",
+     "level",
+     "level",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Solana",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 424,
+    "likes": 10,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 145.3
   },
   {
    "video_id": "7716482381200346401",
@@ -3165,6 +4692,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 420.7,
+     "aufrufe": 270,
+     "likes": 8,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3172,7 +4709,54 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Bitcoin#cryptotrading #ai ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 420.7,
+    "aufrufe": 270,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "bitcoin_0712_seraphina",
+   "merkmale": {
+    "woerter": 189,
+    "woerter_je_satz": 6.1,
+    "lange_zahlwoerter": 7,
+    "hook": "Bitcoin springt an einem einzigen Tag um zehn Prozent",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 27.4,
+    "szenenfolge": [
+     "hook",
+     "mascot",
+     "save",
+     "bigpct",
+     "vs",
+     "line",
+     "rsi",
+     "elliott",
+     "szenario",
+     "ziele",
+     "szenario",
+     "level",
+     "ziele",
+     "szenario",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 270,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 117.2
   },
   {
    "video_id": "7716237364611271975",
@@ -3209,6 +4793,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 436.5,
+     "aufrufe": 310,
+     "likes": 8,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3216,7 +4810,46 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 436.5,
+    "aufrufe": 310,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "akt_msft_20261204",
+   "merkmale": {
+    "woerter": 90,
+    "woerter_je_satz": 6.0,
+    "lange_zahlwoerter": 4,
+    "hook": "Microsoft auf dem tiefsten Schlusskurs seit mindestens drei Monaten",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 6.0,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "line",
+     "rsi",
+     "level",
+     "vs",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Sonstiges",
+   "bereich": "sonst",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 310,
+    "likes": 8,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 122.4
   },
   {
    "video_id": "7716212309793721633",
@@ -3253,6 +4886,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 438.2,
+     "aufrufe": 274,
+     "likes": 3,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3260,7 +4903,46 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 438.2,
+    "aufrufe": 274,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "ndx_1204",
+   "merkmale": {
+    "woerter": 79,
+    "woerter_je_satz": 6.6,
+    "lange_zahlwoerter": 5,
+    "hook": "Der Nasdaq hundert verliert heute mehr als zwei Prozent",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": null,
+    "szenenfolge": [
+     "hook",
+     "bild",
+     "bild",
+     "rsi",
+     "bild",
+     "bild",
+     "save",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Sonstiges",
+   "bereich": "sonst",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 274,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 75.0
   },
   {
    "video_id": "7720552413635038497",
@@ -3283,6 +4965,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 157.5,
+     "aufrufe": 290,
+     "likes": 7,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3325,7 +5017,54 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "#bitcoin #trading ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 157.5,
+    "aufrufe": 290,
+    "likes": 7,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 193,
+    "woerter_je_satz": 6.9,
+    "lange_zahlwoerter": 11,
+    "hook": "Bitcoin fällt auf ein neues Tief bei zweiundvierzigtausendsechshundertsiebenundsechzig Dollar",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": true,
+    "erster_chart_s": 3.7,
+    "szenenfolge": [
+     "hook",
+     "chartmarken",
+     "treffer",
+     "save",
+     "domino",
+     "bigpct",
+     "bigpct",
+     "line",
+     "bigpct",
+     "rsi",
+     "level",
+     "save",
+     "szenario",
+     "szenario",
+     "ziele",
+     "marken",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 290,
+    "likes": 7,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 132.2
   },
   {
    "video_id": "7720339375766146337",
@@ -3348,6 +5087,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 171.2,
+     "aufrufe": 301,
+     "likes": 3,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3355,7 +5104,56 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "#nike #trading ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 171.2,
+    "aufrufe": 301,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "nke_1712",
+   "merkmale": {
+    "woerter": 192,
+    "woerter_je_satz": 8.0,
+    "lange_zahlwoerter": 0,
+    "hook": "Nike meldet heute Abend Zahlen, und der Kurs steht bei dreiunddreißig Dollar fünfundachtzig",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 24.1,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "save",
+     "vs",
+     "bigpct",
+     "line",
+     "level",
+     "rsi",
+     "bigpct",
+     "mascot",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "warn",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Nike",
+   "bereich": "aktie",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 301,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 92.3
   },
   {
    "video_id": "7720180172133109025",
@@ -3378,6 +5176,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-18T06:19+00:00",
+     "alter_h": 22.3,
+     "aufrufe": 300,
+     "likes": 4,
+     "kommentare": 0,
+     "shares": 1,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3420,7 +5228,54 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Hat Hyperliquid die Wende jetzt wirklich geschafft? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #hyperliquid",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 181.5,
+    "aufrufe": 328,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 1
+   },
+   "merkmale": {
+    "woerter": 205,
+    "woerter_je_satz": 6.4,
+    "lange_zahlwoerter": 0,
+    "hook": "Hat Hyperliquid jetzt wirklich die Wende geschafft",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": true,
+    "erster_chart_s": 2.9,
+    "szenenfolge": [
+     "hook",
+     "chartmarken",
+     "treffer",
+     "save",
+     "domino",
+     "bigpct",
+     "bigpct",
+     "line",
+     "bigpct",
+     "rsi",
+     "level",
+     "save",
+     "szenario",
+     "szenario",
+     "ziele",
+     "marken",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Hyperliquid",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 328,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 1
+   },
+   "steuer_index": 136.7
   },
   {
    "video_id": "7719918366068100391",
@@ -3443,6 +5298,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-18T06:19+00:00",
+     "alter_h": 39.2,
+     "aufrufe": 281,
+     "likes": 3,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3450,7 +5315,57 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Oracle plus zehn Prozent, während der Dow komplett im Minus schließt. Hält die Erholung? Schreib es in die Kommentare. Keine Anlageberatung, nur meine persönliche Einschätzung. #oracle #aktien #chartanalyse #börse",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 198.5,
+    "aufrufe": 284,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "orcl_1612",
+   "merkmale": {
+    "woerter": 181,
+    "woerter_je_satz": 7.0,
+    "lange_zahlwoerter": 0,
+    "hook": "Oracle plus zehn Prozent, und der Dow hatte keinen einzigen Gewinner",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 10.1,
+    "szenenfolge": [
+     "hook",
+     "vs",
+     "bigpct",
+     "chartmarken",
+     "treffer",
+     "save",
+     "bigpct",
+     "warn",
+     "domino",
+     "bigpct",
+     "rsi",
+     "level",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "level",
+     "chartmarken",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Oracle",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 284,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 97.0
   },
   {
    "video_id": "7719886987829808417",
@@ -3473,6 +5388,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-18T06:19+00:00",
+     "alter_h": 41.3,
+     "aufrufe": 335,
+     "likes": 10,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3480,7 +5405,53 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Nvidia hat meine Marke gerissen. Hält die nächste? Abverkauf oder Erholung? Schreib es in die Kommentare. Keine Anlageberatung, nur meine persönliche Einschätzung. #nvidia #aktien #chartanalyse #börse",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 200.5,
+    "aufrufe": 348,
+    "likes": 11,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "nvidia_1612",
+   "merkmale": {
+    "woerter": 201,
+    "woerter_je_satz": 5.9,
+    "lange_zahlwoerter": 2,
+    "hook": "Nvidia hat meine Marke gerissen",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": true,
+    "erster_chart_s": 4.2,
+    "szenenfolge": [
+     "hook",
+     "chartmarken",
+     "treffer",
+     "save",
+     "domino",
+     "bigpct",
+     "bigpct",
+     "rsi",
+     "warn",
+     "level",
+     "save",
+     "szenario",
+     "szenario",
+     "chartmarken",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Nvidia",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 348,
+    "likes": 11,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 192.5
   },
   {
    "video_id": "7719863959590931745",
@@ -3503,6 +5474,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-18T06:19+00:00",
+     "alter_h": 42.7,
+     "aufrufe": 285,
+     "likes": 2,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3510,7 +5491,63 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Algorand explodiert um 33 % – und crasht fast wieder zurück. Boden, Ausbruch oder Rückfall? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #algorand",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 202.0,
+    "aufrufe": 300,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "algo_1612",
+   "stimme": "ava",
+   "hook_typ": "zahl",
+   "cover_typ": "zahl",
+   "szenen": 18,
+   "szenen_laenge_avg_s": 4.2,
+   "qualitaetsindex": 90.3,
+   "titel": "Algorand: Boden, Ausbruch oder Rückfall?",
+   "merkmale": {
+    "woerter": 218,
+    "woerter_je_satz": 7.5,
+    "lange_zahlwoerter": 0,
+    "hook": "Dreiunddreißig Prozent in achtzehn Stunden",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 14.9,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "bigpct",
+     "vs",
+     "line",
+     "chartmarken",
+     "rsi",
+     "domino",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "level",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Algorand",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 300,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 91.5
   },
   {
    "video_id": "7719563266107788577",
@@ -3533,6 +5570,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 221.4,
+     "aufrufe": 272,
+     "likes": 5,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3540,7 +5587,58 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "#oracle #trading ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 221.4,
+    "aufrufe": 272,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "orcl_1512",
+   "merkmale": {
+    "woerter": 199,
+    "woerter_je_satz": 7.4,
+    "lange_zahlwoerter": 1,
+    "hook": "Oracle",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 21.0,
+    "szenenfolge": [
+     "hook",
+     "mascot",
+     "vs",
+     "domino",
+     "level",
+     "level",
+     "line",
+     "rsi",
+     "mascot",
+     "save",
+     "domino",
+     "warn",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "level",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Oracle",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 272,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 119.8
   },
   {
    "video_id": "7719115671379905831",
@@ -3563,6 +5661,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 250.4,
+     "aufrufe": 268,
+     "likes": 7,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3570,7 +5678,55 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Solana#trading #cryptotrading #ai #solana ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 250.4,
+    "aufrufe": 268,
+    "likes": 7,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "solana_1214b",
+   "merkmale": {
+    "woerter": 201,
+    "woerter_je_satz": 8.0,
+    "lange_zahlwoerter": 0,
+    "hook": "Minus dreiundfünfzig Prozent vom Hoch",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 14.6,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "bigpct",
+     "vs",
+     "line",
+     "rsi",
+     "mascot",
+     "domino",
+     "level",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "szenario",
+     "marken",
+     "warn",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Solana",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 268,
+    "likes": 7,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 138.1
   },
   {
    "video_id": "7718695964848016662",
@@ -3593,6 +5749,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 277.5,
+     "aufrufe": 268,
+     "likes": 1,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3600,7 +5766,57 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Krypto plus sechs Prozent in sieben Tagen – ist das schon die Wende oder nur eine Falle? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #kryptomarkt #chartanalyse #bitcoin",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 277.5,
+    "aufrufe": 268,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "markt_1212",
+   "merkmale": {
+    "woerter": 204,
+    "woerter_je_satz": 5.8,
+    "lange_zahlwoerter": 5,
+    "hook": "Plus sechs Prozent in einer Woche",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 20.0,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "level",
+     "bigpct",
+     "line",
+     "mascot",
+     "vs",
+     "domino",
+     "save",
+     "level",
+     "warn",
+     "level",
+     "szenario",
+     "ziele",
+     "szenario",
+     "szenario",
+     "marken",
+     "mascot",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Krypto-Gesamtmarkt",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 268,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 76.9
   },
   {
    "video_id": "7718471849675476246",
@@ -3623,6 +5839,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 292.0,
+     "aufrufe": 278,
+     "likes": 4,
+     "kommentare": 1,
+     "shares": 1,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3630,7 +5856,56 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Broadcom fast 9 % im Plus – Ausbruch oder Rückfall? Keine Anlageberatung, nur meine persönliche Einschätzung. #Broadcom #Aktien #KI #Börse",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 292.0,
+    "aufrufe": 278,
+    "likes": 4,
+    "kommentare": 1,
+    "shares": 1
+   },
+   "name": "broadcom_1212",
+   "merkmale": {
+    "woerter": 191,
+    "woerter_je_satz": 7.3,
+    "lange_zahlwoerter": 7,
+    "hook": "Broadcom",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 22.6,
+    "szenenfolge": [
+     "hook",
+     "mascot",
+     "vs",
+     "domino",
+     "bigpct",
+     "line",
+     "rsi",
+     "mascot",
+     "save",
+     "domino",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "level",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Broadcom",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 278,
+    "likes": 4,
+    "kommentare": 1,
+    "shares": 1
+   },
+   "steuer_index": 137.3
   },
   {
    "video_id": "7718417949576482070",
@@ -3653,6 +5928,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 295.5,
+     "aufrufe": 381,
+     "likes": 7,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3690,7 +5975,53 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "IonQ minus sechsunddreißig Prozent vom Hoch - Canaccord startet trotzdem mit Kaufen und Kursziel fünfzig Dollar. Keine Anlageberatung, nur meine persönliche Einschätzung. #watchlist #chartanalyse #ionq #aktien",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 295.5,
+    "aufrufe": 381,
+    "likes": 7,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 190,
+    "woerter_je_satz": 7.3,
+    "lange_zahlwoerter": 0,
+    "hook": "Minus sechsunddreißig Prozent vom Hoch",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 15.4,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "level",
+     "line",
+     "rsi",
+     "mascot",
+     "vs",
+     "domino",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "szenario",
+     "marken",
+     "warn",
+     "final"
+    ]
+   },
+   "thema_gruppe": "IonQ",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 381,
+    "likes": 7,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 153.6
   },
   {
    "video_id": "7718394233006116118",
@@ -3713,6 +6044,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 297.1,
+     "aufrufe": 282,
+     "likes": 3,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3750,7 +6091,53 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Micron vor den Zahlen am 17. Dezember, mitten in der großen Zinswoche: Dreht die Wende schon ein? Keine Anlageberatung, nur meine persönliche Einschätzung. #watchlist #chartanalyse #micron #aktien",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 297.1,
+    "aufrufe": 282,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 194,
+    "woerter_je_satz": 7.2,
+    "lange_zahlwoerter": 5,
+    "hook": "Plus vier Prozent in sieben Tagen",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 12.7,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "level",
+     "line",
+     "rsi",
+     "mascot",
+     "vs",
+     "domino",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "szenario",
+     "marken",
+     "warn",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Micron",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 282,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 90.1
   },
   {
    "video_id": "7718371723606805782",
@@ -3773,6 +6160,16 @@
      "wiedergabe_avg_s": null,
      "anteil_vollstaendig": null,
      "einnahmen": null
+    },
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 298.5,
+     "aufrufe": 204,
+     "likes": 2,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
     }
    ],
    "erkenntnisse": [],
@@ -3810,7 +6207,1084 @@
    "reichweite": {
     "organisch": "unbekannt",
     "bezahlt": "nein_bekannt"
-   }
+   },
+   "caption": "Ethena plus achtzehn Prozent in sieben Tagen - nach der Tether-Investition: echter Trend oder Strohfeuer? Keine Anlageberatung, nur meine persönliche Einschätzung. #watchlist #chartanalyse #ethena #krypto",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 298.5,
+    "aufrufe": 204,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "merkmale": {
+    "woerter": 205,
+    "woerter_je_satz": 7.6,
+    "lange_zahlwoerter": 0,
+    "hook": "Plus achtzehn Prozent in sieben Tagen",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 17.0,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "level",
+     "vs",
+     "line",
+     "rsi",
+     "mascot",
+     "domino",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "szenario",
+     "marken",
+     "warn",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Ethena",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 204,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 62.4
+  },
+  {
+   "video_id": "7722918609378463015",
+   "thema": "Hyperliquid hat das Ziel von letzter Woche getroffen – schaf",
+   "veroeffentlicht_utc": "2026-12-24T17:08:31+00:00",
+   "laenge_s": 86,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Hyperliquid hat das Ziel von letzter Woche getroffen – schafft es jetzt auch die 70 Dollar? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #hyperliquid",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 4.4,
+    "aufrufe": 34,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "hyperliquid_2412",
+   "stimme": "brian",
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "cover_typ": "zahl",
+   "szenen": 16,
+   "szenen_laenge_avg_s": 5.39,
+   "qualitaetsindex": 86.2,
+   "titel": "Hyperliquid hat mein Ziel getroffen – schafft es jetzt auch die 70?",
+   "merkmale": {
+    "woerter": 205,
+    "woerter_je_satz": 6.8,
+    "lange_zahlwoerter": 1,
+    "hook": "Hyperliquid steht bei neunundsechzig Dollar",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": true,
+    "erster_chart_s": 4.6,
+    "szenenfolge": [
+     "hook",
+     "chartmarken",
+     "treffer",
+     "save",
+     "domino",
+     "bigpct",
+     "bigpct",
+     "bigpct",
+     "rsi",
+     "level",
+     "save",
+     "szenario",
+     "szenario",
+     "ziele",
+     "marken",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Hyperliquid",
+   "bereich": "krypto"
+  },
+  {
+   "video_id": "7722887033630248231",
+   "thema": "Dow Jones zurück über 50.000 Punkten: Erst 51.000 oder Rückf",
+   "veroeffentlicht_utc": "2026-12-24T15:06:00+00:00",
+   "laenge_s": 86,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Dow Jones zurück über 50.000 Punkten: Erst 51.000 oder Rückfall? Keine Anlageberatung, nur meine persönliche Einschätzung. #dowjones #aktien #börse #wallstreet",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 6.5,
+    "aufrufe": 97,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "dow_2412",
+   "stimme": "brian",
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "cover_typ": "frage_mit_kurs",
+   "szenen": 22,
+   "szenen_laenge_avg_s": 3.95,
+   "qualitaetsindex": 95.3,
+   "titel": "Dow Jones: Zurück über 50.000 – hält das?",
+   "merkmale": {
+    "woerter": 190,
+    "woerter_je_satz": 5.8,
+    "lange_zahlwoerter": 6,
+    "hook": "Der Dow Jones ist zurück über fünfzigtausend Punkten",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 32.9,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "vs",
+     "mascot",
+     "level",
+     "vs",
+     "mascot",
+     "save",
+     "line",
+     "level",
+     "level",
+     "bigpct",
+     "rsi",
+     "chartmarken",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "vs",
+     "marken",
+     "warn",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Dow Jones",
+   "bereich": "aktie"
+  },
+  {
+   "video_id": "7722824622990839079",
+   "thema": "Anthropic-Aktie: plus 10,9 % an einem Tag – geht der Lauf zu",
+   "veroeffentlicht_utc": "2026-12-24T11:03:49+00:00",
+   "laenge_s": 85,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Anthropic-Aktie: plus 10,9 % an einem Tag – geht der Lauf zum Rekord weiter oder kippt er wieder? Schreib's in die Kommentare. Keine Anlageberatung, nur meine persönliche Einschätzung. #anthropic #aktien #ki #börse",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 10.5,
+    "aufrufe": 268,
+    "likes": 5,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "ant_2412",
+   "stimme": "brian",
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "cover_typ": "zahl",
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.5,
+   "qualitaetsindex": 88.7,
+   "titel": "Anthropic: Plus 10,9 % – Rekord oder Rückfall?",
+   "merkmale": {
+    "woerter": 188,
+    "woerter_je_satz": 7.0,
+    "lange_zahlwoerter": 1,
+    "hook": "Anthropic",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 46.4,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "save",
+     "vs",
+     "bigpct",
+     "bigpct",
+     "save",
+     "treffer",
+     "mascot",
+     "line",
+     "rsi",
+     "vs",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "warn",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Anthropic",
+   "bereich": "ki_tech"
+  },
+  {
+   "video_id": "7722777749978500391",
+   "thema": "Solana hält die Basis trotz Verkäufen: bleibt der Kurs drin,",
+   "veroeffentlicht_utc": "2026-12-24T08:02:00+00:00",
+   "laenge_s": 92,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Solana hält die Basis trotz Verkäufen: bleibt der Kurs drin, oder kommt der Ausbruch? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #solana",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 13.5,
+    "aufrufe": 280,
+    "likes": 9,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "sol_2412",
+   "stimme": "brian",
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "cover_typ": "frage_mit_kurs",
+   "szenen": 20,
+   "szenen_laenge_avg_s": 4.61,
+   "qualitaetsindex": 88.7,
+   "titel": "Solana: Hält die Basis, oder kommt der Ausbruch?",
+   "merkmale": {
+    "woerter": 206,
+    "woerter_je_satz": 6.9,
+    "lange_zahlwoerter": 0,
+    "hook": "Hält die Basis, oder reißt Solana jetzt doch noch ab",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 10.3,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "chartmarken",
+     "treffer",
+     "level",
+     "bigpct",
+     "save",
+     "line",
+     "rsi",
+     "warn",
+     "level",
+     "vs",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Solana",
+   "bereich": "krypto"
+  },
+  {
+   "video_id": "7722515832659594529",
+   "thema": "DAX plus 4,5 % in vier Tagen: Weihnachtsrally oder Bullenfal",
+   "veroeffentlicht_utc": "2026-12-23T15:05:35+00:00",
+   "laenge_s": 92,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 30.5,
+     "aufrufe": 282,
+     "likes": 6,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
+    }
+   ],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "DAX plus 4,5 % in vier Tagen: Weihnachtsrally oder Bullenfalle? Schreib es in die Kommentare. Keine Anlageberatung, nur meine persönliche Einschätzung. #dax #aktien #börse #weihnachtsrally",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 30.5,
+    "aufrufe": 282,
+    "likes": 6,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "dax_2312",
+   "stimme": "brian",
+   "hook_typ": "zahl",
+   "cta_typ": "like",
+   "cover_typ": "zahl",
+   "szenen": 23,
+   "szenen_laenge_avg_s": 4.04,
+   "qualitaetsindex": 95.6,
+   "titel": "DAX: Weihnachtsrally oder Bullenfalle?",
+   "merkmale": {
+    "woerter": 205,
+    "woerter_je_satz": 6.8,
+    "lange_zahlwoerter": 9,
+    "hook": "Dax plus vier Komma fünf Prozent in vier Tagen",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 26.3,
+    "szenenfolge": [
+     "hook",
+     "mascot",
+     "bigpct",
+     "vs",
+     "level",
+     "save",
+     "mascot",
+     "chartmarken",
+     "bigpct",
+     "vs",
+     "mascot",
+     "save",
+     "line",
+     "level",
+     "level",
+     "rsi",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "warn",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "DAX",
+   "bereich": "aktie",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 282,
+    "likes": 6,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 120.0
+  },
+  {
+   "video_id": "7722453340541734177",
+   "thema": "KI-Aktien im Check: Nasdaq minus 1,1 % – wer hält, wer kippt",
+   "veroeffentlicht_utc": "2026-12-23T11:03:01+00:00",
+   "laenge_s": 92,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 34.5,
+     "aufrufe": 280,
+     "likes": 4,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
+    }
+   ],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "KI-Aktien im Check: Nasdaq minus 1,1 % – wer hält, wer kippt? Nvidia, Anthropic, SpaceX, AMD, Microsoft, Xpeng und BYD im Vergleich. Hält Nvidia den Schnitt? Keine Anlageberatung, nur meine persönliche Einschätzung. #nvidia #kiaktien #aktien #anthropic",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 34.5,
+    "aufrufe": 280,
+    "likes": 4,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "thema_gruppe": "KI-Überblick",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 280,
+    "likes": 4,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 107.5
+  },
+  {
+   "video_id": "7722406521027431719",
+   "thema": "Boden oder Ausbruch bei Algorand? Mein Treffercheck zur Mark",
+   "veroeffentlicht_utc": "2026-12-23T08:01:25+00:00",
+   "laenge_s": 83,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T06:31+00:00",
+     "alter_h": 22.5,
+     "aufrufe": 265,
+     "likes": 4,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
+    }
+   ],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Boden oder Ausbruch bei Algorand? Mein Treffercheck zur Marke vom 16.12. Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #algorand",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 37.6,
+    "aufrufe": 266,
+    "likes": 4,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "algo_2312",
+   "stimme": "brian",
+   "hook_typ": "frage",
+   "cta_typ": "kommentar",
+   "cover_typ": "frage_mit_preis",
+   "szenen": 18,
+   "szenen_laenge_avg_s": 4.62,
+   "qualitaetsindex": 87.4,
+   "titel": "Boden oder schafft Algorand jetzt doch den Ausbruch?",
+   "merkmale": {
+    "woerter": 204,
+    "woerter_je_satz": 6.8,
+    "lange_zahlwoerter": 0,
+    "hook": "Boden oder schafft Algorand jetzt doch den Ausbruch",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": true,
+    "erster_chart_s": 16.3,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "bigpct",
+     "vs",
+     "line",
+     "rsi",
+     "treffer",
+     "level",
+     "domino",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "level",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Algorand",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 266,
+    "likes": 4,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 104.7
+  },
+  {
+   "video_id": "7722082220072078625",
+   "thema": "Micron liefert Rekordzahlen – und die Aktie fällt trotzdem a",
+   "veroeffentlicht_utc": "2026-12-22T11:03:01+00:00",
+   "laenge_s": 94,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T06:31+00:00",
+     "alter_h": 43.5,
+     "aufrufe": 292,
+     "likes": 3,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
+    }
+   ],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Micron liefert Rekordzahlen – und die Aktie fällt trotzdem auf 800 $. Hält der 50-Tage-Schnitt oder kippt es? Schreib es in die Kommentare. Keine Anlageberatung, nur meine persönliche Einschätzung. #micron #aktien #ki #börse",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 58.5,
+    "aufrufe": 293,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "mu_2212",
+   "merkmale": {
+    "woerter": 217,
+    "woerter_je_satz": 8.0,
+    "lange_zahlwoerter": 5,
+    "hook": "Micron liefert Rekordzahlen, und trotzdem fällt die Aktie auf achthundert Dollar",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 51.3,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "save",
+     "treffer",
+     "vs",
+     "vs",
+     "mascot",
+     "mascot",
+     "mascot",
+     "line",
+     "level",
+     "rsi",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "warn",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Micron",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 293,
+    "likes": 3,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 98.6
+  },
+  {
+   "video_id": "7722035309550046503",
+   "thema": "Hält die Basis noch einmal, oder kommt der Rückfall endgülti",
+   "veroeffentlicht_utc": "2026-12-22T08:01:11+00:00",
+   "laenge_s": 75,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-23T06:30+00:00",
+     "alter_h": 22.5,
+     "aufrufe": 258,
+     "likes": 2,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
+    }
+   ],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Hält die Basis noch einmal, oder kommt der Rückfall endgültig? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #xrp",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 61.6,
+    "aufrufe": 262,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "xrp_2212",
+   "stimme": "ava",
+   "hook_typ": "zahl",
+   "cta_typ": "like",
+   "cover_typ": "zahl_mit_marke",
+   "szenen": 20,
+   "szenen_laenge_avg_s": 3.79,
+   "qualitaetsindex": 97.2,
+   "titel": "Hält die Basis noch einmal, oder kommt der Rückfall jetzt endgültig?",
+   "merkmale": {
+    "woerter": 205,
+    "woerter_je_satz": 8.9,
+    "lange_zahlwoerter": 0,
+    "hook": "Minus vier Komma eins Prozent in vierundzwanzig Stunden",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": true,
+    "erster_chart_s": 12.2,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "bigpct",
+     "chartmarken",
+     "vs",
+     "line",
+     "rsi",
+     "treffer",
+     "level",
+     "domino",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "level",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "XRP",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 262,
+    "likes": 2,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 80.8
+  },
+  {
+   "video_id": "7721664154041322785",
+   "thema": "Hält die Basis, oder reißt Solana jetzt doch noch ab? Keine ",
+   "veroeffentlicht_utc": "2026-12-21T08:00:49+00:00",
+   "laenge_s": 86,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-22T06:30+00:00",
+     "alter_h": 22.5,
+     "aufrufe": 342,
+     "likes": 11,
+     "kommentare": 1,
+     "shares": 1,
+     "quelle": "vidiq"
+    }
+   ],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Hält die Basis, oder reißt Solana jetzt doch noch ab? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #solana",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 85.6,
+    "aufrufe": 429,
+    "likes": 16,
+    "kommentare": 3,
+    "shares": 1
+   },
+   "name": "solana_2112",
+   "stimme": "brian",
+   "hook_typ": "frage",
+   "cta_typ": "kommentar",
+   "cover_typ": "frage_mit_kurs",
+   "szenen": 20,
+   "szenen_laenge_avg_s": 4.31,
+   "qualitaetsindex": 89.4,
+   "titel": "Hält die Basis, oder reißt Solana jetzt doch noch ab?",
+   "merkmale": {
+    "woerter": 205,
+    "woerter_je_satz": 7.9,
+    "lange_zahlwoerter": 0,
+    "hook": "Hält die Basis, oder reißt Solana jetzt doch noch ab",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": true,
+    "erster_chart_s": 4.2,
+    "szenenfolge": [
+     "hook",
+     "chartmarken",
+     "level",
+     "treffer",
+     "save",
+     "bigpct",
+     "line",
+     "bigpct",
+     "rsi",
+     "warn",
+     "level",
+     "vs",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Solana",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 429,
+    "likes": 16,
+    "kommentare": 3,
+    "shares": 1
+   },
+   "steuer_index": 228.6
+  },
+  {
+   "video_id": "7721293029042130215",
+   "thema": "Bitcoin kämpft um den Ausbruch – schafft er ihn diesmal? Kei",
+   "veroeffentlicht_utc": "2026-12-20T08:00:51+00:00",
+   "laenge_s": 82,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-21T06:25+00:00",
+     "alter_h": 22.4,
+     "aufrufe": 302,
+     "likes": 0,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
+    }
+   ],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Bitcoin kämpft um den Ausbruch – schafft er ihn diesmal? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #bitcoin",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 109.6,
+    "aufrufe": 304,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "bitcoin_2012",
+   "stimme": "ava",
+   "hook_typ": "zahl",
+   "cover_typ": "zahl",
+   "szenen": 17,
+   "szenen_laenge_avg_s": 4.85,
+   "qualitaetsindex": 87.5,
+   "titel": "Bitcoin kämpft um den Ausbruch – schafft er ihn diesmal?",
+   "merkmale": {
+    "woerter": 204,
+    "woerter_je_satz": 7.3,
+    "lange_zahlwoerter": 12,
+    "hook": "Bitcoin ist seit dem Tief um über neun Prozent gestiegen",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": true,
+    "erster_chart_s": 4.0,
+    "szenenfolge": [
+     "hook",
+     "chartmarken",
+     "treffer",
+     "save",
+     "domino",
+     "bigpct",
+     "bigpct",
+     "line",
+     "bigpct",
+     "rsi",
+     "level",
+     "save",
+     "szenario",
+     "szenario",
+     "ziele",
+     "marken",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Bitcoin",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 304,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 79.1
+  },
+  {
+   "video_id": "7721063718339022113",
+   "thema": "Nike fällt nach den Zahlen um 6,7 % auf 31,73 $ – Tief seit ",
+   "veroeffentlicht_utc": "2026-12-19T17:10:36+00:00",
+   "laenge_s": 94,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-21T06:25+00:00",
+     "alter_h": 37.2,
+     "aufrufe": 306,
+     "likes": 1,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
+    }
+   ],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Nike fällt nach den Zahlen um 6,7 % auf 31,73 $ – Tief seit 2013. Abverkauf oder Gegenbewegung? Schreib es in die Kommentare. Keine Anlageberatung, nur meine persönliche Einschätzung. #nike #aktien #börse #chartanalyse",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 124.4,
+    "aufrufe": 308,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "nke_1912",
+   "merkmale": {
+    "woerter": 233,
+    "woerter_je_satz": 8.6,
+    "lange_zahlwoerter": 1,
+    "hook": "Nike bricht nach den Zahlen ein und schließt bei einunddreißig Dollar dreiundsiebzig",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 42.7,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "save",
+     "treffer",
+     "bigpct",
+     "vs",
+     "bigpct",
+     "vs",
+     "mascot",
+     "line",
+     "level",
+     "vs",
+     "rsi",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "warn",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Nike",
+   "bereich": "aktie",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 308,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 79.2
+  },
+  {
+   "video_id": "7720922285330238753",
+   "thema": "Ethereum explodiert über Nacht – ist das jetzt die Wende? Ke",
+   "veroeffentlicht_utc": "2026-12-19T08:02:08+00:00",
+   "laenge_s": 101,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-20T06:25+00:00",
+     "alter_h": 22.4,
+     "aufrufe": 293,
+     "likes": 4,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
+    }
+   ],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "Ethereum explodiert über Nacht – ist das jetzt die Wende? Keine Anlageberatung, nur meine persönliche Einschätzung. #krypto #chartanalyse #elliottwellen #ethereum",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 133.5,
+    "aufrufe": 320,
+    "likes": 4,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "eth_1912",
+   "stimme": "brian",
+   "hook_typ": "frage",
+   "cover_typ": "frage",
+   "szenen": 19,
+   "szenen_laenge_avg_s": 5.32,
+   "qualitaetsindex": 80.8,
+   "titel": "Explodiert Ethereum gerade die Wende?",
+   "merkmale": {
+    "woerter": 205,
+    "woerter_je_satz": 6.8,
+    "lange_zahlwoerter": 15,
+    "hook": "Explodiert Ethereum gerade die Wende",
+    "hook_ist_frage": true,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 21.7,
+    "szenenfolge": [
+     "hook",
+     "save",
+     "bigpct",
+     "vs",
+     "line",
+     "chartmarken",
+     "rsi",
+     "domino",
+     "domino",
+     "save",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "level",
+     "marken",
+     "final"
+    ]
+   },
+   "thema_gruppe": "Ethereum",
+   "bereich": "krypto",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 320,
+    "likes": 4,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 101.4
+  },
+  {
+   "video_id": "7720705297018359073",
+   "thema": "1 Monat Anthropic #anthropic #claude #ai ",
+   "veroeffentlicht_utc": "2026-12-18T17:59:55+00:00",
+   "laenge_s": 95,
+   "quelle": "vidiq",
+   "flags": [],
+   "messungen": [
+    {
+     "marke": "reif",
+     "gemessen": "2026-12-24T21:34+00:00",
+     "alter_h": 147.6,
+     "aufrufe": 284,
+     "likes": 1,
+     "kommentare": 0,
+     "shares": 0,
+     "quelle": "vidiq"
+    }
+   ],
+   "erkenntnisse": [],
+   "reichweite": {
+    "organisch": "unbekannt",
+    "bezahlt": "nein_bekannt"
+   },
+   "caption": "1 Monat Anthropic #anthropic #claude #ai ",
+   "letzter_stand": {
+    "gemessen": "2026-12-24T21:34+00:00",
+    "alter_h": 147.6,
+    "aufrufe": 284,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "name": "ant_1812",
+   "merkmale": {
+    "woerter": 218,
+    "woerter_je_satz": 7.3,
+    "lange_zahlwoerter": 3,
+    "hook": "Ein Monat Anthropic an der Börse",
+    "hook_ist_frage": false,
+    "bezug_letztes_video": false,
+    "erster_chart_s": 25.7,
+    "szenenfolge": [
+     "hook",
+     "bigpct",
+     "save",
+     "vs",
+     "level",
+     "bigpct",
+     "line",
+     "bigpct",
+     "mascot",
+     "save",
+     "vs",
+     "mascot",
+     "bigpct",
+     "mascot",
+     "mascot",
+     "szenario",
+     "ziele",
+     "szenario",
+     "ziele",
+     "marken",
+     "warn",
+     "hook"
+    ]
+   },
+   "thema_gruppe": "Anthropic",
+   "bereich": "ki_tech",
+   "ziel_500_15": false,
+   "wert": {
+    "aufrufe": 284,
+    "likes": 1,
+    "kommentare": 0,
+    "shares": 0
+   },
+   "steuer_index": 74.1
   }
  ]
 }

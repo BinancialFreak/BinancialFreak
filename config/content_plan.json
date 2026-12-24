@@ -1,0 +1,1135 @@
+{
+ "beschreibung": "Verbindlicher Sendeplan (Uhrzeit Europe/Berlin). Wird von analytics/tools/steuerung.py aus den TikTok-Zahlen gepflegt. Alle Video-Aufgaben lesen ihn vor dem Bauen: Uhrzeit, Thema, Vorbild.",
+ "wochenplan": {
+  "Mo": [
+   {
+    "slot": "krypto_frueh",
+    "uhrzeit": "10:00",
+    "fenster": [
+     9,
+     11
+    ],
+    "thema": "TAGESAKTUELL",
+    "aktiv": true
+   },
+   {
+    "slot": "ki_tech",
+    "uhrzeit": "12:00",
+    "fenster": [
+     12,
+     14
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "aktie",
+    "uhrzeit": "16:00",
+    "fenster": [
+     16,
+     17
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "krypto_abend",
+    "uhrzeit": "18:00",
+    "fenster": [
+     18,
+     20
+    ],
+    "thema": "TAGESAKTUELL",
+    "aktiv": true
+   }
+  ],
+  "Di": [
+   {
+    "slot": "krypto_frueh",
+    "uhrzeit": "10:00",
+    "fenster": [
+     9,
+     11
+    ],
+    "thema": "Solana",
+    "aktiv": true
+   },
+   {
+    "slot": "ki_tech",
+    "uhrzeit": "12:00",
+    "fenster": [
+     12,
+     14
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "aktie",
+    "uhrzeit": "17:00",
+    "fenster": [
+     16,
+     17
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "krypto_abend",
+    "uhrzeit": "19:00",
+    "fenster": [
+     18,
+     20
+    ],
+    "thema": "TAGESAKTUELL",
+    "aktiv": true
+   }
+  ],
+  "Mi": [
+   {
+    "slot": "krypto_frueh",
+    "uhrzeit": "10:00",
+    "fenster": [
+     9,
+     11
+    ],
+    "thema": "XRP",
+    "aktiv": true
+   },
+   {
+    "slot": "ki_tech",
+    "uhrzeit": "12:00",
+    "fenster": [
+     12,
+     14
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "aktie",
+    "uhrzeit": "16:00",
+    "fenster": [
+     16,
+     17
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "krypto_abend",
+    "uhrzeit": "18:00",
+    "fenster": [
+     18,
+     20
+    ],
+    "thema": "TAGESAKTUELL",
+    "aktiv": true
+   }
+  ],
+  "Do": [
+   {
+    "slot": "krypto_frueh",
+    "uhrzeit": "10:00",
+    "fenster": [
+     9,
+     11
+    ],
+    "thema": "Solana",
+    "aktiv": true
+   },
+   {
+    "slot": "ki_tech",
+    "uhrzeit": "12:00",
+    "fenster": [
+     12,
+     14
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "aktie",
+    "uhrzeit": "16:00",
+    "fenster": [
+     16,
+     17
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "krypto_abend",
+    "uhrzeit": "18:00",
+    "fenster": [
+     18,
+     20
+    ],
+    "thema": "Hyperliquid",
+    "aktiv": true
+   }
+  ],
+  "Fr": [
+   {
+    "slot": "krypto_frueh",
+    "uhrzeit": "10:00",
+    "fenster": [
+     9,
+     11
+    ],
+    "thema": "Bitcoin",
+    "aktiv": true
+   },
+   {
+    "slot": "ki_tech",
+    "uhrzeit": "12:00",
+    "fenster": [
+     12,
+     14
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "aktie",
+    "uhrzeit": "16:00",
+    "fenster": [
+     16,
+     17
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "krypto_abend",
+    "uhrzeit": "18:00",
+    "fenster": [
+     18,
+     20
+    ],
+    "thema": "TAGESAKTUELL",
+    "aktiv": true
+   }
+  ],
+  "Sa": [
+   {
+    "slot": "krypto_frueh",
+    "uhrzeit": "10:00",
+    "fenster": [
+     9,
+     11
+    ],
+    "thema": "Solana",
+    "aktiv": true
+   },
+   {
+    "slot": "ki_tech",
+    "uhrzeit": "12:00",
+    "fenster": [
+     12,
+     14
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "aktie",
+    "uhrzeit": "16:00",
+    "fenster": [
+     16,
+     17
+    ],
+    "aktiv": false,
+    "gesperrt": "Börse geschlossen"
+   },
+   {
+    "slot": "krypto_abend",
+    "uhrzeit": "18:00",
+    "fenster": [
+     18,
+     20
+    ],
+    "thema": "TAGESAKTUELL",
+    "aktiv": true
+   }
+  ],
+  "So": [
+   {
+    "slot": "krypto_frueh",
+    "uhrzeit": "10:00",
+    "fenster": [
+     9,
+     11
+    ],
+    "thema": "TAGESAKTUELL",
+    "aktiv": true
+   },
+   {
+    "slot": "ki_tech",
+    "uhrzeit": "12:00",
+    "fenster": [
+     12,
+     14
+    ],
+    "aktiv": true
+   },
+   {
+    "slot": "aktie",
+    "uhrzeit": "16:00",
+    "fenster": [
+     16,
+     17
+    ],
+    "aktiv": false,
+    "gesperrt": "Börse geschlossen"
+   },
+   {
+    "slot": "krypto_abend",
+    "uhrzeit": "18:00",
+    "fenster": [
+     18,
+     20
+    ],
+    "thema": "GESAMTMARKT",
+    "aktiv": false,
+    "gesperrt": "Sonntagabend: Gesamtmarkt-Video, das der Nutzer selbst postet"
+   }
+  ]
+ },
+ "metricool_aktivitaet": {
+  "Mo": {
+   "0": 125,
+   "1": 68,
+   "2": 67,
+   "3": 60,
+   "4": 66,
+   "5": 91,
+   "6": 193,
+   "7": 318,
+   "8": 508,
+   "9": 653,
+   "10": 1089,
+   "11": 741,
+   "12": 1050,
+   "13": 730,
+   "14": 689,
+   "15": 795,
+   "16": 906,
+   "17": 890,
+   "18": 1096,
+   "19": 804,
+   "20": 702,
+   "21": 503,
+   "22": 346,
+   "23": 255
+  },
+  "Di": {
+   "0": 136,
+   "1": 91,
+   "2": 66,
+   "3": 53,
+   "4": 48,
+   "5": 73,
+   "6": 177,
+   "7": 327,
+   "8": 452,
+   "9": 646,
+   "10": 1136,
+   "11": 736,
+   "12": 1082,
+   "13": 707,
+   "14": 681,
+   "15": 771,
+   "16": 812,
+   "17": 883,
+   "18": 1119,
+   "19": 859,
+   "20": 767,
+   "21": 588,
+   "22": 379,
+   "23": 290
+  },
+  "Mi": {
+   "0": 158,
+   "1": 119,
+   "2": 85,
+   "3": 116,
+   "4": 106,
+   "5": 99,
+   "6": 237,
+   "7": 420,
+   "8": 772,
+   "9": 856,
+   "10": 1432,
+   "11": 985,
+   "12": 1359,
+   "13": 947,
+   "14": 940,
+   "15": 947,
+   "16": 1122,
+   "17": 1095,
+   "18": 1386,
+   "19": 1039,
+   "20": 907,
+   "21": 580,
+   "22": 370,
+   "23": 279
+  },
+  "Do": {
+   "0": 188,
+   "1": 126,
+   "2": 88,
+   "3": 85,
+   "4": 78,
+   "5": 118,
+   "6": 239,
+   "7": 425,
+   "8": 630,
+   "9": 803,
+   "10": 1471,
+   "11": 978,
+   "12": 1299,
+   "13": 941,
+   "14": 887,
+   "15": 947,
+   "16": 1118,
+   "17": 1097,
+   "18": 1378,
+   "19": 999,
+   "20": 838,
+   "21": 643,
+   "22": 439,
+   "23": 280
+  },
+  "Fr": {
+   "0": 175,
+   "1": 113,
+   "2": 101,
+   "3": 85,
+   "4": 79,
+   "5": 81,
+   "6": 226,
+   "7": 444,
+   "8": 684,
+   "9": 890,
+   "10": 1379,
+   "11": 899,
+   "12": 1251,
+   "13": 876,
+   "14": 854,
+   "15": 978,
+   "16": 1079,
+   "17": 1044,
+   "18": 1222,
+   "19": 891,
+   "20": 689,
+   "21": 474,
+   "22": 328,
+   "23": 294
+  },
+  "Sa": {
+   "0": 170,
+   "1": 105,
+   "2": 76,
+   "3": 51,
+   "4": 49,
+   "5": 69,
+   "6": 145,
+   "7": 257,
+   "8": 396,
+   "9": 517,
+   "10": 852,
+   "11": 566,
+   "12": 815,
+   "13": 564,
+   "14": 560,
+   "15": 552,
+   "16": 620,
+   "17": 531,
+   "18": 709,
+   "19": 573,
+   "20": 523,
+   "21": 347,
+   "22": 275,
+   "23": 185
+  },
+  "So": {
+   "0": 130,
+   "1": 87,
+   "2": 69,
+   "3": 61,
+   "4": 35,
+   "5": 53,
+   "6": 129,
+   "7": 228,
+   "8": 337,
+   "9": 506,
+   "10": 816,
+   "11": 493,
+   "12": 720,
+   "13": 487,
+   "14": 493,
+   "15": 492,
+   "16": 595,
+   "17": 524,
+   "18": 677,
+   "19": 632,
+   "20": 579,
+   "21": 402,
+   "22": 283,
+   "23": 161
+  }
+ },
+ "stand": "2026-12-24T21:34+00:00",
+ "themen": {
+  "Solana": {
+   "bereich": "krypto",
+   "wertung": 148.0,
+   "videos_35_tage": 9,
+   "median_aufrufe": 363,
+   "median_likes": 10,
+   "kommentare": 10,
+   "letzte_indizes": [
+    273.8,
+    138.1,
+    228.6
+   ],
+   "urteil": "ausbauen",
+   "vorbild": "solana_1209"
+  },
+  "Pi Network": {
+   "bereich": "krypto",
+   "wertung": 132.6,
+   "videos_35_tage": 1,
+   "median_aufrufe": 1126,
+   "median_likes": 12,
+   "kommentare": 2,
+   "letzte_indizes": [
+    237.8
+   ],
+   "urteil": "testen",
+   "vorbild": "pi_1012"
+  },
+  "Nvidia": {
+   "bereich": "ki_tech",
+   "wertung": 120.7,
+   "videos_35_tage": 3,
+   "median_aufrufe": 348,
+   "median_likes": 8,
+   "kommentare": 0,
+   "letzte_indizes": [
+    117.4,
+    102.8,
+    192.5
+   ],
+   "urteil": "ausbauen",
+   "vorbild": "nvidia_1612"
+  },
+  "IonQ": {
+   "bereich": "ki_tech",
+   "wertung": 113.4,
+   "videos_35_tage": 1,
+   "median_aufrufe": 381,
+   "median_likes": 7,
+   "kommentare": 0,
+   "letzte_indizes": [
+    153.6
+   ],
+   "urteil": "testen",
+   "vorbild": "watchlist_ionq_20261212"
+  },
+  "Broadcom": {
+   "bereich": "ki_tech",
+   "wertung": 109.4,
+   "videos_35_tage": 1,
+   "median_aufrufe": 278,
+   "median_likes": 4,
+   "kommentare": 1,
+   "letzte_indizes": [
+    137.3
+   ],
+   "urteil": "testen",
+   "vorbild": "broadcom_1212"
+  },
+  "DAX": {
+   "bereich": "aktie",
+   "wertung": 106.5,
+   "videos_35_tage": 1,
+   "median_aufrufe": 282,
+   "median_likes": 6,
+   "kommentare": 0,
+   "letzte_indizes": [
+    120.0
+   ],
+   "urteil": "testen",
+   "vorbild": "dax_2312"
+  },
+  "XRP": {
+   "bereich": "krypto",
+   "wertung": 104.3,
+   "videos_35_tage": 4,
+   "median_aufrufe": 338.0,
+   "median_likes": 6.0,
+   "kommentare": 2,
+   "letzte_indizes": [
+    132.2,
+    132.1,
+    80.8
+   ],
+   "urteil": "halten",
+   "vorbild": "xrp_0812"
+  },
+  "Oracle": {
+   "bereich": "ki_tech",
+   "wertung": 103.5,
+   "videos_35_tage": 2,
+   "median_aufrufe": 278.0,
+   "median_likes": 4.0,
+   "kommentare": 0,
+   "letzte_indizes": [
+    119.8,
+    97.0
+   ],
+   "urteil": "halten",
+   "vorbild": "orcl_1512"
+  },
+  "Algorand": {
+   "bereich": "krypto",
+   "wertung": 102.5,
+   "videos_35_tage": 3,
+   "median_aufrufe": 300,
+   "median_likes": 4,
+   "kommentare": 6,
+   "letzte_indizes": [
+    123.8,
+    91.5,
+    104.7
+   ],
+   "urteil": "halten",
+   "vorbild": "watchlist_algo_20261205"
+  },
+  "KI-Überblick": {
+   "bereich": "ki_tech",
+   "wertung": 102.4,
+   "videos_35_tage": 1,
+   "median_aufrufe": 280,
+   "median_likes": 4,
+   "kommentare": 0,
+   "letzte_indizes": [
+    107.5
+   ],
+   "urteil": "testen",
+   "vorbild": null
+  },
+  "SpaceX/Tesla": {
+   "bereich": "ki_tech",
+   "wertung": 100.4,
+   "videos_35_tage": 4,
+   "median_aufrufe": 306.5,
+   "median_likes": 7.0,
+   "kommentare": 1,
+   "letzte_indizes": [
+    63.3,
+    97.3,
+    136.7
+   ],
+   "urteil": "halten",
+   "vorbild": "tesla_0912"
+  },
+  "Hyperliquid": {
+   "bereich": "krypto",
+   "wertung": 100.2,
+   "videos_35_tage": 3,
+   "median_aufrufe": 310,
+   "median_likes": 3,
+   "kommentare": 0,
+   "letzte_indizes": [
+    77.0,
+    74.4,
+    136.7
+   ],
+   "urteil": "halten",
+   "vorbild": "hyperliquid_1712"
+  },
+  "Take-Two": {
+   "bereich": "aktie",
+   "wertung": 99.7,
+   "videos_35_tage": 1,
+   "median_aufrufe": 750,
+   "median_likes": 9,
+   "kommentare": 0,
+   "letzte_indizes": [
+    97.8
+   ],
+   "urteil": "testen",
+   "vorbild": null
+  },
+  "Bitcoin": {
+   "bereich": "krypto",
+   "wertung": 98.9,
+   "videos_35_tage": 7,
+   "median_aufrufe": 298,
+   "median_likes": 6,
+   "kommentare": 0,
+   "letzte_indizes": [
+    67.2,
+    132.2,
+    79.1
+   ],
+   "urteil": "halten",
+   "vorbild": "bitcoin_1812"
+  },
+  "Micron": {
+   "bereich": "ki_tech",
+   "wertung": 97.8,
+   "videos_35_tage": 2,
+   "median_aufrufe": 287.5,
+   "median_likes": 3.0,
+   "kommentare": 0,
+   "letzte_indizes": [
+    90.1,
+    98.6
+   ],
+   "urteil": "halten",
+   "vorbild": "mu_2212"
+  },
+  "Cardano": {
+   "bereich": "krypto",
+   "wertung": 97.0,
+   "videos_35_tage": 2,
+   "median_aufrufe": 572.0,
+   "median_likes": 4.5,
+   "kommentare": 0,
+   "letzte_indizes": [
+    73.3,
+    100.0
+   ],
+   "urteil": "halten",
+   "vorbild": "cardano_1203"
+  },
+  "Sonstiges": {
+   "bereich": "sonst",
+   "wertung": 95.2,
+   "videos_35_tage": 4,
+   "median_aufrufe": 292.0,
+   "median_likes": 6.5,
+   "kommentare": 0,
+   "letzte_indizes": [
+    57.8,
+    75.0,
+    122.4
+   ],
+   "urteil": "halten",
+   "vorbild": "akt_msft_20261204"
+  },
+  "NEAR": {
+   "bereich": "krypto",
+   "wertung": 94.8,
+   "videos_35_tage": 2,
+   "median_aufrufe": 301.0,
+   "median_likes": 5.0,
+   "kommentare": 0,
+   "letzte_indizes": [
+    94.1,
+    77.9
+   ],
+   "urteil": "reduzieren",
+   "vorbild": "near_1202"
+  },
+  "Ethereum": {
+   "bereich": "krypto",
+   "wertung": 94.6,
+   "videos_35_tage": 3,
+   "median_aufrufe": 320,
+   "median_likes": 4,
+   "kommentare": 0,
+   "letzte_indizes": [
+    87.5,
+    66.3,
+    101.4
+   ],
+   "urteil": "reduzieren",
+   "vorbild": "eth_1912"
+  },
+  "Anthropic": {
+   "bereich": "ki_tech",
+   "wertung": 94.0,
+   "videos_35_tage": 3,
+   "median_aufrufe": 295,
+   "median_likes": 2,
+   "kommentare": 0,
+   "letzte_indizes": [
+    152.3,
+    69.4,
+    74.1
+   ],
+   "urteil": "reduzieren",
+   "vorbild": "ant_1812"
+  },
+  "Nike": {
+   "bereich": "aktie",
+   "wertung": 93.5,
+   "videos_35_tage": 2,
+   "median_aufrufe": 304.5,
+   "median_likes": 2.0,
+   "kommentare": 0,
+   "letzte_indizes": [
+    92.3,
+    79.2
+   ],
+   "urteil": "reduzieren",
+   "vorbild": "nke_1712"
+  },
+  "Adobe": {
+   "bereich": "ki_tech",
+   "wertung": 92.5,
+   "videos_35_tage": 1,
+   "median_aufrufe": 244,
+   "median_likes": 3,
+   "kommentare": 0,
+   "letzte_indizes": [
+    68.5
+   ],
+   "urteil": "testen",
+   "vorbild": "adobe_1012"
+  },
+  "Ethena": {
+   "bereich": "krypto",
+   "wertung": 90.6,
+   "videos_35_tage": 1,
+   "median_aufrufe": 204,
+   "median_likes": 2,
+   "kommentare": 0,
+   "letzte_indizes": [
+    62.4
+   ],
+   "urteil": "testen",
+   "vorbild": "watchlist_ena_20261212"
+  },
+  "Krypto-Gesamtmarkt": {
+   "bereich": "krypto",
+   "wertung": 89.6,
+   "videos_35_tage": 2,
+   "median_aufrufe": 262.0,
+   "median_likes": 2.0,
+   "kommentare": 0,
+   "letzte_indizes": [
+    70.9,
+    76.9
+   ],
+   "urteil": "reduzieren",
+   "vorbild": "markt_1212"
+  }
+ },
+ "tagesaktuell_wertung": {
+  "wertung": 107.0,
+  "videos": 6
+ },
+ "zeiten_eigene": {
+  "9": {
+   "wertung": 104.2,
+   "videos": 11
+  },
+  "10": {
+   "wertung": 109.7,
+   "videos": 9
+  },
+  "11": {
+   "wertung": 96.9,
+   "videos": 1
+  },
+  "12": {
+   "wertung": 95.3,
+   "videos": 6
+  },
+  "13": {
+   "wertung": 101.1,
+   "videos": 2
+  },
+  "14": {
+   "wertung": 107.3,
+   "videos": 4
+  },
+  "15": {
+   "wertung": 105.1,
+   "videos": 1
+  },
+  "16": {
+   "wertung": 99.3,
+   "videos": 4
+  },
+  "17": {
+   "wertung": 102.5,
+   "videos": 1
+  },
+  "18": {
+   "wertung": 95.9,
+   "videos": 18
+  },
+  "19": {
+   "wertung": 100.2,
+   "videos": 4
+  },
+  "20": {
+   "wertung": 95.6,
+   "videos": 2
+  }
+ },
+ "haeufigkeit": {
+  "1": {
+   "median_index": 78.0,
+   "videos": 10
+  },
+  "2": {
+   "median_index": 100.2,
+   "videos": 18
+  },
+  "3": {
+   "median_index": 95.2,
+   "videos": 22
+  },
+  "4": {
+   "median_index": 113.4,
+   "videos": 8
+  },
+  "6": {
+   "median_index": 102.7,
+   "videos": 5
+  }
+ },
+ "vorbilder": [
+  {
+   "name": "solana_1209",
+   "thema": "Solana",
+   "datum": "2026-12-09",
+   "index": 273.8,
+   "aufrufe": 799,
+   "likes": 35,
+   "kommentare": 1,
+   "shares": 2,
+   "qualitaetsindex": 90.8,
+   "woerter": 195,
+   "woerter_je_satz": 6.3,
+   "lange_zahlwoerter": 1,
+   "hook": "Solana steht bei sechzig Dollar, null Komma neun Prozent im Plus in vierundzwanzig Stunden",
+   "hook_ist_frage": false,
+   "bezug_letztes_video": true,
+   "erster_chart_s": 16.1,
+   "szenenfolge": [
+    "hook",
+    "save",
+    "bigpct",
+    "line",
+    "rsi",
+    "level",
+    "save",
+    "elliott",
+    "szenario",
+    "ziele",
+    "szenario",
+    "domino",
+    "szenario",
+    "level",
+    "marken",
+    "final"
+   ]
+  },
+  {
+   "name": "pi_1012",
+   "thema": "Pi Network",
+   "datum": "2026-12-10",
+   "index": 237.8,
+   "aufrufe": 1126,
+   "likes": 12,
+   "kommentare": 2,
+   "shares": 2,
+   "qualitaetsindex": null,
+   "woerter": 212,
+   "woerter_je_satz": 7.3,
+   "lange_zahlwoerter": 1,
+   "hook": "Pi Network trendet heute, und siebzehn Millionen Coins werden freigeschaltet",
+   "hook_ist_frage": true,
+   "bezug_letztes_video": false,
+   "erster_chart_s": 11.8,
+   "szenenfolge": [
+    "hook",
+    "mascot",
+    "save",
+    "bigpct",
+    "line",
+    "vs",
+    "mascot",
+    "rsi",
+    "bigpct",
+    "mascot",
+    "save",
+    "elliott",
+    "szenario",
+    "ziele",
+    "szenario",
+    "szenario",
+    "level",
+    "marken",
+    "final"
+   ]
+  },
+  {
+   "name": "solana_2112",
+   "thema": "Solana",
+   "datum": "2026-12-21",
+   "index": 228.6,
+   "aufrufe": 429,
+   "likes": 16,
+   "kommentare": 3,
+   "shares": 1,
+   "qualitaetsindex": 89.4,
+   "woerter": 205,
+   "woerter_je_satz": 7.9,
+   "lange_zahlwoerter": 0,
+   "hook": "Hält die Basis, oder reißt Solana jetzt doch noch ab",
+   "hook_ist_frage": true,
+   "bezug_letztes_video": true,
+   "erster_chart_s": 4.2,
+   "szenenfolge": [
+    "hook",
+    "chartmarken",
+    "level",
+    "treffer",
+    "save",
+    "bigpct",
+    "line",
+    "bigpct",
+    "rsi",
+    "warn",
+    "level",
+    "vs",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "marken",
+    "hook"
+   ]
+  },
+  {
+   "name": "solana_1205",
+   "thema": "Solana",
+   "datum": "2026-12-05",
+   "index": 227.5,
+   "aufrufe": 507,
+   "likes": 19,
+   "kommentare": 5,
+   "shares": 0,
+   "qualitaetsindex": null,
+   "woerter": 108,
+   "woerter_je_satz": 6.0,
+   "lange_zahlwoerter": 0,
+   "hook": "Solana verliert in vierundzwanzig Stunden rund dreizehn Prozent",
+   "hook_ist_frage": false,
+   "bezug_letztes_video": false,
+   "erster_chart_s": 2.4,
+   "szenenfolge": [
+    "hook",
+    "line",
+    "rsi",
+    "level",
+    "domino",
+    "level",
+    "save",
+    "final"
+   ]
+  }
+ ],
+ "schwach": [
+  {
+   "name": "anthropic_1209",
+   "index": 69.4
+  },
+  {
+   "name": "adobe_1012",
+   "index": 68.5
+  },
+  {
+   "name": "bitcoin_1211",
+   "index": 67.2
+  },
+  {
+   "name": "watchlist_ena_20261212",
+   "index": 62.4
+  }
+ ],
+ "merkmale_vergleich": {
+  "woerter_je_satz": {
+   "beste": 6.99,
+   "schwaechste": 6.97
+  },
+  "lange_zahlwoerter": {
+   "beste": 1.64,
+   "schwaechste": 2.64
+  },
+  "hook_ist_frage": {
+   "beste": 0.55,
+   "schwaechste": 0.55
+  },
+  "bezug_letztes_video": {
+   "beste": 0.36,
+   "schwaechste": 0.09
+  },
+  "erster_chart_s": {
+   "beste": 11.59,
+   "schwaechste": 18.55
+  },
+  "woerter": {
+   "beste": 187.18,
+   "schwaechste": 185.09
+  }
+ },
+ "korrelation_qualitaetsindex_erfolg": -0.21,
+ "follower": [
+  {
+   "datum": "2026-12-24",
+   "follower": 38
+  }
+ ],
+ "letzte_anpassung": "2026-12-24",
+ "aenderungen": [
+  {
+   "datum": "2026-12-24",
+   "was": [
+    "Di aktie: 16:00 → 17:00",
+    "Di krypto_abend: 18:00 → 19:00"
+   ]
+  },
+  {
+   "datum": "2026-12-24",
+   "was": [
+    "keine Änderung nötig"
+   ]
+  }
+ ],
+ "auswahl": {
+  "krypto": {
+   "bevorzugt": [
+    "Solana",
+    "Pi Network",
+    "XRP",
+    "Algorand"
+   ],
+   "nur_mit_starkem_anlass": [
+    "NEAR",
+    "Ethereum",
+    "Krypto-Gesamtmarkt"
+   ]
+  },
+  "ki_tech": {
+   "bevorzugt": [
+    "Nvidia",
+    "IonQ",
+    "Broadcom",
+    "Oracle"
+   ],
+   "nur_mit_starkem_anlass": [
+    "Anthropic"
+   ]
+  },
+  "aktie": {
+   "bevorzugt": [
+    "DAX"
+   ],
+   "nur_mit_starkem_anlass": [
+    "Nike"
+   ]
+  }
+ }
+}

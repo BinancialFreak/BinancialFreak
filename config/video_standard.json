@@ -29,7 +29,7 @@
    "brian",
    "ava"
   ],
-  "speed": 1.25,
+  "speed": 1.1,
   "rate": "+12%",
   "status": "09.12.2026: Nutzer erlaubt NUR noch diese 2 Stimmen (Brian = männlich, Stimme aus bitcoin_drama_1204; Ava = weiblich, Stimme aus solana_1205). Seraphina/Florian/Killian/Conrad/Katja/Amala nicht mehr verwenden. Tempo wie in den vom Nutzer gewählten Videos (rate +12 %, speed 1,25), Pausenkürzung v2 bleibt an.",
   "wechsel": "Brian Standard; Ava im Wechsel (z. B. Tage mit geraden Datum) oder wenn der Nutzer sie wählt",
@@ -104,5 +104,24 @@
   "story_felder": "quelle (Quellenzeile mit Datum, durchgehend), neue Szenen chartmarken (Marken direkt im Chart) und treffer (Trefferquote früherer Marken, nur mit belegter Marke und echten Kursdaten)",
   "dramaturgie": "Hook mit Spannung, ein Kernthema, Aha-Detail früh, Loop-Ende (Schluss-Szene = Hook-Szene mit neuer Frage), wenig Maskottchen-Szenen",
   "achtung": "Szenen unter 6 s halten (lange Abschnitte mit zusätzlichen Szenen teilen); kein Wort TEST in der Quellenzeile"
+ },
+ "benchmark_prinzip": {
+  "gueltig_ab": "2026-12-25",
+  "quelle": "config/content_plan.json (vorbilder, themen.<Thema>.vorbild, merkmale_vergleich) – täglich neu aus TikTok-Zahlen",
+  "ablauf": [
+   "Vorbild bestimmen: erst themen.<Thema>.vorbild (wenn index >= 100), sonst das beste vorbilder-Video aus demselben Bereich, sonst vorbilder[0]",
+   "auftraege/<vorbild>/text.txt und story.json lesen und Aufbau übernehmen: Hook-Art, Szenenfolge, Länge, Satzrhythmus, Schlussfrage. Text, Zahlen und Anlass sind immer neu, nie abschreiben",
+   "ein schwaches Video desselben Themas (falls vorhanden) kurz danebenlegen und dessen Fehler vermeiden",
+   "höchstens EIN bewusst neues Element je Video, im Protokoll unter experiment nennen",
+   "im production_log Feld vorbild = Name des Vorbilds eintragen"
+  ],
+  "startregeln_24_12": {
+   "erster_chart": "erste Chart-Szene (line oder chartmarken) spätestens bei 10 s (beste 11,6 s, schwächste 18,6 s im Schnitt)",
+   "bezug": "wenn es eine frühere Analyse gibt: Ergebnis der alten Marke in den ersten 15 s (beste Videos 36 %, schwächste 9 %)",
+   "zahlen": "höchstens 2 sehr lange Zahlwörter; Kurse runden, z. B. \"knapp siebenundvierzigtausend\" (beste 1,6, schwächste 2,6 je Video)",
+   "anlass": "konkretes Ereignis mit überraschender Größenordnung schlägt reine Kursbeschreibung (Pi Network 10.12.: 1.126 Aufrufe)",
+   "schluss": "klare Entweder-oder-Frage"
+  },
+  "hinweis": "VERMUTUNG, kleine Stichprobe (44 Videos). merkmale_vergleich in content_plan.json hat Vorrang, sobald es abweicht. Der Qualitätsindex sagt den Erfolg bisher nicht voraus (Korrelation -0,21 bei 20 Videos): er bleibt nur technische Freigabe."
  }
 }

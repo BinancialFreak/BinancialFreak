@@ -6,3 +6,4 @@
 - `weekly_reports/` – Wochenberichte (`tools/wochenbericht.py`).
 - `tools/erfassen.py` – zentrale 6/12/24-h-Erfassung aus Metricool-Zeilen. `tools/qi_final.py` – endgültiger Qualitätsindex.
 Keine Zugangsdaten, keine Zuschauerdaten (Repo ist öffentlich).
+- `tools/steuerung.py` – tägliche Messung aus vidIQ, Themen-/Zeitwertung, Vorbilder, Wochenplan (`config/content_plan.json`).

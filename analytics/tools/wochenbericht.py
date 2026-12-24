@@ -17,6 +17,9 @@ P = lambda *a: os.path.join(ROOT, *a)
 
 def best_mess(v):
     """24h-Messung, sonst 12h, sonst 6h, sonst historisch."""
+    ls = v.get("letzter_stand")
+    if ls and ls["aufrufe"] >= 50 and ls["alter_h"] >= 20:
+        return "aktuell", ls   # aktueller vidIQ-Stand (tägliche Steuerung)
     for mk in (24, 12, 6, "historisch"):
         for m in v["messungen"]:
             if m.get("marke") == mk and not m.get("ausgefallen"):
@@ -84,7 +87,7 @@ def main(datum=None):
                  ("likes", "Likes"), ("kommentare", "Kommentare"), ("shares", "Shares"), ("likes_pro_100", "Likes je 100"),
                  ("engagement_pct", "Engagement %"), ("qi_avg", "Ø Qualitätsindex")):
         md.append(f"| {n} | {w[k] if w[k] is not None else 'n. v.'} | {vw[k] if vw[k] is not None else 'n. v.'} | {d(w[k], vw[k])} |")
-    md += ["", "Nicht verfügbar über Metricool: Speicherungen, Follower je Video, 3-Sekunden-Absprung, Zuschauerbindung im Verlauf, Einnahmen.",
+    md += ["", "Nicht verfügbar: Speicherungen, Follower je Video, 3-Sekunden-Absprung, Zuschauerbindung im Verlauf, Einnahmen.",
            "", "## Top 3", "| Video | Marke | Aufrufe | Likes/100 | Kommentare | QI |", "|---|---|---|---|---|---|"] + [zeile(r) for r in top[:3]]
     md += ["", "## Schwächste 3", "| Video | Marke | Aufrufe | Likes/100 | Kommentare | QI |", "|---|---|---|---|---|---|"] + [zeile(r) for r in top[-3:][::-1]]
     md += ["", "## Experimente", "(von der Sitzung ergänzt)", "", "## Maßnahmen nächste Woche", "(von der Sitzung ergänzt)",
