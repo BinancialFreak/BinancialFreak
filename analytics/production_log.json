@@ -1738,6 +1738,53 @@
    "titel": "Solana: Hält die Basis, oder kommt der Ausbruch?",
    "geplant_utc": "2026-12-24T08:00:00Z",
    "manuell": true
+  },
+  {
+   "name": "ant_2412",
+   "thema": "Anthropic (12-Uhr-KI/Tech-Aktienvideo)",
+   "erstellt": "2026-12-24T09:30:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 134,
+   "laenge_s": 85.54,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.5,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": [
+    "hook",
+    "bigpct",
+    "save",
+    "vs",
+    "bigpct",
+    "bigpct",
+    "save",
+    "treffer",
+    "mascot",
+    "line",
+    "rsi",
+    "vs",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "marken",
+    "warn",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 88.7,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Anthropic: Plus 10,9 % – Rekord oder Rückfall?",
+   "geplant_utc": "2026-12-24T11:00:00Z",
+   "manuell": true,
+   "auswahlgrund": "Anthropic +10,9 % am 23.12. (laut Medien fast elf Prozent, kein klarer Grund genannt), Rekordschluss 155,07 $ am 18.12."
   }
  ]
 }
