@@ -1,0 +1,246 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · AP · SCHLUSS 23.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "DOW JONES",
+   "symbol": "D",
+   "farbe": "gruen",
+   "sub": "ZURÜCK ÜBER 50.000",
+   "sub_size": 54,
+   "sub_farbe": "gelb",
+   "p0": 49781.23,
+   "p1": 50106.46,
+   "nk": 0,
+   "einheit": "PKT",
+   "wort": 0
+  },
+  {
+   "typ": "bigpct",
+   "wert": 0.7,
+   "farbe": "gruen",
+   "pill": "SCHLUSS 23.12. · 50.106 PUNKTE",
+   "label": "LETZTE 9 HANDELSTAGE",
+   "serie": "tage24",
+   "wort": 10
+  },
+  {
+   "typ": "vs",
+   "frage": "AM MITTWOCH",
+   "a": "NVIDIA +4,4 %",
+   "b": "DOW JONES +0,65 %",
+   "wort": 20
+  },
+  {
+   "typ": "mascot",
+   "z1": "USA UND CHINA",
+   "z2": "6 MONATE VERLÄNGERT",
+   "size2": 54,
+   "wort": 27
+  },
+  {
+   "typ": "level",
+   "pill": "ERSTER SCHLUSS ÜBER 50.000",
+   "wert": "50.116",
+   "jetzt": "AM 06.02.2026",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "DAMALS REKORD",
+   "wort": 38
+  },
+  {
+   "typ": "vs",
+   "frage": "NUR 9 PUNKTE",
+   "a": "06.02.: 50.116",
+   "b": "23.12.: 50.106",
+   "wort": 50
+  },
+  {
+   "typ": "mascot",
+   "z1": "ÜBER 10 MONATE",
+   "z2": "FAST KEIN FORTSCHRITT",
+   "size2": 54,
+   "wort": 57
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 64
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "8 % UNTER REKORD",
+   "pill_farbe": "rot",
+   "hoch": "HOCH",
+   "jetzt": "50.106",
+   "achse": [
+    "AUG",
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "gruen",
+   "rot": false,
+   "serie": "tage90",
+   "wort": 72
+  },
+  {
+   "typ": "level",
+   "pill": "REKORDSCHLUSS VOM 05.08.",
+   "wert": "54.349",
+   "jetzt": "SCHLUSS 23.12.: 50.106",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "RUND 8 % ENTFERNT",
+   "wort": 82
+  },
+  {
+   "typ": "level",
+   "pill": "TIEFSTER SCHLUSS SEIT AUGUST",
+   "wert": "47.714",
+   "jetzt": "AM 15.12.2026",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "VON DA GING ES HOCH",
+   "wort": 89
+  },
+  {
+   "typ": "bigpct",
+   "wert": 5.0,
+   "farbe": "gruen",
+   "pill": "47.714 → 50.106 PUNKTE",
+   "label": "LETZTE 14 HANDELSTAGE",
+   "serie": "tage7",
+   "wort": 96
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 51,
+   "wort": 105
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "90 TAGE",
+   "pill": "DIE HÜRDE",
+   "farbe": "weiss",
+   "lauf": 1.0,
+   "marken_ab": 1.2,
+   "marken": [
+    {
+     "y": 50978.74,
+     "text": "50.979",
+     "sub": "50-TAGE-SCHNITT",
+     "farbe": "gelb"
+    }
+   ],
+   "wort": 116
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "ERHOLUNG LÄUFT",
+   "z2": "ÜBER DEN SCHNITT",
+   "fuss": "SCHLUSS > 51.000",
+   "wort": 128
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    52500.0,
+    51400.0
+   ],
+   "nk": 0,
+   "einheit": "PKT",
+   "wort": 137
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCKFALL",
+   "z2": "50.000 WAR EINE FALLE",
+   "fuss": "SCHLUSS < 49.500",
+   "wort": 141
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    48500.0,
+    47700.0
+   ],
+   "nk": 0,
+   "einheit": "PKT",
+   "wort": 149
+  },
+  {
+   "typ": "vs",
+   "frage": "HEUTE KURZER HANDEL",
+   "a": "START 15:30 UHR",
+   "b": "SCHLUSS 19:00 UHR",
+   "wort": 153
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "54.349",
+     "text": "REKORDSCHLUSS 05.08.",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "51.000",
+     "text": "AUSLÖSER ERHOLUNG",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "50.106",
+     "text": "SCHLUSS 23.12.",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "49.500",
+     "text": "AUSLÖSER RÜCKFALL",
+     "farbe": "rot"
+    },
+    {
+     "preis": "47.714",
+     "text": "TIEFSTER SCHLUSS 15.12.",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 163
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 171
+  },
+  {
+   "typ": "hook",
+   "name": "DOW JONES",
+   "symbol": "D",
+   "farbe": "gruen",
+   "sub": "51.000 ODER RÜCKFALL?",
+   "sub_size": 48,
+   "sub_farbe": "gelb",
+   "wort": 178
+  }
+ ]
+}
