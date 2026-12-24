@@ -1,0 +1,234 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 24.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "gruen",
+   "sub": "HÄLT DIE BASIS?",
+   "sub_size": 50,
+   "sub_farbe": "gelb",
+   "p0": 53.62,
+   "p1": 59.49,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "bigpct",
+   "wert": -35.0,
+   "farbe": "rot",
+   "pill": "SOL STRATEGIES · LAUT MEDIEN",
+   "label": "BESTAND SEIT SEPT. VERKAUFT",
+   "wort": 10
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKEN VOM 21.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 52.55,
+     "text": "52,55 $",
+     "sub": "BASIS-GRENZE",
+     "farbe": "gelb"
+    },
+    {
+     "y": 62.88,
+     "text": "62,88 $",
+     "sub": "ZIEL",
+     "farbe": "gruen"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "59,49 $",
+   "wort": 27
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "SOL · MARKE VOM 21.12.",
+   "zeilen": [
+    {
+     "text": "BASIS-GRENZE · 52,55 $",
+     "detail": "TIEF 22.12.: 56,95 $",
+     "ok": true
+    }
+   ],
+   "fuss": "BASIS GEHALTEN",
+   "wort": 41
+  },
+  {
+   "typ": "level",
+   "pill": "ZIEL BASIS",
+   "wert": "62,88 $",
+   "jetzt": "JETZT 59,49 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "NOCH NICHT ERREICHT",
+   "wort": 51
+  },
+  {
+   "typ": "bigpct",
+   "wert": 7.7,
+   "farbe": "gelb",
+   "pill": "VOLUMEN 2,75 MRD. $ IN 24 H",
+   "label": "DES MARKTWERTS GEHANDELT",
+   "wort": 60
+  },
+  {
+   "typ": "save",
+   "z1": "LIKE DALASSEN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 72
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-52% VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "123,93 $",
+   "jetzt": "59,49 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "cyan",
+   "rot": true,
+   "wort": 80
+  },
+  {
+   "typ": "rsi",
+   "wert": 48,
+   "wort": 92
+  },
+  {
+   "typ": "warn",
+   "z1": "NEUTRAL",
+   "z2": "NOCH NICHT ENTSCHIEDEN",
+   "wort": 97
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "57,77 $",
+   "jetzt": "JETZT 59,49 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KNAPP DARÜBER",
+   "wort": 108
+  },
+  {
+   "typ": "vs",
+   "frage": "SCHNITT VS. KURS",
+   "a": "SMA20 57,77 $",
+   "b": "KURS 59,49 $",
+   "wort": 124
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 48,
+   "z1": "BASIS",
+   "z2": "HÄLT",
+   "fuss": "ZIELE 62,88/66,30",
+   "wort": 133
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE BASIS",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    66.3,
+    62.88
+   ],
+   "nk": 2,
+   "wort": 146
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 29,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "ZIELE 49,34/47,02",
+   "wort": 155
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    49.34,
+    47.02
+   ],
+   "nk": 2,
+   "wort": 164
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "gelb",
+   "prozent": 23,
+   "z1": "AUS",
+   "z2": "BRUCH",
+   "fuss": "ZIELE 66,30/70,84",
+   "wort": 175
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gelb",
+   "richtung": "hoch",
+   "ziele": [
+    70.84,
+    66.3
+   ],
+   "nk": 2,
+   "wort": 184
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "63,51 $",
+     "text": "AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "59,49 $",
+     "text": "JETZT",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "52,55 $",
+     "text": "BASIS-GRENZE",
+     "farbe": "weiss"
+    }
+   ],
+   "wort": 197
+  },
+  {
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "gruen",
+   "sub": "BASIS ODER AUSBRUCH?",
+   "sub_size": 44,
+   "sub_farbe": "gelb",
+   "wort": 204
+  }
+ ]
+}
