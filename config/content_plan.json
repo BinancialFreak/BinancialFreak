@@ -50,7 +50,8 @@
      11
     ],
     "thema": "Solana",
-    "aktiv": true
+    "aktiv": false,
+    "gesperrt": "Solana läuft um 09:00 über die eigene Aufgabe \"Solana-Video Di+Do\""
    },
    {
     "slot": "ki_tech",
@@ -130,7 +131,8 @@
      11
     ],
     "thema": "Solana",
-    "aktiv": true
+    "aktiv": false,
+    "gesperrt": "Solana läuft um 09:00 über die eigene Aufgabe \"Solana-Video Di+Do\""
    },
    {
     "slot": "ki_tech",
@@ -1087,14 +1089,11 @@
   {
    "datum": "2026-12-24",
    "was": [
-    "Di aktie: 16:00 → 17:00",
-    "Di krypto_abend: 18:00 → 19:00"
-   ]
-  },
-  {
-   "datum": "2026-12-24",
-   "was": [
-    "keine Änderung nötig"
+    "Start des Sendeplans: Vormittagsvideo 9 → 10 Uhr",
+    "Sa Ethereum → Solana",
+    "So Bitcoin → TAGESAKTUELL",
+    "Aktienvideo am Wochenende pausiert (Börse zu)",
+    "Di Nachmittag 17 Uhr, Di Abend 19 Uhr"
    ]
   }
  ],
