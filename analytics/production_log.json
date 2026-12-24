@@ -1835,6 +1835,49 @@
    "geplant_utc": "2026-12-24T15:00:00Z",
    "manuell": true,
    "auswahlgrund": "Dow schloss am 23.12. erstmals seit 09.12. wieder über 50.000 Punkten (50.106, +0,65 %); verkürzter Handel an Heiligabend"
+  },
+  {
+   "name": "hyperliquid_2412",
+   "thema": "Hyperliquid (HYPE)",
+   "erstellt": "2026-12-24T15:41:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 86.2,
+   "szenen": 16,
+   "szenen_laenge_avg_s": 5.39,
+   "hook_typ": "zahl",
+   "animationen": [
+    "hook",
+    "chartmarken",
+    "treffer",
+    "save",
+    "domino",
+    "bigpct",
+    "bigpct",
+    "bigpct",
+    "rsi",
+    "level",
+    "save",
+    "szenario",
+    "szenario",
+    "ziele",
+    "marken",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 86.2,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Hyperliquid hat mein Ziel getroffen – schafft es jetzt auch die 70?",
+   "geplant_utc": "2026-12-24T17:00:00Z",
+   "manuell": true,
+   "cta_typ": "kommentar"
   }
  ]
 }
