@@ -1691,6 +1691,53 @@
    "geplant_utc": "2026-12-23T15:00:00Z",
    "manuell": true,
    "auswahlgrund": "Weihnachtsrally, 26.000er-Marke, letzter Xetra-Handelstag vor Weihnachten, alle 40 Werte am Mittag im Plus"
+  },
+  {
+   "name": "sol_2412",
+   "thema": "Solana",
+   "erstellt": "2026-12-24T06:10:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 136,
+   "laenge_s": 92.24,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 4.61,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "animationen": [
+    "hook",
+    "bigpct",
+    "chartmarken",
+    "treffer",
+    "level",
+    "bigpct",
+    "save",
+    "line",
+    "rsi",
+    "warn",
+    "level",
+    "vs",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "marken",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "frage_mit_kurs",
+   "qualitaetsindex": 88.7,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Solana: Hält die Basis, oder kommt der Ausbruch?",
+   "geplant_utc": "2026-12-24T08:00:00Z",
+   "manuell": true
   }
  ]
 }
