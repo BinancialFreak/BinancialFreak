@@ -2045,7 +2045,31 @@
    "geplant_utc": "2026-12-25T17:00:00Z",
    "manuell": true,
    "vorbild": "watchlist_algo_20261205",
-   "auswahlgrund": "ALGO -4,6% 24h (stärkste Bewegung unter bevorzugten Coins, kein starker Einzel-Anlass gefunden; BTC/Solana/Hyperliquid in den letzten 3 Tagen bereits verwendet); Ziel 2 der Analyse vom 16.12. an Heiligabend erreicht (11,19 Cent), seither Rückfall auf 10,6 Cent"
+   "auswahlgrund": "ALGO -4,6% 24h (stärkste Bewegung unter bevorzugten Coins, kein starker Einzel-Anlass gefunden; BTC/Solana/Hyperliquid in den letzten 3 Tagen bereits verwendet); Ziel 2 der Analyse vom 16.12. an Heiligabend erreicht (11,19 Cent), seither Rückfall auf 10,6 Cent",
+   "nur_website": true
+  },
+  {
+   "name": "xrp_2512",
+   "thema": "XRP",
+   "erstellt": "2026-12-25T16:06:00Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 72.94,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 3.65,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "frage",
+   "qualitaetsindex": 92.1,
+   "experiment": null,
+   "titel": "Holt sich XRP seine Basis zurück?",
+   "geplant_utc": "2026-12-25T17:00:00Z",
+   "manuell": true,
+   "vorbild": "xrp_0812",
+   "auswahlgrund": "Nutzerwunsch: ALGO nur für Website, XRP stattdessen für TikTok (krypto_abend-Slot). Erholung seit Tief 22.12. (+9%), RSI 38->53, Ziel 1 (0,83 $) der Analyse vom 19./20.12. nur noch 2 Cent entfernt."
   }
  ]
 }
