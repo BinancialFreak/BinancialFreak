@@ -1,0 +1,215 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 25.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "NUR 400 $ ZUR WENDE",
+   "sub_size": 42,
+   "sub_farbe": "gelb",
+   "p0": 47744,
+   "p1": 49752,
+   "nk": 0,
+   "einheit": "$"
+  },
+  {
+   "wort": 13,
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 06.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 46796,
+     "text": "46.796 $",
+     "sub": "ZIEL",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "49.752 $"
+  },
+  {
+   "wort": 22,
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "BTC · MARKE VOM 06.12.",
+   "zeilen": [
+    {
+     "text": "ZIEL 46.796 $",
+     "detail": "HEUTE: 49.752 $",
+     "ok": true
+    }
+   ],
+   "fuss": "1 VON 1 ERFÜLLT"
+  },
+  {
+   "wort": 31,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 42,
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "162,6 MIO. $",
+     "text": "SHORTS IN 24 STUNDEN ZWANGSLIQUIDIERT"
+    },
+    {
+     "preis": "73 %",
+     "text": "DAVON WETTEN AUF FALLENDE KURSE"
+    }
+   ]
+  },
+  {
+   "wort": 58,
+   "typ": "bigpct",
+   "wert": 73,
+   "farbe": "gruen",
+   "pill": "162,6 MIO. $ LIQUIDIERT",
+   "label": "DAVON WAREN SHORTS"
+  },
+  {
+   "wort": 65,
+   "typ": "warn",
+   "z1": "USA UND CHINA",
+   "z2": "HANDELSPAUSE VERLÄNGERT"
+  },
+  {
+   "wort": 77,
+   "typ": "bigpct",
+   "wert": 4.2,
+   "farbe": "gruen",
+   "pill": "49.752 $ JETZT",
+   "label": "IN 24 STUNDEN"
+  },
+  {
+   "wort": 88,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-42% VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "86.205 $",
+   "jetzt": "49.752 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "orange",
+   "rot": true
+  },
+  {
+   "wort": 97,
+   "typ": "rsi",
+   "wert": 53
+  },
+  {
+   "wort": 106,
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "46.597 $",
+   "jetzt": "JETZT 49.752 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KLAR DARÜBER"
+  },
+  {
+   "wort": 116,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 124,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 50,
+   "z1": "DIE",
+   "z2": "WENDE",
+   "fuss": "ÜBER 50.125 $ · ZIEL 51.918 $"
+  },
+  {
+   "wort": 136,
+   "typ": "ziele",
+   "pill": "ZIELE WENDE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    51918,
+    54207
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 141,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 30,
+   "z1": "SEITWÄRTS",
+   "z2": "ZWISCHEN DEN MARKEN",
+   "fuss": "46.796 $ BIS 50.125 $"
+  },
+  {
+   "wort": 152,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 20,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 41.796 $"
+  },
+  {
+   "wort": 160,
+   "typ": "ziele",
+   "pill": "ZIEL RÜCKFALL",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    36941
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 174,
+   "typ": "marken",
+   "titel": "DIE WICHTIGSTE MARKE",
+   "zeilen": [
+    {
+     "preis": "50.125 $",
+     "text": "ENTSCHEIDET ÜBER DIE WENDE",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "41.796 $",
+     "text": "DARUNTER DROHT DER RÜCKFALL",
+     "farbe": "weiss"
+    }
+   ]
+  },
+  {
+   "wort": 184,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "SCHAFFT ER DIE WENDE?",
+   "sub_size": 44,
+   "sub_farbe": "gelb"
+  }
+ ]
+}
