@@ -2023,6 +2023,29 @@
    "manuell": true,
    "vorbild": "tesla_0912",
    "auswahlgrund": "Fahrassistent seit 22.12. in Deutschland anerkannt; Auslieferungszahlen Q4 um den 02.01. erwartet (Konsens 477.000); Marken vom 09.12. geprüft; US-Börse am 25.12. geschlossen"
+  },
+  {
+   "name": "algo_2512",
+   "thema": "Algorand",
+   "erstellt": "2026-12-25T15:47:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 75.15,
+   "szenen": 17,
+   "szenen_laenge_avg_s": 4.42,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 91.0,
+   "experiment": null,
+   "titel": "Hält Algorand den Boden, oder kommt jetzt der Rückfall?",
+   "geplant_utc": "2026-12-25T17:00:00Z",
+   "manuell": true,
+   "vorbild": "watchlist_algo_20261205",
+   "auswahlgrund": "ALGO -4,6% 24h (stärkste Bewegung unter bevorzugten Coins, kein starker Einzel-Anlass gefunden; BTC/Solana/Hyperliquid in den letzten 3 Tagen bereits verwendet); Ziel 2 der Analyse vom 16.12. an Heiligabend erreicht (11,19 Cent), seither Rückfall auf 10,6 Cent"
   }
  ]
 }
