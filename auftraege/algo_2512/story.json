@@ -1,0 +1,205 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 25.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "ALGO",
+   "symbol": "A",
+   "farbe": "cyan",
+   "sub": "-4,6 % HEUTE",
+   "sub_size": 52,
+   "sub_farbe": "rot",
+   "p0": 0.1119,
+   "p1": 0.106,
+   "nk": 4,
+   "einheit": "$"
+  },
+  {
+   "wort": 7,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "NÄCHSTE MARKE"
+  },
+  {
+   "wort": 15,
+   "typ": "bigpct",
+   "wert": 4.6,
+   "farbe": "rot",
+   "pill": "24 STUNDEN",
+   "label": "JETZT 10,6 CENT"
+  },
+  {
+   "wort": 32,
+   "typ": "vs",
+   "frage": "HEUTE · 24 STUNDEN",
+   "a": "ALGO -4,6 %",
+   "b": "MARKT -2,4 %"
+  },
+  {
+   "wort": 45,
+   "typ": "chartmarken",
+   "titel": "NEUNZIG TAGE",
+   "pill": "HOCH 13,6 / TIEF 7,2",
+   "pill_farbe": "cyan",
+   "farbe": "rot",
+   "marken": [
+    {
+     "y": 0.1248,
+     "text": "12,5 CENT",
+     "sub": "AUSBRUCH",
+     "farbe": "gelb"
+    },
+    {
+     "y": 0.0913,
+     "text": "9,1 CENT",
+     "sub": "BODEN",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "10,6 CENT"
+  },
+  {
+   "wort": 60,
+   "typ": "rsi",
+   "wert": 54
+  },
+  {
+   "wort": 68,
+   "typ": "marken",
+   "titel": "MEINE MARKEN",
+   "zeilen": [
+    {
+     "preis": "10,4 CENT",
+     "text": "ZIEL 1 · 16.12.",
+     "farbe": "grau"
+    },
+    {
+     "preis": "11,1 CENT",
+     "text": "ZIEL 2 · 16.12.",
+     "farbe": "grau"
+    }
+   ]
+  },
+  {
+   "wort": 83,
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "ALGO · MARKEN VOM 16.12.",
+   "zeilen": [
+    {
+     "text": "ZIEL 1 · 10,4 CENT",
+     "detail": "ERREICHT 20.12.",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 2 · 11,1 CENT",
+     "detail": "ERREICHT 24.12. · 11,2 CENT",
+     "ok": true
+    }
+   ],
+   "fuss": "2 VON 2 ERFÜLLT"
+  },
+  {
+   "wort": 99,
+   "typ": "domino",
+   "pill": "AHA-DETAIL",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "8 TAGE",
+     "text": "BIS ZIEL 1"
+    },
+    {
+     "preis": "2 VON 2",
+     "text": "MARKEN GETROFFEN"
+    }
+   ]
+  },
+  {
+   "wort": 111,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 50,
+   "z1": "DER",
+   "z2": "BODEN",
+   "fuss": "ZONE 9,1-12,5 CENT"
+  },
+  {
+   "wort": 123,
+   "typ": "ziele",
+   "pill": "ZIEL BODEN",
+   "richtung": "hoch",
+   "ziele": [
+    12.5
+   ],
+   "nk": 1
+  },
+  {
+   "wort": 127,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 28,
+   "z1": "AUS-",
+   "z2": "BRUCH",
+   "fuss": "AUSLÖSER: SCHLUSS > 12,5 CENT"
+  },
+  {
+   "wort": 137,
+   "typ": "ziele",
+   "pill": "ZIEL AUSBRUCH",
+   "richtung": "hoch",
+   "ziele": [
+    13.6
+   ],
+   "nk": 1
+  },
+  {
+   "wort": 147,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 22,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 9,1 CENT"
+  },
+  {
+   "wort": 158,
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "richtung": "runter",
+   "ziele": [
+    8.3,
+    7.2
+   ],
+   "nk": 1
+  },
+  {
+   "wort": 168,
+   "typ": "level",
+   "pill": "ENTSCHEIDENDE MARKE",
+   "wert": "9,1 CENT",
+   "jetzt": "JETZT 10,6 CENT",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "DARUNTER BODEN GEFÄHRDET"
+  },
+  {
+   "wort": 188,
+   "typ": "final",
+   "z1": "BODEN ODER",
+   "z2": "RÜCKFALL?",
+   "pills": [
+    "1 · BODEN 50 %",
+    "2 · AUSBRUCH 28 %",
+    "3 · RÜCKFALL 22 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
