@@ -1,0 +1,244 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · ELECTRIVE · TRADINGKEY · 24.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "TESLA",
+   "symbol": "T",
+   "farbe": "gruen",
+   "sub": "AKTIE BEWEGT SICH KAUM?",
+   "sub_size": 46,
+   "sub_farbe": "gelb",
+   "p0": 391.54,
+   "p1": 393.52,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "TESLA · 90 TAGE",
+   "pill": "SCHLUSS 24.12.",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 391.54,
+     "text": "391,54 $",
+     "sub": "VOR DER FREIGABE",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "393,52 $",
+   "wort": 12
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "TESLA · MARKEN VOM 09.12.",
+   "zeilen": [
+    {
+     "text": "ERHOLUNG · ZIEL 389 $",
+     "detail": "SCHLUSS 18.12.: 393,33 $",
+     "ok": true
+    },
+    {
+     "text": "ABVERKAUF · ZIEL 338 $",
+     "detail": "TIEF SEITHER: 343,60 $",
+     "ok": false
+    }
+   ],
+   "fuss": "1 ERREICHT · 1 VERFEHLT",
+   "wort": 25
+  },
+  {
+   "typ": "level",
+   "pill": "ERHOLUNG VOM 09.12.",
+   "wert": "388,94 $",
+   "jetzt": "SCHLUSS 18.12.: 393,33 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "ZIEL ERREICHT",
+   "wort": 32
+  },
+  {
+   "typ": "vs",
+   "frage": "EHRLICH GEWICHTET",
+   "a": "ERHOLUNG 45 %: RICHTIG",
+   "b": "ABVERKAUF 55 %: FALSCH",
+   "wort": 43
+  },
+  {
+   "typ": "warn",
+   "z1": "FAHRER BLEIBT",
+   "z2": "VERANTWORTLICH",
+   "z3": "NUR EIN ASSISTENZSYSTEM",
+   "wort": 49
+  },
+  {
+   "typ": "mascot",
+   "z1": "DAS ÜBERSEHEN VIELE",
+   "z2": "REKORDJAHR IN SICHT?",
+   "size2": 54,
+   "wort": 62
+  },
+  {
+   "typ": "vs",
+   "frage": "AUTOS IM QUARTAL",
+   "a": "ERWARTET: 477.000",
+   "b": "VOR EINEM JAHR: 418.227",
+   "wort": 74
+  },
+  {
+   "typ": "domino",
+   "pill": "JAHRESREKORD AUS 2023",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "1,809 MIO.",
+     "text": "BISHERIGER REKORD"
+    },
+    {
+     "preis": "1,802 MIO.",
+     "text": "2026 LAUT SCHÄTZUNG"
+    }
+   ],
+   "wort": 80
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 89
+  },
+  {
+   "typ": "bigpct",
+   "wert": 13.1,
+   "farbe": "gruen",
+   "pill": "SEIT SCHLUSS 10.12.",
+   "label": "347,87 $ → 393,52 $",
+   "wort": 97
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 55,
+   "wort": 109
+  },
+  {
+   "typ": "level",
+   "pill": "50-TAGE-SCHNITT",
+   "wert": "382,97 $",
+   "jetzt": "SCHLUSS 24.12.: 393,52 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KURS LIEGT DARÜBER",
+   "wort": 120
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "ERHOLUNG",
+   "z2": "LÄUFT WEITER",
+   "fuss": "AUSLÖSER: SCHLUSS > 406 $",
+   "wort": 131
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER ERHOLUNG",
+   "wert": "406 $",
+   "jetzt": "SCHLUSS 24.12.: 393,52 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "HOCH VOM 21.12.",
+   "wort": 139
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE ERHOLUNG",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    433,
+    425
+   ],
+   "nk": 0,
+   "wort": 146
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 382 $",
+   "wort": 151
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER RÜCKFALL",
+   "wert": "382 $",
+   "jetzt": "SCHLUSS 24.12.: 393,52 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "UNTER DEM 50-TAGE-SCHNITT",
+   "wort": 157
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    366,
+    348
+   ],
+   "nk": 0,
+   "wort": 164
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE NÄCHSTEN MARKEN",
+   "zeilen": [
+    {
+     "preis": "406 $",
+     "text": "ERHOLUNG AB SCHLUSS DARÜBER",
+     "farbe": "gruen",
+     "hl": true
+    },
+    {
+     "preis": "UM 2. JANUAR",
+     "text": "AUSLIEFERUNGEN ERWARTET",
+     "farbe": "gelb"
+    },
+    {
+     "preis": "382 $",
+     "text": "RÜCKFALL AB SCHLUSS DARUNTER",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 169
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 183
+  },
+  {
+   "typ": "hook",
+   "name": "TESLA",
+   "symbol": "T",
+   "farbe": "gruen",
+   "sub": "REKORD ODER ENTTÄUSCHUNG?",
+   "sub_size": 42,
+   "sub_farbe": "gelb",
+   "wort": 190
+  }
+ ]
+}
