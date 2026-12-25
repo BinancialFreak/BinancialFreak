@@ -1878,6 +1878,53 @@
    "geplant_utc": "2026-12-24T17:00:00Z",
    "manuell": true,
    "cta_typ": "kommentar"
+  },
+  {
+   "name": "bitcoin_2512",
+   "thema": "Bitcoin (BTC)",
+   "erstellt": "2026-12-25T06:46:00Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": 1.1,
+   "laenge_s": 86.82,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.57,
+   "hook_typ": "frage",
+   "animationen": [
+    "hook",
+    "chartmarken",
+    "treffer",
+    "save",
+    "domino",
+    "bigpct",
+    "warn",
+    "bigpct",
+    "line",
+    "rsi",
+    "level",
+    "save",
+    "szenario",
+    "ziele",
+    "szenario",
+    "szenario",
+    "ziele",
+    "marken",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "frage",
+   "qualitaetsindex": 93.8,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Nur 400 Dollar trennen Bitcoin heute von der Wende",
+   "geplant_utc": "2026-12-25T09:00:00Z",
+   "manuell": false,
+   "cta_typ": "like",
+   "vorbild": "solana_1209"
   }
  ]
 }
