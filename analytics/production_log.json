@@ -1925,6 +1925,53 @@
    "manuell": false,
    "cta_typ": "like",
    "vorbild": "solana_1209"
+  },
+  {
+   "name": "amd_2512",
+   "thema": "AMD (KI/Tech)",
+   "erstellt": "2026-12-25T09:12:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 90.73,
+   "szenen": 18,
+   "szenen_laenge_avg_s": 5.04,
+   "hook_typ": "zahl",
+   "animationen": [
+    "hook",
+    "chartmarken",
+    "treffer",
+    "save",
+    "domino",
+    "bigpct",
+    "line",
+    "bigpct",
+    "rsi",
+    "level",
+    "level",
+    "szenario",
+    "ziele",
+    "szenario",
+    "ziele",
+    "marken",
+    "warn",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 85.7,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Kippt ein Chipgesetz AMD, oder hält die Marke?",
+   "geplant_utc": "2026-12-25T11:00:00Z",
+   "manuell": true,
+   "cta_typ": "kommentar",
+   "vorbild": "nvidia_1612",
+   "auswahlgrund": "Chip-Exportgesetz (Kongress einstimmig, Trump unentschieden), AMD 22.12. minus 5,8 %; US-Börsen am 25.12. geschlossen; CES 06.01.; Marken vom 19.12. geprüft"
   }
  ]
 }
