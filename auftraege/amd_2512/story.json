@@ -1,0 +1,222 @@
+{
+ "nachlauf": 1.8,
+ "quelle": "QUELLE: YAHOO FINANCE · STAND 24.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "AMD",
+   "symbol": "A",
+   "farbe": "rot",
+   "sub": "MINUS 6% IN 4 TAGEN",
+   "sub_size": 56,
+   "sub_farbe": "rot",
+   "p0": 512.84,
+   "p1": 481.1,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM SAMSTAG",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 494.03,
+     "text": "494,03 $",
+     "sub": "SCHNITT 50 TAGE",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "481,10 $",
+   "wort": 10
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "AMD · MARKEN VOM SAMSTAG",
+   "zeilen": [
+    {
+     "text": "SCHLUSS UNTER 494,03 $",
+     "detail": "AM 22.12.: 475,64 $",
+     "ok": true
+    },
+    {
+     "text": "RÜCKFALLZIEL · 450 $",
+     "detail": "TIEF SEITHER: 475,64 $",
+     "ok": false
+    }
+   ],
+   "fuss": "1 ERFÜLLT · 1 OFFEN",
+   "wort": 21
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 35
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "OHNE GEGENSTIMME",
+     "text": "KONGRESS BESCHLIESST GESETZ"
+    },
+    {
+     "preis": "UNTERSCHRIFT OFFEN",
+     "text": "TRUMP: WIR WERDEN SEHEN"
+    }
+   ],
+   "wort": 46
+  },
+  {
+   "typ": "bigpct",
+   "wert": -5.8,
+   "farbe": "rot",
+   "pill": "DIENSTAG 22.12. · 1 TAG",
+   "label": "504,94 $ → 475,64 $",
+   "wort": 62
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "−26 % VOM HOCH",
+   "hoch": "649,42 $",
+   "jetzt": "481,10 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "magenta",
+   "rot": true,
+   "wort": 76
+  },
+  {
+   "typ": "bigpct",
+   "wert": -25.9,
+   "farbe": "rot",
+   "pill": "SEIT DEM HOCH VOM 06.10.",
+   "label": "649,42 $ → 481,10 $",
+   "serie": "tage90",
+   "wort": 85
+  },
+  {
+   "typ": "rsi",
+   "wert": 52,
+   "wort": 94
+  },
+  {
+   "typ": "level",
+   "pill": "50-TAGE-SCHNITT",
+   "pill_farbe": "cyan",
+   "wert": "485,44 $",
+   "jetzt": "KURS 481,10 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "KNAPP DARUNTER",
+   "wort": 107
+  },
+  {
+   "typ": "level",
+   "pill": "20-TAGE-SCHNITT",
+   "pill_farbe": "cyan",
+   "wert": "453,83 $",
+   "jetzt": "KURS 481,10 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "NOCH DARÜBER",
+   "wort": 116
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "rot",
+   "prozent": 55,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 470 $",
+   "wort": 125
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    450,
+    425
+   ],
+   "nk": 0,
+   "wort": 140
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 45,
+   "z1": "ERHO-",
+   "z2": "LUNG",
+   "fuss": "AUSLÖSER: SCHLUSS > 495 $",
+   "wort": 145
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE ERHOLUNG",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    540,
+    515
+   ],
+   "nk": 0,
+   "wort": 159
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE NÄCHSTEN MARKEN",
+   "zeilen": [
+    {
+     "preis": "495 $",
+     "text": "ERHOLUNG AB SCHLUSS DARÜBER",
+     "farbe": "gruen",
+     "hl": true
+    },
+    {
+     "preis": "6. JANUAR",
+     "text": "CES LAS VEGAS",
+     "farbe": "gelb"
+    },
+    {
+     "preis": "470 $",
+     "text": "RÜCKFALL AB SCHLUSS DARUNTER",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 164
+  },
+  {
+   "typ": "warn",
+   "z1": "OB TRUMP UNTERSCHREIBT",
+   "z2": "IST OFFEN",
+   "z3": "DAS DREHT DAS BILD SCHNELL",
+   "wort": 178
+  },
+  {
+   "typ": "hook",
+   "name": "AMD",
+   "symbol": "A",
+   "farbe": "rot",
+   "sub": "HÄLT DIE MARKE?",
+   "sub_size": 60,
+   "sub_farbe": "gelb",
+   "wort": 190
+  }
+ ]
+}
