@@ -1,0 +1,244 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 25.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "XRP",
+   "symbol": "X",
+   "farbe": "cyan",
+   "sub": "HOLT ER SICH DIE BASIS?",
+   "sub_size": 44,
+   "sub_farbe": "gelb",
+   "p0": 0.743,
+   "p1": 0.8099,
+   "nk": 4,
+   "einheit": "$"
+  },
+  {
+   "wort": 6,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "NÄCHSTE MARKE"
+  },
+  {
+   "wort": 14,
+   "typ": "bigpct",
+   "wert": -1.0,
+   "farbe": "rot",
+   "pill": "0,81 $ JETZT",
+   "label": "24 STUNDEN"
+  },
+  {
+   "wort": 25,
+   "typ": "chartmarken",
+   "titel": "TIEF VOM 22.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 0.743,
+     "text": "0,74 $",
+     "sub": "TIEF",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "0,81 $"
+  },
+  {
+   "wort": 39,
+   "typ": "vs",
+   "frage": "HEUTE · 24 STUNDEN",
+   "a": "XRP -1,0 %",
+   "b": "MARKT -2,4 %"
+  },
+  {
+   "wort": 52,
+   "typ": "line",
+   "titel": "NEUNZIG TAGE",
+   "pill": "-48 % VOM HOCH",
+   "hoch": "1,55 $",
+   "jetzt": "0,81 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true
+  },
+  {
+   "wort": 65,
+   "typ": "rsi",
+   "wert": 53
+  },
+  {
+   "wort": 78,
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "XRP · MARKE VOM 19.12.",
+   "zeilen": [
+    {
+     "text": "SCHLUSS ÜBER 0,76 $",
+     "detail": "ERREICHT 19.12.",
+     "ok": true
+    }
+   ],
+   "fuss": "BESTÄTIGT"
+  },
+  {
+   "wort": 88,
+   "typ": "level",
+   "pill": "ZIEL OFFEN",
+   "wert": "0,83 $",
+   "jetzt": "JETZT 0,81 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "NUR NOCH 2 CENT"
+  },
+  {
+   "wort": 100,
+   "typ": "domino",
+   "pill": "AHA-DETAIL",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "1,7 MRD. $",
+     "text": "TÄGLICHES VOLUMEN"
+    },
+    {
+     "preis": "3 %",
+     "text": "DER MARKTKAPITALISIERUNG"
+    }
+   ]
+  },
+  {
+   "wort": 115,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 123,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 30,
+   "z1": "DIE",
+   "z2": "BASIS",
+   "fuss": "SCHLUSS ÜBER 76 CENT"
+  },
+  {
+   "wort": 134,
+   "typ": "ziele",
+   "pill": "ZIELE BASIS",
+   "richtung": "hoch",
+   "ziele": [
+    0.83,
+    0.89
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 139,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 50,
+   "z1": "DER",
+   "z2": "RÜCKFALL",
+   "fuss": "SCHLUSS UNTER 70 CENT"
+  },
+  {
+   "wort": 149,
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "richtung": "runter",
+   "ziele": [
+    0.66,
+    0.63
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 154,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "gelb",
+   "prozent": 20,
+   "z1": "DER",
+   "z2": "AUSBRUCH",
+   "fuss": "SCHLUSS ÜBER 89 CENT"
+  },
+  {
+   "wort": 164,
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "richtung": "hoch",
+   "ziele": [
+    0.89,
+    0.93
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 169,
+   "typ": "level",
+   "pill": "ENTSCHEIDEND",
+   "wert": "0,70 $",
+   "jetzt": "JETZT 0,81 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "DARUNTER BASIS WEG"
+  },
+  {
+   "wort": 181,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "0,93 $",
+     "text": "AUSBRUCH-ZIEL",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "0,83 $",
+     "text": "BASIS-ZIEL",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "0,81 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "0,70 $",
+     "text": "BASIS WEG",
+     "farbe": "rot",
+     "hl": true
+    },
+    {
+     "preis": "0,63 $",
+     "text": "RÜCKFALL-ZIEL",
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 188,
+   "typ": "final",
+   "z1": "HÄLT DIE BASIS",
+   "z2": "ODER RÜCKFALL?",
+   "pills": [
+    "1 · BASIS 30 %",
+    "2 · RÜCKFALL 50 %",
+    "3 · AUSBRUCH 20 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
