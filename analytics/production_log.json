@@ -1972,6 +1972,57 @@
    "cta_typ": "kommentar",
    "vorbild": "nvidia_1612",
    "auswahlgrund": "Chip-Exportgesetz (Kongress einstimmig, Trump unentschieden), AMD 22.12. minus 5,8 %; US-Börsen am 25.12. geschlossen; CES 06.01.; Marken vom 19.12. geprüft"
+  },
+  {
+   "name": "tesla_2512",
+   "thema": "Tesla (SpaceX/Tesla)",
+   "erstellt": "2026-12-25T13:44:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 89.67,
+   "szenen": 22,
+   "szenen_laenge_avg_s": 4.08,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "animationen": [
+    "hook",
+    "chartmarken",
+    "treffer",
+    "level",
+    "vs",
+    "warn",
+    "mascot",
+    "vs",
+    "domino",
+    "save",
+    "bigpct",
+    "rsi",
+    "level",
+    "szenario",
+    "level",
+    "ziele",
+    "szenario",
+    "level",
+    "ziele",
+    "marken",
+    "warn",
+    "hook"
+   ],
+   "musikstil": "standard",
+   "cover_typ": "frage",
+   "qualitaetsindex": 90.2,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Tesla-Freigabe in Deutschland: Warum steigt die Aktie kaum?",
+   "geplant_utc": "2026-12-25T15:00:00Z",
+   "manuell": true,
+   "vorbild": "tesla_0912",
+   "auswahlgrund": "Fahrassistent seit 22.12. in Deutschland anerkannt; Auslieferungszahlen Q4 um den 02.01. erwartet (Konsens 477.000); Marken vom 09.12. geprüft; US-Börse am 25.12. geschlossen"
   }
  ]
 }
