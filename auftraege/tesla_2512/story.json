@@ -19,7 +19,7 @@
   {
    "typ": "chartmarken",
    "titel": "TESLA · 90 TAGE",
-   "pill": "SCHLUSS 24.12.",
+   "pill": "24.12.: 393,52 $",
    "pill_farbe": "cyan",
    "farbe": "weiss",
    "marken": [
@@ -31,7 +31,6 @@
     }
    ],
    "marken_ab": 1.0,
-   "jetzt": "393,52 $",
    "wort": 12
   },
   {
@@ -47,7 +46,7 @@
     {
      "text": "ABVERKAUF · ZIEL 338 $",
      "detail": "TIEF SEITHER: 343,60 $",
-     "ok": false
+     "ok": "nein"
     }
    ],
    "fuss": "1 ERREICHT · 1 VERFEHLT",
@@ -57,7 +56,7 @@
    "typ": "level",
    "pill": "ERHOLUNG VOM 09.12.",
    "wert": "388,94 $",
-   "jetzt": "SCHLUSS 18.12.: 393,33 $",
+   "jetzt": "18.12.: 393,33 $",
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "ZIEL ERREICHT",
@@ -131,7 +130,7 @@
    "typ": "level",
    "pill": "50-TAGE-SCHNITT",
    "wert": "382,97 $",
-   "jetzt": "SCHLUSS 24.12.: 393,52 $",
+   "jetzt": "KURS 393,52 $",
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "KURS LIEGT DARÜBER",
@@ -151,7 +150,7 @@
    "typ": "level",
    "pill": "AUSLÖSER ERHOLUNG",
    "wert": "406 $",
-   "jetzt": "SCHLUSS 24.12.: 393,52 $",
+   "jetzt": "KURS 393,52 $",
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "HOCH VOM 21.12.",
@@ -183,10 +182,10 @@
    "typ": "level",
    "pill": "AUSLÖSER RÜCKFALL",
    "wert": "382 $",
-   "jetzt": "SCHLUSS 24.12.: 393,52 $",
+   "jetzt": "KURS 393,52 $",
    "farbe": "rot",
    "richtung": "runter",
-   "text": "UNTER DEM 50-TAGE-SCHNITT",
+   "text": "UNTER 50-TAGE-SCHNITT",
    "wort": 157
   },
   {
@@ -212,7 +211,7 @@
      "hl": true
     },
     {
-     "preis": "UM 2. JANUAR",
+     "preis": "UM 2.1.",
      "text": "AUSLIEFERUNGEN ERWARTET",
      "farbe": "gelb"
     },
