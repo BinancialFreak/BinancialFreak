@@ -2070,6 +2070,33 @@
    "manuell": true,
    "vorbild": "xrp_0812",
    "auswahlgrund": "Nutzerwunsch: ALGO nur für Website, XRP stattdessen für TikTok (krypto_abend-Slot). Erholung seit Tief 22.12. (+9%), RSI 38->53, Ziel 1 (0,83 $) der Analyse vom 19./20.12. nur noch 2 Cent entfernt."
+  },
+  {
+   "name": "solana_2612",
+   "thema": "Solana",
+   "erstellt": "2026-12-26T06:48:35Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": 1.1,
+   "laenge_s": 72.8,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 3.83,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": 90,
+   "musikstil": "v2",
+   "cover_typ": 88,
+   "qualitaetsindex": 91.8,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Solana: Basis oder Ausbruch?",
+   "geplant_utc": "2026-12-26T09:00:00Z",
+   "manuell": true,
+   "vorbild": "solana_1209"
   }
  ]
 }
