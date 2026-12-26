@@ -1,0 +1,267 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: COINGECKO · STAND 26.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "magenta",
+   "sub": "-3,1% IN 24H",
+   "sub_farbe": "rot",
+   "p0": 61.79,
+   "p1": 59.88,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 11,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 21,
+   "typ": "chartmarken",
+   "titel": "90 TAGE",
+   "pill": "-51% VOM HOCH",
+   "pill_farbe": "rot",
+   "farbe": "magenta",
+   "marken": [
+    {
+     "y": 52.55,
+     "text": "52,55 $",
+     "sub": "BASIS-GRENZE",
+     "farbe": "gelb"
+    },
+    {
+     "y": 63.51,
+     "text": "63,51 $",
+     "sub": "AUSBRUCH",
+     "farbe": "gruen"
+    }
+   ],
+   "marken_ab": 1.2,
+   "hoch": "122,50 $",
+   "jetzt": "59,88 $"
+  },
+  {
+   "wort": 34,
+   "typ": "rsi",
+   "wert": 49
+  },
+  {
+   "wort": 46,
+   "typ": "bigpct",
+   "wert": 0.7,
+   "farbe": "gruen",
+   "pill": "59,49 $ · VOR 2 TAGEN",
+   "label": "SEIT LETZTEM VIDEO"
+  },
+  {
+   "wort": 58,
+   "typ": "level",
+   "pill": "ZIEL AUS LETZTEM VIDEO",
+   "wert": "62,88 $",
+   "jetzt": "JETZT 59,88 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "NOCH OFFEN"
+  },
+  {
+   "wort": 68,
+   "typ": "bigpct",
+   "wert": 1.9,
+   "farbe": "cyan",
+   "pill": "24H-VOLUMEN",
+   "label": "MILLIARDEN DOLLAR GEHANDELT"
+  },
+  {
+   "wort": 79,
+   "typ": "level",
+   "pill": "VOLUMEN VS. MARKTKAP.",
+   "wert": "5,3 %",
+   "jetzt": "UNGEWÖHNLICH HOCH",
+   "farbe": "cyan",
+   "richtung": "hoch",
+   "text": "FÜR EINEN RUHIGEN TAG"
+  },
+  {
+   "wort": 90,
+   "typ": "elliott",
+   "punkte": [
+    [
+     170,
+     950
+    ],
+    [
+     330,
+     420
+    ],
+    [
+     520,
+     1030
+    ],
+    [
+     720,
+     460
+    ],
+    [
+     900,
+     900
+    ]
+   ],
+   "labels": [
+    {
+     "text": "T5",
+     "x": 330,
+     "y": 395,
+     "t": 0.6
+    },
+    {
+     "text": "HA",
+     "x": 520,
+     "y": 1005,
+     "t": 1.0
+    },
+    {
+     "text": "JETZT",
+     "x": 900,
+     "y": 875,
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "wort": 106,
+   "typ": "save",
+   "z1": "DEINE MEINUNG?",
+   "z2": "SCHREIB'S IN DIE KOMMENTARE"
+  },
+  {
+   "wort": 111,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 48,
+   "z1": "BASIS",
+   "z2": "HÄLT",
+   "fuss": "ZIELE 62,88/66,30"
+  },
+  {
+   "wort": 118,
+   "typ": "ziele",
+   "pill": "ZIELE BASIS",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    62.88,
+    66.3
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 126,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 25,
+   "z1": "AUS",
+   "z2": "BRUCH",
+   "fuss": "ZIELE 66,30/70,84"
+  },
+  {
+   "wort": 132,
+   "typ": "level",
+   "pill": "AUSBRUCH-AUSLÖSER",
+   "wert": "63,51 $",
+   "jetzt": "JETZT 59,88 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "TAGESSCHLUSS DARÜBER"
+  },
+  {
+   "wort": 137,
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gelb",
+   "richtung": "hoch",
+   "ziele": [
+    66.3,
+    70.84
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 145,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 27,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "ZIELE 49,34/47,02"
+  },
+  {
+   "wort": 156,
+   "typ": "domino",
+   "pill": "DOMINO-SZENARIO",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "52,55 $",
+     "text": "MARKE BRICHT"
+    },
+    {
+     "preis": "49,34 $",
+     "text": "NÄCHSTE MARKE"
+    },
+    {
+     "preis": "47,02 $",
+     "text": "ZWEITE MARKE"
+    }
+   ]
+  },
+  {
+   "wort": 164,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "63,51 $",
+     "text": "AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "62,88 $",
+     "text": "BASIS-ZIEL",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "59,88 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "52,55 $",
+     "text": "BASIS-GRENZE",
+     "farbe": "gelb",
+     "hl": true
+    }
+   ]
+  },
+  {
+   "wort": 178,
+   "typ": "final",
+   "z1": "BASIS ODER",
+   "z2": "AUSBRUCH?",
+   "pills": [
+    "1 · BASIS 48 %",
+    "2 · RÜCKFALL 27 %",
+    "3 · AUSBRUCH 25 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
