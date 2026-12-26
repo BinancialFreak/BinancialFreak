@@ -1,0 +1,256 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · MOTLEY FOOL · STAND 24.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "SPACEX",
+   "symbol": "S",
+   "farbe": "gruen",
+   "sub": "250 MRD. $ FÜR NVIDIA?",
+   "sub_size": 50,
+   "sub_farbe": "gelb",
+   "p0": 150.35,
+   "p1": 155.15,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKEN VOM 08.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 135.0,
+     "text": "135 $",
+     "sub": "AUSLÖSER ERHOLUNG",
+     "farbe": "gelb"
+    },
+    {
+     "y": 140.76,
+     "text": "140,76 $",
+     "sub": "ZIEL ERHOLUNG",
+     "farbe": "gruen"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "155,15 $",
+   "wort": 15
+  },
+  {
+   "typ": "warn",
+   "z1": "NICHT BESTÄTIGT",
+   "z2": "NUR EIN MEDIENBERICHT",
+   "z3": "UNGENANNTE QUELLE",
+   "wort": 27
+  },
+  {
+   "typ": "vs",
+   "frage": "AM MITTWOCH 23.12.",
+   "a": "SPACEX +3,0 %",
+   "b": "NVIDIA +4,4 %",
+   "wort": 31
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "SPACEX · MARKEN VOM 08.12.",
+   "zeilen": [
+    {
+     "text": "SCHLUSS ÜBER 135 $",
+     "detail": "AM 08.12.: 135,13 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL ERHOLUNG · 140,76 $",
+     "detail": "AM 11.12.: 144,76 $",
+     "ok": true
+    },
+    {
+     "text": "ABVERKAUF UNTER 127 $",
+     "detail": "TIEF SEITHER: 135,13 $",
+     "ok": "nein"
+    }
+   ],
+   "fuss": "2 ERREICHT · 1 VERFEHLT",
+   "wort": 41
+  },
+  {
+   "typ": "level",
+   "pill": "ZIEL ERHOLUNG",
+   "wert": "140,76 $",
+   "jetzt": "11.12.: 144,76 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "ZIEL ERREICHT",
+   "wort": 48
+  },
+  {
+   "typ": "vs",
+   "frage": "EHRLICH GEWICHTET",
+   "a": "ERHOLUNG 45 %: RICHTIG",
+   "b": "ABVERKAUF 55 %: FALSCH",
+   "wort": 59
+  },
+  {
+   "typ": "mascot",
+   "z1": "DAS ÜBERSEHEN VIELE",
+   "z2": "DIE GRÖSSENORDNUNG",
+   "size2": 46,
+   "wort": 65
+  },
+  {
+   "typ": "domino",
+   "pill": "GEPLANTE CHIPKÄUFE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "250 MRD. $",
+     "text": "LAUT BERICHT FÜR 2027"
+    },
+    {
+     "preis": "MEHR ALS DOPPELT",
+     "text": "NVIDIAS QUARTALSUMSATZ"
+    }
+   ],
+   "wort": 69
+  },
+  {
+   "typ": "vs",
+   "frage": "LAUT MOTLEY FOOL",
+   "a": "NVIDIA QUARTAL: 115,8 MRD. $",
+   "b": "SPACEX PLAN: 250 MRD. $",
+   "wort": 83
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 93
+  },
+  {
+   "typ": "bigpct",
+   "wert": 14.8,
+   "farbe": "gruen",
+   "pill": "SEIT SCHLUSS 08.12.",
+   "label": "135,13 $ → 155,15 $",
+   "wort": 101
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 62,
+   "wort": 114
+  },
+  {
+   "typ": "level",
+   "pill": "50-TAGE-SCHNITT",
+   "wert": "141,58 $",
+   "jetzt": "KURS 155,15 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KURS LIEGT DARÜBER",
+   "wort": 125
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "ERHOLUNG",
+   "z2": "LÄUFT WEITER",
+   "fuss": "AUSLÖSER: SCHLUSS > 160 $",
+   "wort": 137
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER ERHOLUNG",
+   "wert": "160 $",
+   "jetzt": "KURS 155,15 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "HOCH VOM 23.12.",
+   "wort": 145
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE ERHOLUNG",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    172,
+    165
+   ],
+   "nk": 0,
+   "wort": 152
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 150 $",
+   "wort": 157
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER RÜCKFALL",
+   "wert": "150 $",
+   "jetzt": "KURS 155,15 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "SCHLUSS VOM 22.12.: 150,35 $",
+   "wort": 163
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    147,
+    142
+   ],
+   "nk": 0,
+   "wort": 170
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE NÄCHSTEN MARKEN",
+   "zeilen": [
+    {
+     "preis": "160 $",
+     "text": "ERHOLUNG AB SCHLUSS DARÜBER",
+     "farbe": "gruen",
+     "hl": true
+    },
+    {
+     "preis": "155,15 $",
+     "text": "SCHLUSS 24.12.",
+     "farbe": "grau"
+    },
+    {
+     "preis": "150 $",
+     "text": "RÜCKFALL AB SCHLUSS DARUNTER",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 175
+  },
+  {
+   "typ": "hook",
+   "name": "SPACEX",
+   "symbol": "S",
+   "farbe": "gruen",
+   "sub": "CHIPBOOM ODER HEISSE LUFT?",
+   "sub_size": 44,
+   "sub_farbe": "gelb",
+   "wort": 182
+  }
+ ]
+}
