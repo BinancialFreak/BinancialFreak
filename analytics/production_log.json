@@ -2097,6 +2097,34 @@
    "geplant_utc": "2026-12-26T09:00:00Z",
    "manuell": true,
    "vorbild": "solana_1209"
+  },
+  {
+   "name": "spcx_2612",
+   "thema": "SpaceX",
+   "erstellt": "2026-12-26T09:12:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 80.97,
+   "szenen": 22,
+   "szenen_laenge_avg_s": 3.68,
+   "hook_typ": "zahl",
+   "cta_typ": "like",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 90.8,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "SpaceX: 250 Mrd. $ für Nvidia Chips – Chipboom oder heiße Luft?",
+   "geplant_utc": "2026-12-26T11:00:00Z",
+   "manuell": true,
+   "vorbild": "tesla_2512",
+   "auswahlgrund": "NYT-Bericht (laut Motley Fool/Benzinga, unbestätigt): SpaceX plant 2027 rund 250 Mrd. $ Nvidia Chips; SPCX +3,0 % und NVDA +4,4 % am 23.12.; Schluss 24.12. 155,15 $. Marken vom 08.12. geprüft (2 erreicht, 1 verfehlt). Wochenende, daher letzter Schluss Donnerstag."
   }
  ]
 }
