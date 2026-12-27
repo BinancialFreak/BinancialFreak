@@ -16,13 +16,13 @@
    "einheit": "$"
   },
   {
-   "wort": 12,
+   "wort": 14,
    "typ": "save",
    "z1": "VIDEO SPEICHERN!",
    "z2": "KEINE ANLAGEBERATUNG"
   },
   {
-   "wort": 22,
+   "wort": 24,
    "typ": "chartmarken",
    "titel": "MEINE MARKE VOM 25.12.",
    "pill": "90 TAGE",
@@ -40,7 +40,7 @@
    "jetzt": "49.210 $"
   },
   {
-   "wort": 34,
+   "wort": 36,
    "typ": "treffer",
    "pill": "TREFFERCHECK",
    "titel": "BTC · MARKE VOM 25.12.",
@@ -54,7 +54,7 @@
    "fuss": "NICHT BESTÄTIGT"
   },
   {
-   "wort": 45,
+   "wort": 47,
    "typ": "bigpct",
    "wert": -7.1,
    "farbe": "rot",
@@ -62,23 +62,27 @@
    "label": "ERSTMALS NACH ZWEI REKORDJAHREN"
   },
   {
-   "wort": 60,
+   "wort": 62,
    "typ": "line",
    "titel": "90 TAGE",
    "pill": "−43 % VOM HOCH",
    "hoch": "86.600 $",
    "jetzt": "49.210 $",
-   "achse": ["OKT", "NOV", "DEZ"],
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
    "farbe": "orange",
    "rot": true
   },
   {
-   "wort": 73,
+   "wort": 75,
    "typ": "rsi",
    "wert": 52
   },
   {
-   "wort": 84,
+   "wort": 86,
    "typ": "level",
    "pill": "DIE BASIS-SPANNE",
    "wert": "41.796 $",
@@ -88,14 +92,14 @@
    "text": "OBERGRENZE 51.403 $"
   },
   {
-   "wort": 95,
+   "wort": 97,
    "typ": "vs",
    "frage": "HEUTE · KRYPTOMARKT",
    "a": "BITCOIN +0,7 %",
    "b": "GESAMTMARKT −2,4 %"
   },
   {
-   "wort": 107,
+   "wort": 109,
    "typ": "szenario",
    "pill": "SZENARIO 1",
    "farbe": "gruen",
@@ -105,15 +109,18 @@
    "fuss": "ZIELE 50.894 $ / 54.207 $"
   },
   {
-   "wort": 115,
+   "wort": 117,
    "typ": "ziele",
    "pill": "ZIELE BASIS",
    "richtung": "hoch",
-   "ziele": [50894, 54207],
+   "ziele": [
+    50894,
+    54207
+   ],
    "nk": 0
   },
   {
-   "wort": 121,
+   "wort": 123,
    "typ": "szenario",
    "pill": "SZENARIO 2",
    "farbe": "gelb",
@@ -123,15 +130,18 @@
    "fuss": "ZIELE 54.207 $ / 59.833 $"
   },
   {
-   "wort": 131,
+   "wort": 133,
    "typ": "ziele",
    "pill": "ZIELE AUSBRUCH",
    "richtung": "hoch",
-   "ziele": [54207, 59833],
+   "ziele": [
+    54207,
+    59833
+   ],
    "nk": 0
   },
   {
-   "wort": 137,
+   "wort": 139,
    "typ": "szenario",
    "pill": "SZENARIO 3",
    "farbe": "weiss",
@@ -141,36 +151,62 @@
    "fuss": "AUSLÖSER: SCHLUSS < 41.796 $"
   },
   {
-   "wort": 146,
+   "wort": 148,
    "typ": "domino",
    "pill": "DOMINO-SZENARIO",
    "richtung": "runter",
    "stufen": [
-    {"preis": "41.796 $", "text": "MARKE BRICHT"},
-    {"preis": "38.904 $", "text": "NÄCHSTE MARKE"},
-    {"preis": "36.856 $", "text": "ZWEITE MARKE"}
+    {
+     "preis": "41.796 $",
+     "text": "MARKE BRICHT"
+    },
+    {
+     "preis": "38.904 $",
+     "text": "NÄCHSTE MARKE"
+    },
+    {
+     "preis": "36.856 $",
+     "text": "ZWEITE MARKE"
+    }
    ]
   },
   {
-   "wort": 153,
+   "wort": 155,
    "typ": "marken",
    "titel": "DIE MARKEN",
    "zeilen": [
-    {"preis": "51.403 $", "text": "AUSBRUCH", "farbe": "weiss"},
-    {"preis": "50.894 $", "text": "ZIEL BASIS", "farbe": "gruen"},
-    {"preis": "49.210 $", "text": "JETZT", "farbe": "grau"},
-    {"preis": "41.796 $", "text": "ENTSCHEIDEND", "farbe": "gelb", "hl": true}
+    {
+     "preis": "51.403 $",
+     "text": "AUSBRUCH",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "50.894 $",
+     "text": "ZIEL BASIS",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "49.210 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "41.796 $",
+     "text": "ENTSCHEIDEND",
+     "farbe": "gelb",
+     "hl": true
+    }
    ]
   },
   {
-   "wort": 164,
+   "wort": 166,
    "typ": "final",
    "z1": "KEINE ANLAGEBERATUNG",
    "z2": "NUR MEINE ANALYSE",
    "pills": []
   },
   {
-   "wort": 171,
+   "wort": 173,
    "typ": "hook",
    "name": "Bitcoin",
    "symbol": "B",
@@ -183,11 +219,14 @@
    "einheit": "$"
   },
   {
-   "wort": 183,
+   "wort": 185,
    "typ": "final",
    "z1": "BASIS ODER RÜCKFALL?",
    "z2": "SCHREIB'S IN DIE KOMMENTARE",
-   "pills": ["1 · BASIS 50 %", "2 · AUSBRUCH 26 %"],
+   "pills": [
+    "1 · BASIS 50 %",
+    "2 · AUSBRUCH 26 %"
+   ],
    "stempel": "MEINE EINSCHÄTZUNG"
   }
  ]
