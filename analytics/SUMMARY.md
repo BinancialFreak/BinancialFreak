@@ -1,8 +1,8 @@
 # Binancial Times – Kurzfassung für jede Sitzung (zuerst lesen)
-Stand: 24.12.2026 · wird von Auswertung (bei neuen Erkenntnissen) und Wochenbericht (sonntags) aktualisiert. Max. ~60 Zeilen.
+Stand: 27.12.2026 · wird von Auswertung (bei neuen Erkenntnissen) und Wochenbericht (sonntags) aktualisiert. Max. ~60 Zeilen.
 
 ## Ziel
-50 €/Woche bis Anfang Januar 2027. Aktuell 0 €. Follower 38 (17.12.). 30-Tage-Aufrufe (20.11.–18.12.) ca. 44.300, organisch ca. 18.900 (Nvidia 04.12. vermutlich bezahlt).
+50 €/Woche bis Anfang Januar 2027. Aktuell 0 €. Follower 40 (25.12.). 30-Tage-Aufrufe (20.11.–18.12.) ca. 44.300, organisch ca. 18.900 (Nvidia 04.12. vermutlich bezahlt).
 Creator Rewards: 10.000 Follower, 100.000 Aufrufe/30 Tage, Videos > 60 s. Über TikTok-Programme bis Januar praktisch nicht erreichbar.
 Keine Boosts/Kosten ohne Zustimmung. Krypto-Werbung in Branded Content ist bei TikTok verboten.
 
@@ -40,3 +40,10 @@ Jedes Video in production_log.json eintragen (mit Feld vorbild). Abstand mindest
 Hauptquelle ab 25.12.: vidIQ (aktuell, 5 Credits je Abruf, einmal täglich). Metricool-Analytik hinkt mehrere Tage hinterher (am 24.12. nichts nach 21.12.).
 Metricool: Aufrufe, Likes, Kommentare, Shares, Länge, Follower (lückenhaft); Analytik hinkt teils > 24 h hinterher. Nicht verfügbar: Wiedergabedauer, Speicherungen, Follower je Video, 3-s-Absprung, Einnahmen.
 Die geplante Auswertungs-Aufgabe konnte am 09./10./12.12. nicht pushen (Repo nicht freigegeben).
+
+## Wochenbericht 27.12.2026 (Beleg / Vermutung)
+- BELEG: Woche 21.–27.12.: 10 Videos (Vorwoche 12), organisch 1.812 Aufrufe (3.607), Likes je 100 1,93 (1,39), Kommentare 3 (0), Ø QI 91,1. Follower 38 → 40.
+- BELEG: E3 (Messstand 24.12.): Zahl-Hook Index-Median 91,5 (n=5) vs. Frage 120,3 (n=4), −24 %; Thema vermischt (Solana). Erste Messung ≤ −15 %, noch nicht verworfen. E1, E2, E4 weiter nicht entscheidbar (E4: je 2 reife Videos).
+- BELEG: Plan-Stand 24.12. veraltet; tägliche Messung 25.–27.12. fehlt im Repo → zuerst prüfen.
+- VERMUTUNG: 50 €/Woche über TikTok-Programme bis Anfang Januar nicht erreichbar (40 von 10.000 Follower). Creator Rewards laut Drittartikel nur für Personal-Accounts: Kontotyp prüfen.
+- Benchmarking nur Meinung/kleine Stichprobe → Warteschlange Q7 (Behauptung-prüfen-Hook), Q8 (Dauer-Zahl im Bild); Standard unverändert.

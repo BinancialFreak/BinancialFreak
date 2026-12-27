@@ -2,5 +2,10 @@
  {
   "datum": "2026-12-24",
   "follower": 38
+ },
+ {
+  "datum": "2026-12-25",
+  "follower": 40,
+  "quelle": "metricool"
  }
 ]
