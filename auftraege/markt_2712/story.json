@@ -1,0 +1,187 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 27.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "KRYPTO",
+   "symbol": "K",
+   "farbe": "orange",
+   "sub": "BLEIBT DER SCHWUNG?",
+   "sub_size": 50,
+   "sub_farbe": "gelb",
+   "p0": 1.76,
+   "p1": 1.8,
+   "nk": 2,
+   "einheit": "BIO. $",
+   "wort": 0
+  },
+  {
+   "typ": "level",
+   "pill": "GESAMTMARKT · LETZTES VIDEO",
+   "wert": "1,76 BIO. $",
+   "jetzt": "HEUTE 1,80",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "+2 % SEIT 23.12.",
+   "wort": 16
+  },
+  {
+   "typ": "level",
+   "pill": "GESAMTMARKT · VOR 1 WOCHE",
+   "wert": "1,72 BIO. $",
+   "jetzt": "HEUTE 1,80",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "+5 % ZUR VORWOCHE",
+   "wort": 30
+  },
+  {
+   "typ": "bigpct",
+   "wert": 1.0,
+   "farbe": "gruen",
+   "pill": "BITCOIN · 24 STUNDEN",
+   "label": "KNAPP 49.800 $",
+   "serie": "tage24",
+   "size": 210,
+   "wort": 44
+  },
+  {
+   "typ": "line",
+   "titel": "BITCOIN · 90 TAGE",
+   "pill": "−42 % VOM HOCH",
+   "hoch": "86.000 $",
+   "jetzt": "49.800 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true,
+   "wort": 53
+  },
+  {
+   "typ": "mascot",
+   "z1": "BITCOIN ALLEIN",
+   "z2": "ÜBER 1 BILLION $",
+   "wort": 60
+  },
+  {
+   "typ": "warn",
+   "z1": "MEHR WERT ALS",
+   "z2": "DER GESAMTE REST",
+   "z3": "DES MARKTES",
+   "wort": 71
+  },
+  {
+   "typ": "mascot",
+   "z1": "BITCOIN-DOMINANZ",
+   "z2": "55,4 %",
+   "wort": 81
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 89
+  },
+  {
+   "typ": "vs",
+   "frage": "DIE GROSSEN · 24H",
+   "a": "ETHEREUM +1,2 %",
+   "b": "HYPERLIQUID −0,2 %",
+   "wort": 97
+  },
+  {
+   "typ": "mascot",
+   "z1": "7 VON 9 GROSSEN",
+   "z2": "IM PLUS",
+   "wort": 117
+  },
+  {
+   "typ": "level",
+   "pill": "ANGSTINDEX",
+   "wert": "14",
+   "jetzt": "VON 100 · LAUT MEDIENBERICHTEN",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "EXTREME ANGST · NICHT NEU BELEGT",
+   "wort": 123
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gelb",
+   "prozent": 48,
+   "z1": "SEITWÄRTS",
+   "z2": "IN DER SPANNE",
+   "fuss": "BTC 41.800–51.400 $",
+   "wort": 137
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 30,
+   "z1": "KRÄFTIGER",
+   "z2": "AUSBRUCH",
+   "fuss": "BTC-SCHLUSS > 51.400 $",
+   "wort": 148
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 22,
+   "z1": "RÜCKFALL",
+   "z2": "UNTER MARKE",
+   "fuss": "BLICK 38.900 $",
+   "wort": 158
+  },
+  {
+   "typ": "marken",
+   "titel": "BITCOIN-MARKEN",
+   "zeilen": [
+    {
+     "preis": "51.400 $",
+     "text": "OBERE MARKE",
+     "farbe": "gruen",
+     "hl": true
+    },
+    {
+     "preis": "49.800 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "41.800 $",
+     "text": "UNTERE MARKE",
+     "farbe": "gelb"
+    },
+    {
+     "preis": "38.900 $",
+     "text": "RÜCKFALL-ZIEL",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 169
+  },
+  {
+   "typ": "save",
+   "z1": "KEINE ANLAGEBERATUNG",
+   "z2": "NUR MEINE ANALYSE",
+   "wort": 181
+  },
+  {
+   "typ": "hook",
+   "name": "KRYPTO",
+   "symbol": "K",
+   "farbe": "orange",
+   "sub": "BREMST DER MARKT?",
+   "sub_size": 52,
+   "sub_farbe": "gelb",
+   "wort": 188
+  }
+ ]
+}
