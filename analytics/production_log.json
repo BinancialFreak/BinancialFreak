@@ -2153,6 +2153,34 @@
    "manuell": true,
    "vorbild": "solana_1209",
    "auswahlgrund": "TAGESAKTUELL (krypto_abend Sa): einziger der 6 Coins ohne Video in den letzten 3 Tagen (Solana/BTC/XRP/ALGO/HYPE alle 24.-26.12. verwendet). Laut Medienberichten Ethereum-Gebühren auf 0,002 $ gefallen (Solana laut denselben Berichten weiter 4x günstiger); Kurs +5,8% in 7 Tagen auf 1.578 $. Wende-Ausloeser 1.499,43 $ aus Analyse vom 19.12. bestätigt (Treffer). Wertung Ethereum 94,6 < 100, daher Vorbild bestes Krypto-Video (solana_1209, Index 273,8) statt eth_1912."
+  },
+  {
+   "name": "bitcoin_2712",
+   "thema": "Bitcoin",
+   "erstellt": "2026-12-27T06:49:16Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+8%",
+   "laenge_s": 89.29,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.7,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 90.7,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Erstes Verlustjahr der Bitcoin-ETFs: Basis oder Rückfall?",
+   "geplant_utc": "2026-12-27T09:00:00Z",
+   "manuell": true,
+   "vorbild": "solana_1209",
+   "auswahlgrund": "TAGESAKTUELL (krypto_frueh So): alle 6 Rotationscoins hatten bereits ein Video 24.-26.12., daher stärkster belegter Anlass gewählt. US-Bitcoin-Spot-ETFs verzeichnen 2026 erstmals ein Nettoabfluss-Jahr (7,1 Mrd. $ laut KuCoin/NS3, Datenstand 15.12.), nach 56,6 Mrd. $ Zufluss 2024/2025; auch deutsche Medien (Börse Express 23.12.) sehen erstmals zwei Verlustjahre in Folge drohen. Wertung Bitcoin 98,9 < 100, daher Vorbild bestes Krypto-Video (solana_1209, Index 273,8)."
   }
  ]
 }
