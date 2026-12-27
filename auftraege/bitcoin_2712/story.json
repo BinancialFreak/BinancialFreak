@@ -1,0 +1,194 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: COINGECKO · STAND 27.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "ERSTES VERLUSTJAHR DER ETFS",
+   "sub_farbe": "rot",
+   "p0": 48890,
+   "p1": 49210,
+   "nk": 0,
+   "einheit": "$"
+  },
+  {
+   "wort": 12,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 22,
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 25.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 50000,
+     "text": "50.000 $",
+     "sub": "WENDE",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "49.210 $"
+  },
+  {
+   "wort": 34,
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "BTC · MARKE VOM 25.12.",
+   "zeilen": [
+    {
+     "text": "ÜBER 50.000 $",
+     "detail": "NUR KURZ, HOCH 50.322 $",
+     "ok": false
+    }
+   ],
+   "fuss": "NICHT BESTÄTIGT"
+  },
+  {
+   "wort": 45,
+   "typ": "bigpct",
+   "wert": -7.1,
+   "farbe": "rot",
+   "pill": "56,6 MRD $ ZUFLUSS → 7,1 MRD $ ABFLUSS",
+   "label": "ERSTMALS NACH ZWEI REKORDJAHREN"
+  },
+  {
+   "wort": 60,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "−43 % VOM HOCH",
+   "hoch": "86.600 $",
+   "jetzt": "49.210 $",
+   "achse": ["OKT", "NOV", "DEZ"],
+   "farbe": "orange",
+   "rot": true
+  },
+  {
+   "wort": 73,
+   "typ": "rsi",
+   "wert": 52
+  },
+  {
+   "wort": 84,
+   "typ": "level",
+   "pill": "DIE BASIS-SPANNE",
+   "wert": "41.796 $",
+   "jetzt": "JETZT 49.210 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "OBERGRENZE 51.403 $"
+  },
+  {
+   "wort": 95,
+   "typ": "vs",
+   "frage": "HEUTE · KRYPTOMARKT",
+   "a": "BITCOIN +0,7 %",
+   "b": "GESAMTMARKT −2,4 %"
+  },
+  {
+   "wort": 107,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 50,
+   "z1": "DIE BASIS",
+   "z2": "HÄLT SICH",
+   "fuss": "ZIELE 50.894 $ / 54.207 $"
+  },
+  {
+   "wort": 115,
+   "typ": "ziele",
+   "pill": "ZIELE BASIS",
+   "richtung": "hoch",
+   "ziele": [50894, 54207],
+   "nk": 0
+  },
+  {
+   "wort": 121,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 26,
+   "z1": "DER AUSBRUCH",
+   "z2": "ÜBER 51.403 $",
+   "fuss": "ZIELE 54.207 $ / 59.833 $"
+  },
+  {
+   "wort": 131,
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "richtung": "hoch",
+   "ziele": [54207, 59833],
+   "nk": 0
+  },
+  {
+   "wort": 137,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "weiss",
+   "prozent": 24,
+   "z1": "DER",
+   "z2": "RÜCKFALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 41.796 $"
+  },
+  {
+   "wort": 146,
+   "typ": "domino",
+   "pill": "DOMINO-SZENARIO",
+   "richtung": "runter",
+   "stufen": [
+    {"preis": "41.796 $", "text": "MARKE BRICHT"},
+    {"preis": "38.904 $", "text": "NÄCHSTE MARKE"},
+    {"preis": "36.856 $", "text": "ZWEITE MARKE"}
+   ]
+  },
+  {
+   "wort": 153,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {"preis": "51.403 $", "text": "AUSBRUCH", "farbe": "weiss"},
+    {"preis": "50.894 $", "text": "ZIEL BASIS", "farbe": "gruen"},
+    {"preis": "49.210 $", "text": "JETZT", "farbe": "grau"},
+    {"preis": "41.796 $", "text": "ENTSCHEIDEND", "farbe": "gelb", "hl": true}
+   ]
+  },
+  {
+   "wort": 164,
+   "typ": "final",
+   "z1": "KEINE ANLAGEBERATUNG",
+   "z2": "NUR MEINE ANALYSE",
+   "pills": []
+  },
+  {
+   "wort": 171,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "BASIS ODER RÜCKFALL?",
+   "sub_farbe": "gelb",
+   "p0": 49210,
+   "p1": 49210,
+   "nk": 0,
+   "einheit": "$"
+  },
+  {
+   "wort": 183,
+   "typ": "final",
+   "z1": "BASIS ODER RÜCKFALL?",
+   "z2": "SCHREIB'S IN DIE KOMMENTARE",
+   "pills": ["1 · BASIS 50 %", "2 · AUSBRUCH 26 %"],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
