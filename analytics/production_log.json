@@ -2181,6 +2181,34 @@
    "manuell": true,
    "vorbild": "solana_1209",
    "auswahlgrund": "TAGESAKTUELL (krypto_frueh So): alle 6 Rotationscoins hatten bereits ein Video 24.-26.12., daher stärkster belegter Anlass gewählt. US-Bitcoin-Spot-ETFs verzeichnen 2026 erstmals ein Nettoabfluss-Jahr (7,1 Mrd. $ laut KuCoin/NS3, Datenstand 15.12.), nach 56,6 Mrd. $ Zufluss 2024/2025; auch deutsche Medien (Börse Express 23.12.) sehen erstmals zwei Verlustjahre in Folge drohen. Wertung Bitcoin 98,9 < 100, daher Vorbild bestes Krypto-Video (solana_1209, Index 273,8)."
+  },
+  {
+   "name": "nvda_2712",
+   "thema": "Nvidia",
+   "erstellt": "2026-12-27T09:10:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+8%",
+   "laenge_s": 88.32,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.65,
+   "hook_typ": "zahl",
+   "cta_typ": "like",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 92.6,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Nvidia: Plus 19 % vom Tief – Wende oder Strohfeuer?",
+   "geplant_utc": "2026-12-27T11:00:00Z",
+   "manuell": true,
+   "vorbild": "nvidia_1612",
+   "auswahlgrund": "KI/Tech So (Börse zu, letzter Schluss 24.12.): Nvidia Wertung 120,7. Anlass laut Medienberichten: Delaware-Gericht empfahl am 23.12. Abweisung der Aktionärsklage zu China-Chips, Aktie +4,4 %. Seit Tief 15.12. +19 %. Marken vom 23.12. geprüft (1 von 3 erfüllt)."
   }
  ]
 }
