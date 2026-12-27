@@ -2209,6 +2209,34 @@
    "manuell": true,
    "vorbild": "nvidia_1612",
    "auswahlgrund": "KI/Tech So (Börse zu, letzter Schluss 24.12.): Nvidia Wertung 120,7. Anlass laut Medienberichten: Delaware-Gericht empfahl am 23.12. Abweisung der Aktionärsklage zu China-Chips, Aktie +4,4 %. Seit Tief 15.12. +19 %. Marken vom 23.12. geprüft (1 von 3 erfüllt)."
+  },
+  {
+   "name": "markt_2712",
+   "thema": "Krypto-Gesamtmarkt",
+   "erstellt": "2026-12-27T11:30:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 87.12,
+   "szenen": 18,
+   "szenen_laenge_avg_s": 4.84,
+   "hook_typ": "zahl",
+   "cta_typ": "like",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 90.9,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Kryptomarkt 1,80 Billionen: Bleibt der Schwung?",
+   "geplant_utc": "2026-12-27T17:00:00Z",
+   "manuell": true,
+   "vorbild": "markt_2312",
+   "auswahlgrund": "Tagesvideo Gesamtmarkt (geplanter Lauf), Vorbild letztes Marktvideo. Angstindex heute nicht belegbar (alternative.me nicht abrufbar), daher 'zuletzt 14, nicht neu belegt'."
   }
  ]
 }
