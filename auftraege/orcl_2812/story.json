@@ -1,0 +1,262 @@
+{
+ "nachlauf": 1.8,
+ "quelle": "QUELLE: YAHOO FINANCE · STAND 24.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "ORACLE",
+   "symbol": "O",
+   "farbe": "gruen",
+   "sub": "+27 % SEIT DEM TIEF",
+   "sub_size": 52,
+   "sub_farbe": "gruen",
+   "p0": 94.8,
+   "p1": 120.04,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "+27 % VOM TIEF",
+   "pill_farbe": "gruen",
+   "hoch": "163 $",
+   "jetzt": "120 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "gruen",
+   "rot": false,
+   "wort": 16
+  },
+  {
+   "typ": "warn",
+   "z1": "LAUT MEDIENBERICHTEN",
+   "z2": "41.000 STELLEN WENIGER?",
+   "z3": "OHNE BESTÄTIGUNG",
+   "wort": 26
+  },
+  {
+   "typ": "vs",
+   "frage": "STAND ZUM DONNERSTAG",
+   "a": "ORACLE: KEINE BESTÄTIGUNG",
+   "b": "QUELLE: MEDIENBERICHT",
+   "wort": 40
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKEN VOM 16.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 110,
+     "text": "110 $",
+     "sub": "AUSLÖSER ERHOLUNG",
+     "farbe": "gruen"
+    },
+    {
+     "y": 105.5,
+     "text": "105,50 $",
+     "sub": "AUSLÖSER RÜCKFALL",
+     "farbe": "rot"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "120,04 $",
+   "jetzt_farbe": "gruen",
+   "wort": 45
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "ORACLE · SZENARIEN VOM 16.12.",
+   "zeilen": [
+    {
+     "text": "ERHOLUNG · 55 % · > 110 $",
+     "detail": "ZIELE 112 $ + 120 $ ERREICHT",
+     "ok": true
+    },
+    {
+     "text": "RÜCKFALL · 45 % · < 105,50 $",
+     "detail": "TIEFSTER SCHLUSS: 112,42 $",
+     "ok": "nein"
+    }
+   ],
+   "fuss": "HAUPTSZENARIO RICHTIG",
+   "wort": 60
+  },
+  {
+   "typ": "warn",
+   "z1": "DAS ÜBERSEHEN VIELE",
+   "z2": "6 HANDELSTAGE",
+   "z3": "IN FOLGE GLEICHE SPANNE",
+   "wort": 77
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS DETAIL",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "117,82 $",
+     "text": "TIEFSTER SCHLUSS SEIT 17.12."
+    },
+    {
+     "preis": "120,98 $",
+     "text": "HÖCHSTER SCHLUSS SEIT 17.12."
+    }
+   ],
+   "wort": 84
+  },
+  {
+   "typ": "bigpct",
+   "wert": 2.7,
+   "farbe": "gruen",
+   "pill": "SPANNE 17.–24.12.",
+   "label": "NACH DEM SPRUNG",
+   "serie": "tage7",
+   "wort": 95
+  },
+  {
+   "typ": "rsi",
+   "wert": 58,
+   "wort": 104
+  },
+  {
+   "typ": "level",
+   "pill": "DAS HEISST",
+   "wert": "RSI 58",
+   "jetzt": "VORHER 49",
+   "farbe": "cyan",
+   "richtung": "hoch",
+   "text": "KÄUFER ZURÜCK, NICHT ÜBERKAUFT",
+   "wort": 117
+  },
+  {
+   "typ": "level",
+   "pill": "SCHLUSS 120,04 $",
+   "wert": "SMA 50 · 117 $",
+   "jetzt": "KURS DARÜBER",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "DURCHSCHNITT 50 TAGE",
+   "wort": 126
+  },
+  {
+   "typ": "level",
+   "pill": "DAS HEISST",
+   "wert": "AUSBRUCH?",
+   "jetzt": "WIDERSTAND 121 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "DER AUSBRUCH FEHLT NOCH",
+   "wort": 139
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 149
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "AUSBRUCH",
+   "z2": "ÜBER 121 $",
+   "fuss": "AUSLÖSER: SCHLUSS > 121 $",
+   "wort": 157
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "richtung": "hoch",
+   "ziele": [
+    131.0,
+    126.0
+   ],
+   "nk": 0,
+   "wort": 163
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCKFALL",
+   "z2": "UNTER 115 $",
+   "fuss": "AUSLÖSER: SCHLUSS < 115 $",
+   "wort": 176
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "richtung": "runter",
+   "ziele": [
+    109.0,
+    102.0
+   ],
+   "nk": 0,
+   "wort": 182
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "DIE MARKEN",
+   "pill": "OFFEN",
+   "pill_farbe": "gelb",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 131,
+     "text": "131 $",
+     "sub": "ZIEL 2",
+     "farbe": "gruen"
+    },
+    {
+     "y": 126,
+     "text": "126 $",
+     "sub": "ZIEL 1",
+     "farbe": "gruen"
+    },
+    {
+     "y": 121,
+     "text": "121 $",
+     "sub": "AUSLÖSER HOCH",
+     "farbe": "gelb"
+    },
+    {
+     "y": 115,
+     "text": "115 $",
+     "sub": "AUSLÖSER RUNTER",
+     "farbe": "gelb"
+    },
+    {
+     "y": 109,
+     "text": "109 $",
+     "sub": "ZIEL RÜCKFALL",
+     "farbe": "rot"
+    }
+   ],
+   "marken_ab": 0.8,
+   "jetzt": "120,04 $",
+   "jetzt_farbe": "gruen",
+   "wort": 193
+  },
+  {
+   "typ": "hook",
+   "name": "ORACLE",
+   "symbol": "O",
+   "farbe": "gruen",
+   "sub": "AUSBRUCH ODER RÜCKFALL?",
+   "sub_size": 54,
+   "sub_farbe": "gelb",
+   "wort": 200
+  }
+ ]
+}
