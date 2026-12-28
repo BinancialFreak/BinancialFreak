@@ -2335,6 +2335,34 @@
    "manuell": true,
    "vorbild": "pi_1012",
    "auswahlgrund": "Nutzerwunsch: Wert mit Kuba-Bezug, 28.12."
+  },
+  {
+   "name": "bitcoin_2812",
+   "thema": "Bitcoin",
+   "erstellt": "2026-12-28T15:50:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 86.72,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.56,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 91.2,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "310 Millionen liquidiert – hält Bitcoins Basis trotzdem?",
+   "geplant_utc": "2026-12-28T17:00:00Z",
+   "manuell": true,
+   "vorbild": "bitcoin_2512",
+   "auswahlgrund": "TAGESAKTUELL (Mo krypto_abend): alle 6 Rotationscoins (BTC, XRP, Solana, ETH, Algorand, Hyperliquid) bereits in den letzten 3 Tagen bzw. heute frueh (Hyperliquid) verwendet. Kein einzelner Coin mit klar neuem, grossem Anlass; BTC gewaehlt wegen eines konkreten, belegten Ereignisses mit auffaelliger Groessenordnung (Lookonchain 28.12.: Fidelity-ETF-Adresse erhielt 2.607,73 BTC / ca. 126,5 Mio. $ von Coinbase am selben Tag, an dem marktweit rund 310 Mio. $ liquidiert wurden, ueberwiegend Longs; Gesamtmarkt -3,1% in 24h)."
   }
  ]
 }
