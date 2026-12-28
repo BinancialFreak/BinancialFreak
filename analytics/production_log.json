@@ -2314,6 +2314,27 @@
    "manuell": true,
    "vorbild": "pi_1012",
    "auswahlgrund": "Nutzerwunsch, Nachrichtenlage 28.12."
+  },
+  {
+   "name": "ccl_2812",
+   "thema": "Carnival (Kuba-Bezug)",
+   "erstellt": "2026-12-28",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 74.85,
+   "szenen": 22,
+   "szenen_laenge_avg_s": 3.4,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "musikstil": "standard",
+   "cover_typ": "frage_mit_kurs",
+   "qualitaetsindex": 89.2,
+   "titel": "AIDA-Mutter Carnival: Übertriebene Angst um Kuba?",
+   "geplant_utc": null,
+   "manuell": true,
+   "vorbild": "pi_1012",
+   "auswahlgrund": "Nutzerwunsch: Wert mit Kuba-Bezug, 28.12."
   }
  ]
 }
