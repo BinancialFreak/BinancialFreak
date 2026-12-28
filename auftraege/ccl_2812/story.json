@@ -51,7 +51,7 @@
    "typ": "level",
    "pill": "KOSTEN DES VERBOTS",
    "wert": "4 BIS 6 CENT",
-   "jetzt": "GEWINN JE AKTIE: ÜBER 4 $",
+   "jetzt": "GEWINN: ÜBER 4 $",
    "farbe": "gelb",
    "richtung": "runter",
    "text": "LAUT BENZINGA",
@@ -79,13 +79,13 @@
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "LAUT MEDIENBERICHTEN",
-   "wort": 69
+   "wort": 70
   },
   {
    "typ": "mascot",
    "z1": "GESCHÄFTSJAHR",
    "z2": "2026",
-   "wort": 77
+   "wort": 78
   },
   {
    "typ": "level",
@@ -95,17 +95,17 @@
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "REKORD",
-   "wort": 83
+   "wort": 84
   },
   {
    "typ": "save",
-   "wort": 92
+   "wort": 93
   },
   {
    "typ": "rsi",
    "pill": "RSI (14) · 28.12.",
    "wert": 54,
-   "wort": 100
+   "wort": 101
   },
   {
    "typ": "level",
@@ -115,7 +115,7 @@
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "KURS LIEGT DARÜBER",
-   "wort": 112
+   "wort": 113
   },
   {
    "typ": "szenario",
@@ -125,7 +125,7 @@
    "z1": "ERHO-",
    "z2": "LUNG",
    "fuss": "AUSLÖSER: SCHLUSS > 31 $",
-   "wort": 126
+   "wort": 127
   },
   {
    "typ": "level",
@@ -135,7 +135,7 @@
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "NAHE DEM HOCH",
-   "wort": 132
+   "wort": 133
   },
   {
    "typ": "ziele",
@@ -148,7 +148,7 @@
    ],
    "nk": 0,
    "einheit": "$",
-   "wort": 139
+   "wort": 140
   },
   {
    "typ": "szenario",
@@ -158,7 +158,7 @@
    "z1": "RÜCK-",
    "z2": "FALL",
    "fuss": "AUSLÖSER: SCHLUSS < 29 $",
-   "wort": 144
+   "wort": 145
   },
   {
    "typ": "level",
@@ -168,7 +168,7 @@
    "farbe": "rot",
    "richtung": "runter",
    "text": "50-TAGE-SCHNITT",
-   "wort": 150
+   "wort": 151
   },
   {
    "typ": "ziele",
@@ -181,20 +181,20 @@
    ],
    "nk": 0,
    "einheit": "$",
-   "wort": 157
+   "wort": 158
   },
   {
    "typ": "warn",
    "z1": "NUR MEINE EINSCHÄTZUNG",
    "z2": "KEINE ANLAGEBERATUNG",
-   "wort": 162
+   "wort": 163
   },
   {
    "typ": "vs",
    "frage": "DEINE MEINUNG?",
    "a": "ERHOLUNG > 31 $",
    "b": "RÜCKFALL < 29 $",
-   "wort": 169
+   "wort": 170
   },
   {
    "typ": "hook",
@@ -204,7 +204,7 @@
    "sub": "ANGST ODER ANFANG?",
    "sub_size": 56,
    "sub_farbe": "gelb",
-   "wort": 176
+   "wort": 177
   }
  ]
 }
