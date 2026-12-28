@@ -1,0 +1,231 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: COINGECKO · STAND 28.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "310 MIO $ LIQUIDIERT",
+   "sub_farbe": "rot",
+   "p0": 49880,
+   "p1": 48690,
+   "nk": 0,
+   "einheit": "$"
+  },
+  {
+   "wort": 14,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 25,
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 27.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 41796,
+     "text": "41.796 $",
+     "sub": "BASIS",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "48.690 $"
+  },
+  {
+   "wort": 41,
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "BTC · MARKE VOM 27.12.",
+   "zeilen": [
+    {
+     "text": "BASIS HÄLT 41.796 $",
+     "detail": "HEUTE: 48.690 $",
+     "ok": true
+    }
+   ],
+   "fuss": "BESTÄTIGT, SPANNE INTAKT"
+  },
+  {
+   "wort": 52,
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "126,5 MIO. $",
+     "text": "FIDELITY ERHÄLT BITCOIN VON COINBASE"
+    },
+    {
+     "preis": "310 MIO. $",
+     "text": "MARKTWEIT LIQUIDIERT, GLEICHER TAG"
+    }
+   ]
+  },
+  {
+   "wort": 74,
+   "typ": "bigpct",
+   "wert": -2.4,
+   "farbe": "rot",
+   "pill": "48.690 $ JETZT",
+   "label": "IN 24 STUNDEN"
+  },
+  {
+   "wort": 85,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-44% VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "86.418 $",
+   "jetzt": "48.690 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "orange",
+   "rot": true
+  },
+  {
+   "wort": 96,
+   "typ": "rsi",
+   "wert": 49
+  },
+  {
+   "wort": 107,
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "46.860 $",
+   "jetzt": "JETZT 48.690 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KLAR DARÜBER"
+  },
+  {
+   "wort": 117,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 50,
+   "z1": "DIE BASIS",
+   "z2": "HÄLT SICH",
+   "fuss": "ZIELE 50.894 $ / 54.207 $"
+  },
+  {
+   "wort": 126,
+   "typ": "ziele",
+   "pill": "ZIELE BASIS",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    50894,
+    54207
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 133,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 26,
+   "z1": "DER",
+   "z2": "AUSBRUCH",
+   "fuss": "ÜBER 51.403 $"
+  },
+  {
+   "wort": 143,
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gelb",
+   "richtung": "hoch",
+   "ziele": [
+    54207,
+    59833
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 150,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "weiss",
+   "prozent": 24,
+   "z1": "DER",
+   "z2": "RÜCKFALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 41.796 $"
+  },
+  {
+   "wort": 159,
+   "typ": "ziele",
+   "pill": "ZIEL RÜCKFALL",
+   "pill_farbe": "weiss",
+   "richtung": "runter",
+   "ziele": [
+    38904
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 163,
+   "typ": "final",
+   "z1": "KEINE ANLAGEBERATUNG",
+   "z2": "NUR MEINE ANALYSE",
+   "pills": []
+  },
+  {
+   "wort": 170,
+   "typ": "marken",
+   "titel": "DIE WICHTIGSTE MARKE",
+   "zeilen": [
+    {
+     "preis": "51.403 $",
+     "text": "AUSBRUCH",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "48.690 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "41.796 $",
+     "text": "ENTSCHEIDEND",
+     "farbe": "gelb",
+     "hl": true
+    }
+   ]
+  },
+  {
+   "wort": 181,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "BODEN ODER RÜCKFALL?",
+   "sub_farbe": "gelb",
+   "p0": 48690,
+   "p1": 48690,
+   "nk": 0,
+   "einheit": "$"
+  },
+  {
+   "wort": 194,
+   "typ": "final",
+   "z1": "BODEN ODER RÜCKFALL?",
+   "z2": "SCHREIB'S IN DIE KOMMENTARE",
+   "pills": [
+    "1 · BASIS 50 %",
+    "2 · AUSBRUCH 26 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
