@@ -1,0 +1,211 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 28.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "HYPE",
+   "symbol": "H",
+   "farbe": "gruen",
+   "sub": "4. WOCHE ZUFLÜSSE",
+   "sub_size": 50,
+   "sub_farbe": "gelb",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 24.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 70,
+     "text": "70 $",
+     "sub": "AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "y": 63,
+     "text": "63 $",
+     "sub": "GRENZE",
+     "farbe": "rot"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "68 $",
+   "wort": 14
+  },
+  {
+   "typ": "zone",
+   "pill": "STATUS · SEITWÄRTS",
+   "zahlen": "63–70 $",
+   "jetzt": "68 $",
+   "y_jetzt": 870,
+   "wort": 25
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 37
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "4. WOCHE",
+     "text": "IN FOLGE ZUFLÜSSE BEI HYPE-ETFS"
+    }
+   ],
+   "wort": 48
+  },
+  {
+   "typ": "vs",
+   "frage": "ETF-FLÜSSE DIESE WOCHE",
+   "a": "HYPE: ZUFLÜSSE",
+   "b": "SOL: ABFLUSS 2 MIO. $",
+   "wort": 61
+  },
+  {
+   "typ": "bigpct",
+   "wert": 21.0,
+   "farbe": "gruen",
+   "pill": "56 $ TIEF VOM 21.11.",
+   "label": "VOM 90-TAGE-TIEF",
+   "wort": 73
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-28 % VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "94 $",
+   "jetzt": "68 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true,
+   "wort": 85
+  },
+  {
+   "typ": "rsi",
+   "wert": 55,
+   "wort": 96
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "66 $",
+   "jetzt": "JETZT 68 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KLAR DARÜBER",
+   "wort": 108
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 118
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gelb",
+   "prozent": 40,
+   "z1": "SEITWÄRTS",
+   "z2": "WEITER",
+   "fuss": "ZWISCHEN 63 $ UND 70 $",
+   "wort": 126
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 40,
+   "z1": "DER",
+   "z2": "AUSBRUCH",
+   "fuss": "ÜBER 70 $ · ZIEL 72 $",
+   "wort": 138
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    72,
+    77
+   ],
+   "nk": 0,
+   "wort": 146
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 20,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 63 $ · ZIEL 54 $",
+   "wort": 151
+  },
+  {
+   "typ": "save",
+   "z1": "NUR MEINE ANALYSE",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 164
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE WICHTIGSTE MARKE",
+   "zeilen": [
+    {
+     "preis": "77 $",
+     "text": "ZIEL 2 AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "72 $",
+     "text": "ZIEL 1 AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "68 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "70 $",
+     "text": "AUSLÖSER AUSBRUCH",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "63 $",
+     "text": "GRENZE RÜCKFALL",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 171
+  },
+  {
+   "typ": "final",
+   "z1": "SETZT SICH HYPE DURCH?",
+   "z2": "ODER BLEIBT ER SEITWÄRTS?",
+   "pills": [
+    "1 · SEITWÄRTS 40 %",
+    "2 · AUSBRUCH 40 %",
+    "3 · RÜCKFALL 20 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG",
+   "wort": 180
+  }
+ ]
+}
