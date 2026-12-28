@@ -1,0 +1,261 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · AKTIENCHECK · STAND 28.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "−47 %",
+   "symbol": "R",
+   "farbe": "rot",
+   "sub": "RHEINMETALL 2026",
+   "sub_size": 76,
+   "sub_farbe": "rot",
+   "p0": 824.31,
+   "p1": 824.3,
+   "nk": 2,
+   "einheit": "€",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "RHEINMETALL · 90 TAGE",
+   "pill": "23.12.: 824 €",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 1173.2,
+     "text": "1.173 €",
+     "sub": "SCHLUSS 27.08.",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "wort": 6
+  },
+  {
+   "typ": "mascot",
+   "z1": "REKORDJAHR 2026",
+   "z2": "FÜR RÜSTUNGSEXPORTE",
+   "size2": 66,
+   "wort": 13
+  },
+  {
+   "typ": "vs",
+   "frage": "RÜSTUNGSEXPORTE",
+   "a": "2025: 13,3 MRD. €",
+   "b": "2026: 20,7 MRD. €",
+   "wort": 18
+  },
+  {
+   "typ": "level",
+   "pill": "STAND HEUTE MITTAG",
+   "wert": "846 €",
+   "jetzt": "23.12.: 824,30 €",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "RUND +3 %",
+   "wort": 29
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "RHEINMETALL · MARKEN VOM 02.12.",
+   "zeilen": [
+    {
+     "text": "SCHLUSS ÜBER 795 €",
+     "detail": "AM 04.12.: 800,20 €",
+     "ok": true
+    },
+    {
+     "text": "SCHLUSS UNTER 697 €",
+     "detail": "TIEF SEITHER: 757,20 €",
+     "ok": "nein"
+    }
+   ],
+   "fuss": "OBERE MARKE ERREICHT",
+   "wort": 39
+  },
+  {
+   "typ": "level",
+   "pill": "TIEF SEIT DEM 02.12.",
+   "wert": "757,20 €",
+   "jetzt": "ABSTURZMARKE: 697 €",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "ABSTURZ BLIEB AUS",
+   "wort": 50
+  },
+  {
+   "typ": "mascot",
+   "z1": "ÜBERRASCHEND",
+   "z2": "EXPORTE ≠ AKTIENKURS",
+   "size2": 54,
+   "wort": 57
+  },
+  {
+   "typ": "domino",
+   "pill": "BESTE AKTIENJAHRE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "2024: +117 %",
+     "text": "EXPORTE +6 %"
+    },
+    {
+     "preis": "2022: +128 %",
+     "text": "EXPORTE −11 %"
+    },
+    {
+     "preis": "2025: +155 %",
+     "text": "EXPORTE −1 %"
+    }
+   ],
+   "wort": 66
+  },
+  {
+   "typ": "warn",
+   "z1": "GENEHMIGT HEISST",
+   "z2": "NICHT: GELIEFERT",
+   "z3": "GENEHMIGUNG IST KEIN UMSATZ",
+   "wort": 79
+  },
+  {
+   "typ": "vs",
+   "frage": "AUFTRÄGE ZUM 30.09.",
+   "a": "BESTAND: 78,0 MRD. €",
+   "b": "FEST: 54,3 MRD. €",
+   "wort": 86
+  },
+  {
+   "typ": "bigpct",
+   "wert": 18.9,
+   "farbe": "gruen",
+   "pill": "SEIT SCHLUSS 20.11.",
+   "serie": "tage24",
+   "label": "693,40 € → 824,30 €",
+   "wort": 98
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14) · 23.12.",
+   "wert": 54,
+   "wort": 107
+  },
+  {
+   "typ": "level",
+   "pill": "50-TAGE-SCHNITT",
+   "wert": "856 €",
+   "jetzt": "23.12.: 824,30 €",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "SEIT NOVEMBER DARUNTER",
+   "wort": 118
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "AUS-",
+   "z2": "BRUCH",
+   "fuss": "AUSLÖSER: SCHLUSS > 860 €",
+   "wort": 131
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER AUSBRUCH",
+   "wert": "860 €",
+   "jetzt": "23.12.: 824,30 €",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "ÜBER DEM 50-TAGE-SCHNITT",
+   "wort": 137
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    940,
+    885
+   ],
+   "nk": 0,
+   "einheit": "€",
+   "wort": 144
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 790 €",
+   "wort": 149
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER RÜCKFALL",
+   "wert": "790 €",
+   "jetzt": "23.12.: 824,30 €",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "20-TAGE-SCHNITT",
+   "wort": 155
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    755,
+    700
+   ],
+   "nk": 0,
+   "einheit": "€",
+   "wort": 162
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "DIE NÄCHSTEN MARKEN",
+   "pill": "55 ZU 45",
+   "pill_farbe": "gelb",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 860,
+     "text": "860 €",
+     "sub": "AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "y": 790,
+     "text": "790 €",
+     "sub": "RÜCKFALL",
+     "farbe": "rot"
+    }
+   ],
+   "marken_ab": 0.8,
+   "wort": 167
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 178
+  },
+  {
+   "typ": "hook",
+   "name": "−47 %",
+   "symbol": "R",
+   "farbe": "rot",
+   "sub": "AUSBRUCH ODER RÜCKFALL?",
+   "sub_size": 48,
+   "sub_farbe": "gelb",
+   "wort": 185
+  }
+ ]
+}
