@@ -1,1 +1,1 @@
-NVDA
+ORCL
