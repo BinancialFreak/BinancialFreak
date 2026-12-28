@@ -159,7 +159,7 @@
      18,
      20
     ],
-    "thema": "Hyperliquid",
+    "thema": "TAGESAKTUELL",
     "aktiv": true
    }
   ],
@@ -471,26 +471,26 @@
    "23": 161
   }
  },
- "stand": "2026-12-24T21:34+00:00",
+ "stand": "2026-12-28T09:47+00:00",
  "themen": {
   "Solana": {
    "bereich": "krypto",
-   "wertung": 148.0,
-   "videos_35_tage": 9,
-   "median_aufrufe": 363,
-   "median_likes": 10,
-   "kommentare": 10,
+   "wertung": 156.1,
+   "videos_35_tage": 11,
+   "median_aufrufe": 335,
+   "median_likes": 11,
+   "kommentare": 13,
    "letzte_indizes": [
-    273.8,
-    138.1,
-    228.6
+    230.1,
+    168.5,
+    209.6
    ],
    "urteil": "ausbauen",
    "vorbild": "solana_1209"
   },
   "Pi Network": {
    "bereich": "krypto",
-   "wertung": 132.6,
+   "wertung": 129.8,
    "videos_35_tage": 1,
    "median_aufrufe": 1126,
    "median_likes": 12,
@@ -501,24 +501,9 @@
    "urteil": "testen",
    "vorbild": "pi_1012"
   },
-  "Nvidia": {
-   "bereich": "ki_tech",
-   "wertung": 120.7,
-   "videos_35_tage": 3,
-   "median_aufrufe": 348,
-   "median_likes": 8,
-   "kommentare": 0,
-   "letzte_indizes": [
-    117.4,
-    102.8,
-    192.5
-   ],
-   "urteil": "ausbauen",
-   "vorbild": "nvidia_1612"
-  },
   "IonQ": {
    "bereich": "ki_tech",
-   "wertung": 113.4,
+   "wertung": 112.3,
    "videos_35_tage": 1,
    "median_aufrufe": 381,
    "median_likes": 7,
@@ -529,9 +514,39 @@
    "urteil": "testen",
    "vorbild": "watchlist_ionq_20261212"
   },
+  "SpaceX/Tesla": {
+   "bereich": "ki_tech",
+   "wertung": 108.8,
+   "videos_35_tage": 4,
+   "median_aufrufe": 270.0,
+   "median_likes": 8.5,
+   "kommentare": 1,
+   "letzte_indizes": [
+    97.3,
+    136.7,
+    133.4
+   ],
+   "urteil": "halten",
+   "vorbild": "tesla_0912"
+  },
+  "Nvidia": {
+   "bereich": "ki_tech",
+   "wertung": 108.8,
+   "videos_35_tage": 5,
+   "median_aufrufe": 268,
+   "median_likes": 6,
+   "kommentare": 0,
+   "letzte_indizes": [
+    192.5,
+    80.5,
+    95.6
+   ],
+   "urteil": "halten",
+   "vorbild": "nvidia_1612"
+  },
   "Broadcom": {
    "bereich": "ki_tech",
-   "wertung": 109.4,
+   "wertung": 108.6,
    "videos_35_tage": 1,
    "median_aufrufe": 278,
    "median_likes": 4,
@@ -544,35 +559,50 @@
   },
   "DAX": {
    "bereich": "aktie",
-   "wertung": 106.5,
+   "wertung": 106.2,
    "videos_35_tage": 1,
-   "median_aufrufe": 282,
+   "median_aufrufe": 287,
    "median_likes": 6,
    "kommentare": 0,
    "letzte_indizes": [
-    120.0
+    120.6
    ],
    "urteil": "testen",
    "vorbild": "dax_2312"
   },
   "XRP": {
    "bereich": "krypto",
-   "wertung": 104.3,
-   "videos_35_tage": 4,
-   "median_aufrufe": 338.0,
-   "median_likes": 6.0,
+   "wertung": 104.7,
+   "videos_35_tage": 5,
+   "median_aufrufe": 300,
+   "median_likes": 5,
    "kommentare": 2,
    "letzte_indizes": [
-    132.2,
     132.1,
-    80.8
+    80.8,
+    107.2
    ],
    "urteil": "halten",
    "vorbild": "xrp_0812"
   },
+  "Bitcoin": {
+   "bereich": "krypto",
+   "wertung": 103.6,
+   "videos_35_tage": 9,
+   "median_aufrufe": 298,
+   "median_likes": 6,
+   "kommentare": 0,
+   "letzte_indizes": [
+    79.1,
+    147.0,
+    90.6
+   ],
+   "urteil": "halten",
+   "vorbild": "bitcoin_2512"
+  },
   "Oracle": {
    "bereich": "ki_tech",
-   "wertung": 103.5,
+   "wertung": 103.3,
    "videos_35_tage": 2,
    "median_aufrufe": 278.0,
    "median_likes": 4.0,
@@ -586,7 +616,7 @@
   },
   "Algorand": {
    "bereich": "krypto",
-   "wertung": 102.5,
+   "wertung": 102.6,
    "videos_35_tage": 3,
    "median_aufrufe": 300,
    "median_likes": 4,
@@ -594,116 +624,57 @@
    "letzte_indizes": [
     123.8,
     91.5,
-    104.7
+    105.9
    ],
    "urteil": "halten",
    "vorbild": "watchlist_algo_20261205"
   },
   "KI-Überblick": {
    "bereich": "ki_tech",
-   "wertung": 102.4,
+   "wertung": 102.3,
    "videos_35_tage": 1,
-   "median_aufrufe": 280,
+   "median_aufrufe": 282,
    "median_likes": 4,
    "kommentare": 0,
    "letzte_indizes": [
-    107.5
+    107.7
    ],
    "urteil": "testen",
    "vorbild": null
   },
-  "SpaceX/Tesla": {
-   "bereich": "ki_tech",
-   "wertung": 100.4,
-   "videos_35_tage": 4,
-   "median_aufrufe": 306.5,
-   "median_likes": 7.0,
-   "kommentare": 1,
-   "letzte_indizes": [
-    63.3,
-    97.3,
-    136.7
-   ],
-   "urteil": "halten",
-   "vorbild": "tesla_0912"
-  },
-  "Hyperliquid": {
+  "Cardano": {
    "bereich": "krypto",
-   "wertung": 100.2,
-   "videos_35_tage": 3,
-   "median_aufrufe": 310,
-   "median_likes": 3,
-   "kommentare": 0,
-   "letzte_indizes": [
-    77.0,
-    74.4,
-    136.7
-   ],
-   "urteil": "halten",
-   "vorbild": "hyperliquid_1712"
-  },
-  "Take-Two": {
-   "bereich": "aktie",
-   "wertung": 99.7,
+   "wertung": 100.0,
    "videos_35_tage": 1,
-   "median_aufrufe": 750,
-   "median_likes": 9,
+   "median_aufrufe": 389,
+   "median_likes": 4,
    "kommentare": 0,
    "letzte_indizes": [
-    97.8
+    100.0
    ],
    "urteil": "testen",
-   "vorbild": null
-  },
-  "Bitcoin": {
-   "bereich": "krypto",
-   "wertung": 98.9,
-   "videos_35_tage": 7,
-   "median_aufrufe": 298,
-   "median_likes": 6,
-   "kommentare": 0,
-   "letzte_indizes": [
-    67.2,
-    132.2,
-    79.1
-   ],
-   "urteil": "halten",
-   "vorbild": "bitcoin_1812"
+   "vorbild": "cardano_1203"
   },
   "Micron": {
    "bereich": "ki_tech",
-   "wertung": 97.8,
+   "wertung": 98.0,
    "videos_35_tage": 2,
-   "median_aufrufe": 287.5,
+   "median_aufrufe": 288.5,
    "median_likes": 3.0,
    "kommentare": 0,
    "letzte_indizes": [
     90.1,
-    98.6
+    98.9
    ],
    "urteil": "halten",
    "vorbild": "mu_2212"
   },
-  "Cardano": {
-   "bereich": "krypto",
-   "wertung": 97.0,
-   "videos_35_tage": 2,
-   "median_aufrufe": 572.0,
-   "median_likes": 4.5,
-   "kommentare": 0,
-   "letzte_indizes": [
-    73.3,
-    100.0
-   ],
-   "urteil": "halten",
-   "vorbild": "cardano_1203"
-  },
   "Sonstiges": {
    "bereich": "sonst",
-   "wertung": 95.2,
-   "videos_35_tage": 4,
-   "median_aufrufe": 292.0,
-   "median_likes": 6.5,
+   "wertung": 95.7,
+   "videos_35_tage": 3,
+   "median_aufrufe": 274,
+   "median_likes": 6,
    "kommentare": 0,
    "letzte_indizes": [
     57.8,
@@ -715,7 +686,7 @@
   },
   "NEAR": {
    "bereich": "krypto",
-   "wertung": 94.8,
+   "wertung": 95.2,
    "videos_35_tage": 2,
    "median_aufrufe": 301.0,
    "median_likes": 5.0,
@@ -724,42 +695,68 @@
     94.1,
     77.9
    ],
-   "urteil": "reduzieren",
+   "urteil": "halten",
    "vorbild": "near_1202"
   },
-  "Ethereum": {
-   "bereich": "krypto",
-   "wertung": 94.6,
-   "videos_35_tage": 3,
-   "median_aufrufe": 320,
+  "Dow Jones": {
+   "bereich": "aktie",
+   "wertung": 94.7,
+   "videos_35_tage": 1,
+   "median_aufrufe": 283,
+   "median_likes": 2,
+   "kommentare": 0,
+   "letzte_indizes": [
+    82.8
+   ],
+   "urteil": "testen",
+   "vorbild": "dow_2412"
+  },
+  "AMD": {
+   "bereich": "ki_tech",
+   "wertung": 94.7,
+   "videos_35_tage": 1,
+   "median_aufrufe": 175,
    "median_likes": 4,
    "kommentare": 0,
    "letzte_indizes": [
-    87.5,
+    83.0
+   ],
+   "urteil": "testen",
+   "vorbild": "amd_2512"
+  },
+  "Ethereum": {
+   "bereich": "krypto",
+   "wertung": 94.4,
+   "videos_35_tage": 3,
+   "median_aufrufe": 272,
+   "median_likes": 4,
+   "kommentare": 0,
+   "letzte_indizes": [
     66.3,
-    101.4
+    101.4,
+    90.2
    ],
    "urteil": "reduzieren",
    "vorbild": "eth_1912"
   },
-  "Anthropic": {
-   "bereich": "ki_tech",
-   "wertung": 94.0,
-   "videos_35_tage": 3,
-   "median_aufrufe": 295,
-   "median_likes": 2,
+  "Hyperliquid": {
+   "bereich": "krypto",
+   "wertung": 94.4,
+   "videos_35_tage": 4,
+   "median_aufrufe": 301.0,
+   "median_likes": 2.5,
    "kommentare": 0,
    "letzte_indizes": [
-    152.3,
-    69.4,
-    74.1
+    74.4,
+    136.7,
+    70.0
    ],
    "urteil": "reduzieren",
-   "vorbild": "ant_1812"
+   "vorbild": "hyperliquid_1712"
   },
   "Nike": {
    "bereich": "aktie",
-   "wertung": 93.5,
+   "wertung": 93.9,
    "videos_35_tage": 2,
    "median_aufrufe": 304.5,
    "median_likes": 2.0,
@@ -773,7 +770,7 @@
   },
   "Adobe": {
    "bereich": "ki_tech",
-   "wertung": 92.5,
+   "wertung": 93.1,
    "videos_35_tage": 1,
    "median_aufrufe": 244,
    "median_likes": 3,
@@ -784,9 +781,24 @@
    "urteil": "testen",
    "vorbild": "adobe_1012"
   },
+  "Anthropic": {
+   "bereich": "ki_tech",
+   "wertung": 93.0,
+   "videos_35_tage": 3,
+   "median_aufrufe": 287,
+   "median_likes": 2,
+   "kommentare": 0,
+   "letzte_indizes": [
+    69.4,
+    74.1,
+    107.2
+   ],
+   "urteil": "reduzieren",
+   "vorbild": "ant_2412"
+  },
   "Ethena": {
    "bereich": "krypto",
-   "wertung": 90.6,
+   "wertung": 91.4,
    "videos_35_tage": 1,
    "median_aufrufe": 204,
    "median_likes": 2,
@@ -799,7 +811,7 @@
   },
   "Krypto-Gesamtmarkt": {
    "bereich": "krypto",
-   "wertung": 89.6,
+   "wertung": 90.3,
    "videos_35_tage": 2,
    "median_aufrufe": 262.0,
    "median_likes": 2.0,
@@ -813,75 +825,75 @@
   }
  },
  "tagesaktuell_wertung": {
-  "wertung": 107.0,
-  "videos": 6
+  "wertung": 108.7,
+  "videos": 5
  },
  "zeiten_eigene": {
   "9": {
-   "wertung": 104.2,
-   "videos": 11
+   "wertung": 104.0,
+   "videos": 12
   },
   "10": {
-   "wertung": 109.7,
-   "videos": 9
+   "wertung": 110.6,
+   "videos": 12
   },
   "11": {
-   "wertung": 96.9,
+   "wertung": 97.2,
    "videos": 1
   },
   "12": {
-   "wertung": 95.3,
-   "videos": 6
+   "wertung": 94.0,
+   "videos": 10
   },
   "13": {
-   "wertung": 101.1,
+   "wertung": 101.0,
    "videos": 2
   },
   "14": {
-   "wertung": 107.3,
+   "wertung": 108.4,
    "videos": 4
   },
   "15": {
-   "wertung": 105.1,
+   "wertung": 104.7,
    "videos": 1
   },
   "16": {
-   "wertung": 99.3,
-   "videos": 4
+   "wertung": 100.8,
+   "videos": 5
   },
   "17": {
-   "wertung": 102.5,
+   "wertung": 102.3,
    "videos": 1
   },
   "18": {
-   "wertung": 95.9,
+   "wertung": 95.6,
    "videos": 18
   },
   "19": {
-   "wertung": 100.2,
-   "videos": 4
+   "wertung": 97.1,
+   "videos": 2
   },
   "20": {
-   "wertung": 95.6,
+   "wertung": 95.0,
    "videos": 2
   }
  },
  "haeufigkeit": {
   "1": {
-   "median_index": 78.0,
-   "videos": 10
+   "median_index": 79.1,
+   "videos": 9
   },
   "2": {
-   "median_index": 100.2,
+   "median_index": 99.0,
    "videos": 18
   },
   "3": {
-   "median_index": 95.2,
+   "median_index": 99.9,
    "videos": 22
   },
   "4": {
-   "median_index": 113.4,
-   "videos": 8
+   "median_index": 107.2,
+   "videos": 16
   },
   "6": {
    "median_index": 102.7,
@@ -968,10 +980,10 @@
    "name": "solana_2112",
    "thema": "Solana",
    "datum": "2026-12-21",
-   "index": 228.6,
-   "aufrufe": 429,
+   "index": 230.1,
+   "aufrufe": 439,
    "likes": 16,
-   "kommentare": 3,
+   "kommentare": 2,
    "shares": 1,
    "qualitaetsindex": 89.4,
    "woerter": 205,
@@ -1053,38 +1065,38 @@
  ],
  "merkmale_vergleich": {
   "woerter_je_satz": {
-   "beste": 6.99,
-   "schwaechste": 6.97
+   "beste": 7.07,
+   "schwaechste": 7.1
   },
   "lange_zahlwoerter": {
-   "beste": 1.64,
-   "schwaechste": 2.64
+   "beste": 2.0,
+   "schwaechste": 3.07
   },
   "hook_ist_frage": {
-   "beste": 0.55,
-   "schwaechste": 0.55
+   "beste": 0.57,
+   "schwaechste": 0.43
   },
   "bezug_letztes_video": {
-   "beste": 0.36,
-   "schwaechste": 0.09
+   "beste": 0.43,
+   "schwaechste": 0.21
   },
   "erster_chart_s": {
-   "beste": 11.59,
-   "schwaechste": 18.55
+   "beste": 10.79,
+   "schwaechste": 18.22
   },
   "woerter": {
-   "beste": 187.18,
-   "schwaechste": 185.09
+   "beste": 190.36,
+   "schwaechste": 191.29
   }
  },
- "korrelation_qualitaetsindex_erfolg": -0.21,
+ "korrelation_qualitaetsindex_erfolg": -0.14,
  "follower": [
   {
    "datum": "2026-12-24",
    "follower": 38
   }
  ],
- "letzte_anpassung": "2026-12-24",
+ "letzte_anpassung": "2026-12-28",
  "aenderungen": [
   {
    "datum": "2026-12-24",
@@ -1095,6 +1107,12 @@
     "Aktienvideo am Wochenende pausiert (Börse zu)",
     "Di Nachmittag 17 Uhr, Di Abend 19 Uhr"
    ]
+  },
+  {
+   "datum": "2026-12-28",
+   "was": [
+    "Do 18:00: Hyperliquid (94.4) → TAGESAKTUELL (108.7)"
+   ]
   }
  ],
  "auswahl": {
@@ -1103,20 +1121,20 @@
     "Solana",
     "Pi Network",
     "XRP",
-    "Algorand"
+    "Bitcoin"
    ],
    "nur_mit_starkem_anlass": [
-    "NEAR",
     "Ethereum",
+    "Hyperliquid",
     "Krypto-Gesamtmarkt"
    ]
   },
   "ki_tech": {
    "bevorzugt": [
-    "Nvidia",
     "IonQ",
-    "Broadcom",
-    "Oracle"
+    "SpaceX/Tesla",
+    "Nvidia",
+    "Broadcom"
    ],
    "nur_mit_starkem_anlass": [
     "Anthropic"
