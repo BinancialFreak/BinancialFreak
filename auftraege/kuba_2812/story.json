@@ -41,11 +41,17 @@
    "wort": 23
   },
   {
+   "typ": "mascot",
+   "z1": "ZUM",
+   "z2": "VERGLEICH",
+   "wort": 39
+  },
+  {
    "typ": "vs",
    "frage": "ÖLPREIS NACH ANGRIFF",
-   "a": "IRAN 02.03.: +6,7 %",
-   "b": "KUBA HEUTE: −0,9 %",
-   "wort": 39
+   "a": "IRAN · BRENT: +6,7 %",
+   "b": "KUBA · US-ÖL: −0,9 %",
+   "wort": 41
   },
   {
    "typ": "mascot",
@@ -55,10 +61,19 @@
   },
   {
    "typ": "warn",
-   "z1": "KUBA LIEFERT KEIN ÖL",
-   "z2": "ES BRAUCHT ÖL",
-   "z3": "KEIN GROSSER EXPORTEUR",
+   "z1": "KUBA IST KEIN",
+   "z2": "GROSSER LIEFERANT",
    "wort": 62
+  },
+  {
+   "typ": "level",
+   "pill": "KUBAS ÖLVERBRAUCH",
+   "wert": "100.000 FASS",
+   "jetzt": "EIGENE FÖRDERUNG: 40.000",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "REST WIRD EINGEFÜHRT",
+   "wort": 67
   },
   {
    "typ": "level",
@@ -67,7 +82,7 @@
    "jetzt": "JETZT 29,80 $",
    "farbe": "rot",
    "richtung": "runter",
-   "text": "VERLIERER DES TAGES",
+   "text": "AM NACHMITTAG",
    "wort": 76
   },
   {
@@ -87,7 +102,7 @@
   {
    "typ": "rsi",
    "pill": "RSI (14) · US-ÖL",
-   "wert": 43,
+   "wert": 44,
    "wort": 108
   },
   {
@@ -166,7 +181,7 @@
    "jetzt": "JETZT 80,20 $",
    "farbe": "rot",
    "richtung": "hoch",
-   "text": "HOCH VOM 22.12.",
+   "text": "NAHE HOCH VOM 22.12.",
    "wort": 169
   },
   {
