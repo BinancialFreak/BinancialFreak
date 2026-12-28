@@ -1,0 +1,210 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · STAND 28.12.2026, 16:33 UHR · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "CARNIVAL",
+   "symbol": "C",
+   "farbe": "rot",
+   "sub": "AIDA-MUTTER FÄLLT",
+   "sub_size": 60,
+   "sub_farbe": "rot",
+   "p0": 30.51,
+   "p1": 29.9,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "CARNIVAL · 90 TAGE",
+   "pill": "JETZT: 29,90 $",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 31.32,
+     "text": "31,32 $",
+     "sub": "HOCH 04.11.",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "wort": 13
+  },
+  {
+   "typ": "mascot",
+   "z1": "ÜBERRASCHEND",
+   "z2": "KUBA FEHLT",
+   "size2": 66,
+   "wort": 25
+  },
+  {
+   "typ": "warn",
+   "z1": "KEINE US-SCHIFFE",
+   "z2": "IN KUBA",
+   "z3": "VERBOT SEIT JUNI 2019",
+   "wort": 29
+  },
+  {
+   "typ": "level",
+   "pill": "KOSTEN DES VERBOTS",
+   "wert": "4 BIS 6 CENT",
+   "jetzt": "GEWINN JE AKTIE: ÜBER 4 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "LAUT BENZINGA",
+   "wort": 40
+  },
+  {
+   "typ": "mascot",
+   "z1": "ES GEHT NICHT",
+   "z2": "UM HAVANNA",
+   "size2": 66,
+   "wort": 51
+  },
+  {
+   "typ": "warn",
+   "z1": "ES GEHT UM DIE",
+   "z2": "KARIBIK",
+   "z3": "ROUTEN UND FLÜGE",
+   "wort": 61
+  },
+  {
+   "typ": "level",
+   "pill": "ABGESAGTE REISEN",
+   "wert": "KEINE",
+   "jetzt": "STAND: BÖRSENSTART",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "LAUT MEDIENBERICHTEN",
+   "wort": 69
+  },
+  {
+   "typ": "mascot",
+   "z1": "GESCHÄFTSJAHR",
+   "z2": "2026",
+   "wort": 77
+  },
+  {
+   "typ": "level",
+   "pill": "JAHRESGEWINN 2026",
+   "wert": "3,1 MRD. $",
+   "jetzt": "GEMELDET AM 18.12.",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "REKORD",
+   "wort": 83
+  },
+  {
+   "typ": "save",
+   "wort": 92
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14) · 28.12.",
+   "wert": 54,
+   "wort": 100
+  },
+  {
+   "typ": "level",
+   "pill": "50-TAGE-SCHNITT",
+   "wert": "28,88 $",
+   "jetzt": "JETZT 29,90 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KURS LIEGT DARÜBER",
+   "wort": 112
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "ERHO-",
+   "z2": "LUNG",
+   "fuss": "AUSLÖSER: SCHLUSS > 31 $",
+   "wort": 126
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER ERHOLUNG",
+   "wert": "31 $",
+   "jetzt": "JETZT 29,90 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "NAHE DEM HOCH",
+   "wort": 132
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE ERHOLUNG",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    34,
+    32
+   ],
+   "nk": 0,
+   "einheit": "$",
+   "wort": 139
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCK-",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 29 $",
+   "wort": 144
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER RÜCKFALL",
+   "wert": "29 $",
+   "jetzt": "JETZT 29,90 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "50-TAGE-SCHNITT",
+   "wort": 150
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    28,
+    27
+   ],
+   "nk": 0,
+   "einheit": "$",
+   "wort": 157
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 162
+  },
+  {
+   "typ": "vs",
+   "frage": "DEINE MEINUNG?",
+   "a": "ERHOLUNG > 31 $",
+   "b": "RÜCKFALL < 29 $",
+   "wort": 169
+  },
+  {
+   "typ": "hook",
+   "name": "CARNIVAL",
+   "symbol": "C",
+   "farbe": "rot",
+   "sub": "ANGST ODER ANFANG?",
+   "sub_size": 56,
+   "sub_farbe": "gelb",
+   "wort": 176
+  }
+ ]
+}
