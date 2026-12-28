@@ -2293,6 +2293,27 @@
    "manuell": true,
    "vorbild": "nvidia_1612",
    "auswahlgrund": "Rheinmetall heute mit vorn im DAX (gegen Mittag rund +3 %), Anlass laut Medienberichten: Rüstungsexporte 2026 mit 20,71 Mrd. € auf Rekord (Ursache des Kursplus nicht belegt). Andere Branche als Mittagsvideo Oracle. Marken vom 02.12. geprüft. Letzter Schluss 23.12.: 824,30 €."
+  },
+  {
+   "name": "kuba_2812",
+   "thema": "Ölpreis nach US-Angriff auf Kuba",
+   "erstellt": "2026-12-28",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 86.3,
+   "szenen": 23,
+   "szenen_laenge_avg_s": 3.75,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "musikstil": "standard",
+   "cover_typ": "frage_mit_kurs",
+   "qualitaetsindex": 88.2,
+   "titel": "US-Angriff auf Kuba: Warum bleibt Öl so ruhig?",
+   "geplant_utc": null,
+   "manuell": true,
+   "vorbild": "pi_1012",
+   "auswahlgrund": "Nutzerwunsch, Nachrichtenlage 28.12."
   }
  ]
 }
