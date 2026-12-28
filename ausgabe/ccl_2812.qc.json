@@ -1,7 +1,7 @@
 {
  "video": "ccl_2812.mp4",
- "dauer_s": 74.7,
- "qualitaetsindex_vorlaeufig": 89.1,
+ "dauer_s": 74.85,
+ "qualitaetsindex_vorlaeufig": 89.2,
  "stufe": "hoch",
  "freigabe": true,
  "blocker": [],
@@ -16,7 +16,7 @@
  },
  "gemessen": {
   "lufs": -14.2,
-  "true_peak_db": -1.8,
+  "true_peak_db": -2.0,
   "stille_luecken": 0,
   "woerter_pro_min": 152,
   "pausen_ueber_055s": 0,
