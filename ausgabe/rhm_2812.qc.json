@@ -1,7 +1,7 @@
 {
  "video": "rhm_2812.mp4",
  "dauer_s": 84.59,
- "qualitaetsindex_vorlaeufig": 96.7,
+ "qualitaetsindex_vorlaeufig": 97.6,
  "stufe": "referenzkandidat",
  "freigabe": true,
  "blocker": [],
@@ -10,23 +10,23 @@
  ],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 84,
+  "schnitt_dynamik": 88,
   "hook": 100,
   "spannung_dramaturgie": 100,
   "untertitel": 100,
   "musik_sound": 100
  },
  "gemessen": {
-  "lufs": -14.3,
-  "true_peak_db": -1.9,
+  "lufs": -14.2,
+  "true_peak_db": -2.0,
   "stille_luecken": 0,
   "woerter_pro_min": 143,
   "pausen_ueber_055s": 0,
   "laengste_pause_s": 0.49,
-  "szenen": 23,
-  "szene_avg_s": 3.68,
-  "szene_max_s": 6.53,
-  "szenen_ueber_6s": 1
+  "szenen": 24,
+  "szene_avg_s": 3.52,
+  "szene_max_s": 5.03,
+  "szenen_ueber_6s": 0
  },
  "nicht_technisch_geprueft": [
   "animationen_grafik",
