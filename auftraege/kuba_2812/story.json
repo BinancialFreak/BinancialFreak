@@ -1,0 +1,225 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · STAND 28.12.2026, 16:16 UHR · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "KUBA",
+   "symbol": "K",
+   "farbe": "rot",
+   "sub": "ÖL REAGIERT KAUM",
+   "sub_size": 62,
+   "sub_farbe": "gelb",
+   "p0": 80.93,
+   "p1": 80.2,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "warn",
+   "z1": "US-ANGRIFF",
+   "z2": "HAFEN VON HAVANNA",
+   "z3": "LAUT US-REGIERUNG · 28.12.",
+   "wort": 11
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "US-ÖL (WTI) · 90 TAGE",
+   "pill": "JETZT: 80,20 $",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 105.83,
+     "text": "105,83 $",
+     "sub": "HOCH 15.09.",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "wort": 23
+  },
+  {
+   "typ": "vs",
+   "frage": "ÖLPREIS NACH ANGRIFF",
+   "a": "IRAN 02.03.: +6,7 %",
+   "b": "KUBA HEUTE: −0,9 %",
+   "wort": 39
+  },
+  {
+   "typ": "mascot",
+   "z1": "WARUM SO",
+   "z2": "RUHIG?",
+   "wort": 56
+  },
+  {
+   "typ": "warn",
+   "z1": "KUBA LIEFERT KEIN ÖL",
+   "z2": "ES BRAUCHT ÖL",
+   "z3": "KEIN GROSSER EXPORTEUR",
+   "wort": 62
+  },
+  {
+   "typ": "level",
+   "pill": "CARNIVAL · KREUZFAHRT",
+   "wert": "−2,3 %",
+   "jetzt": "JETZT 29,80 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "VERLIERER DES TAGES",
+   "wort": 76
+  },
+  {
+   "typ": "level",
+   "pill": "GOLD",
+   "wert": "−1,1 %",
+   "jetzt": "JETZT 3.605 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "KEINE FLUCHT IN GOLD",
+   "wort": 88
+  },
+  {
+   "typ": "save",
+   "wort": 100
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14) · US-ÖL",
+   "wert": 43,
+   "wort": 108
+  },
+  {
+   "typ": "mascot",
+   "z1": "ABER",
+   "z2": "NICHT VORBEI",
+   "wort": 121
+  },
+  {
+   "typ": "domino",
+   "pill": "WAS JETZT ZÄHLT",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "KUBA",
+     "text": "BRICHT BEZIEHUNGEN AB"
+    },
+    {
+     "preis": "TRUMP",
+     "text": "DROHT BEI VERGELTUNG"
+    },
+    {
+     "preis": "OFFEN",
+     "text": "KOMMT DIE ESKALATION?"
+    }
+   ],
+   "wort": 127
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 60,
+   "z1": "BLEIBT",
+   "z2": "RUHIG",
+   "fuss": "AUSLÖSER: SCHLUSS < 80 $",
+   "wort": 144
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER BERUHIGUNG",
+   "wert": "80 $",
+   "jetzt": "JETZT 80,20 $",
+   "farbe": "gruen",
+   "richtung": "runter",
+   "text": "ÖL WIRD BILLIGER",
+   "wort": 151
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE BERUHIGUNG",
+   "pill_farbe": "gruen",
+   "richtung": "runter",
+   "ziele": [
+    78,
+    76
+   ],
+   "nk": 0,
+   "einheit": "$",
+   "wort": 158
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 40,
+   "z1": "ESKA-",
+   "z2": "LATION",
+   "fuss": "AUSLÖSER: SCHLUSS > 84 $",
+   "wort": 163
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER ESKALATION",
+   "wert": "84 $",
+   "jetzt": "JETZT 80,20 $",
+   "farbe": "rot",
+   "richtung": "hoch",
+   "text": "HOCH VOM 22.12.",
+   "wort": 169
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE ESKALATION",
+   "pill_farbe": "rot",
+   "richtung": "hoch",
+   "ziele": [
+    90,
+    87
+   ],
+   "nk": 0,
+   "einheit": "$",
+   "wort": 176
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "DIE NÄCHSTEN MARKEN",
+   "pill": "60 ZU 40",
+   "pill_farbe": "gelb",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 84,
+     "text": "84 $",
+     "sub": "ESKALATION",
+     "farbe": "rot"
+    },
+    {
+     "y": 80,
+     "text": "80 $",
+     "sub": "BERUHIGUNG",
+     "farbe": "gruen"
+    }
+   ],
+   "marken_ab": 0.8,
+   "wort": 181
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 187
+  },
+  {
+   "typ": "hook",
+   "name": "KUBA",
+   "symbol": "K",
+   "farbe": "rot",
+   "sub": "EIN SCHLAG ODER ESKALATION?",
+   "sub_size": 44,
+   "sub_farbe": "gelb",
+   "wort": 194
+  }
+ ]
+}
