@@ -1,14 +1,14 @@
 {
  "video": "kuba_2812.mp4",
  "dauer_s": 86.3,
- "qualitaetsindex_vorlaeufig": 88.7,
+ "qualitaetsindex_vorlaeufig": 88.3,
  "stufe": "hoch",
  "freigabe": true,
  "blocker": [],
  "hinweise": [],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 84,
+  "schnitt_dynamik": 81,
   "hook": 60,
   "spannung_dramaturgie": 100,
   "untertitel": 100,
@@ -16,13 +16,13 @@
  },
  "gemessen": {
   "lufs": -14.1,
-  "true_peak_db": -1.8,
+  "true_peak_db": -1.9,
   "stille_luecken": 0,
   "woerter_pro_min": 151,
   "pausen_ueber_055s": 0,
   "laengste_pause_s": 0.5,
-  "szenen": 21,
-  "szene_avg_s": 4.11,
+  "szenen": 23,
+  "szene_avg_s": 3.75,
   "szene_max_s": 7.57,
   "szenen_ueber_6s": 1
  },
