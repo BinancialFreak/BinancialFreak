@@ -2,7 +2,7 @@
  "video": "rhm_2812.mp4",
  "dauer_s": 84.59,
  "qualitaetsindex_vorlaeufig": 97.6,
- "stufe": "referenzkandidat",
+ "stufe": "hoch",
  "freigabe": true,
  "blocker": [],
  "hinweise": [
@@ -28,15 +28,12 @@
   "szene_max_s": 5.03,
   "szenen_ueber_6s": 0
  },
- "nicht_technisch_geprueft": [
-  "animationen_grafik",
-  "inhalt_richtigkeit",
-  "cover_marke"
- ],
+ "nicht_technisch_geprueft": [],
  "manuell": {
-  "animationen_grafik": null,
-  "inhalt_richtigkeit": null,
-  "cover_marke": null
+  "animationen_grafik": 84.0,
+  "inhalt_richtigkeit": 92.0,
+  "cover_marke": 82.0
  },
- "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat."
+ "hinweis": "Index vorläufig, bis die Produktionssitzung die manuellen Kriterien nach Sichtung eingetragen hat.",
+ "qualitaetsindex": 94.9
 }

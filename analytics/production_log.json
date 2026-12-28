@@ -2265,6 +2265,34 @@
    "manuell": true,
    "vorbild": "hyperliquid_1712",
    "auswahlgrund": "TAGESAKTUELL (Mo krypto_frueh): alle anderen 5 Rotationscoins (BTC, XRP, Solana, ETH, Algorand) in den letzten 3 Tagen (25.-27.12.) bereits verwendet, nur Hyperliquid (zuletzt 24.12.) frei. Zusätzlich klarer Anlass: HYPE-Spot-ETFs laut Medienberichten (PANews) die vierte Woche in Folge mit Netto-Zuflüssen, während SOL-ETFs in derselben Woche rund 2,28 Mio. $ Netto-Abfluss verzeichneten (gutes Entweder-oder gegen Solana)."
+  },
+  {
+   "name": "rhm_2812",
+   "thema": "Rheinmetall",
+   "erstellt": "2026-12-28T13:46:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 84.59,
+   "szenen": 24,
+   "szenen_laenge_avg_s": 3.52,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 94.9,
+   "experiment": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "titel": "Rheinmetall: Minus 47 % im Rekordjahr – Ausbruch oder Rückfall?",
+   "geplant_utc": "2026-12-28T15:00:00Z",
+   "manuell": true,
+   "vorbild": "nvidia_1612",
+   "auswahlgrund": "Rheinmetall heute mit vorn im DAX (gegen Mittag rund +3 %), Anlass laut Medienberichten: Rüstungsexporte 2026 mit 20,71 Mrd. € auf Rekord (Ursache des Kursplus nicht belegt). Andere Branche als Mittagsvideo Oracle. Marken vom 02.12. geprüft. Letzter Schluss 23.12.: 824,30 €."
   }
  ]
 }
