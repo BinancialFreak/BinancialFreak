@@ -1,2 +1,5 @@
-RHM.DE
-^GDAXI
+BZ=F
+CL=F
+^GSPC
+CCL
+GC=F
