@@ -128,12 +128,27 @@
    "wort": 86
   },
   {
-   "typ": "bigpct",
-   "wert": 18.9,
-   "farbe": "gruen",
-   "pill": "SEIT SCHLUSS 20.11.",
-   "serie": "tage24",
-   "label": "693,40 € → 824,30 €",
+   "typ": "chartmarken",
+   "titel": "SEIT DEM NOVEMBERTIEF",
+   "pill": "+18,9 %",
+   "pill_farbe": "gruen",
+   "farbe": "weiss",
+   "lauf": 1.0,
+   "marken": [
+    {
+     "y": 693.4,
+     "text": "693 €",
+     "sub": "SCHLUSS 20.11.",
+     "farbe": "rot"
+    },
+    {
+     "y": 824.3,
+     "text": "824 €",
+     "sub": "SCHLUSS 23.12.",
+     "farbe": "gruen"
+    }
+   ],
+   "marken_ab": 0.8,
    "wort": 98
   },
   {
@@ -248,6 +263,13 @@
    "wort": 178
   },
   {
+   "typ": "vs",
+   "frage": "DEINE MEINUNG?",
+   "a": "AUSBRUCH > 860 €",
+   "b": "RÜCKFALL < 790 €",
+   "wort": 185
+  },
+  {
    "typ": "hook",
    "name": "−47 %",
    "symbol": "R",
@@ -255,7 +277,7 @@
    "sub": "AUSBRUCH ODER RÜCKFALL?",
    "sub_size": 48,
    "sub_farbe": "gelb",
-   "wort": 185
+   "wort": 189
   }
  ]
 }
