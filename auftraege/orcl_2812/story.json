@@ -91,6 +91,16 @@
    "wort": 60
   },
   {
+   "typ": "level",
+   "pill": "RÜCKFALL AUSGEBLIEBEN",
+   "wert": "UNTER 105,50 $",
+   "jetzt": "TIEFSTER SCHLUSS 112,42 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "HAUPTSZENARIO RICHTIG",
+   "wort": 68
+  },
+  {
    "typ": "warn",
    "z1": "DAS ÜBERSEHEN VIELE",
    "z2": "6 HANDELSTAGE",
@@ -192,7 +202,7 @@
    "z1": "RÜCKFALL",
    "z2": "UNTER 115 $",
    "fuss": "AUSLÖSER: SCHLUSS < 115 $",
-   "wort": 176
+   "wort": 174
   },
   {
    "typ": "ziele",
@@ -203,7 +213,7 @@
     102.0
    ],
    "nk": 0,
-   "wort": 182
+   "wort": 180
   },
   {
    "typ": "chartmarken",
@@ -246,7 +256,7 @@
    "marken_ab": 0.8,
    "jetzt": "120,04 $",
    "jetzt_farbe": "gruen",
-   "wort": 193
+   "wort": 191
   },
   {
    "typ": "hook",
@@ -256,7 +266,7 @@
    "sub": "AUSBRUCH ODER RÜCKFALL?",
    "sub_size": 54,
    "sub_farbe": "gelb",
-   "wort": 200
+   "wort": 198
   }
  ]
 }
