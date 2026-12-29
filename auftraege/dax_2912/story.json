@@ -1,0 +1,282 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · AKTIENCHECK · SCHLUSS 28.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "DAX",
+   "symbol": "D",
+   "farbe": "gruen",
+   "sub_size": 52,
+   "sub": "REKORD BIS MORGEN?",
+   "sub_farbe": "gelb",
+   "p0": 24823.37,
+   "p1": 26454.58,
+   "nk": 0,
+   "einheit": "PKT",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "90 TAGE",
+   "pill": "NUR 2 % FEHLEN",
+   "farbe": "weiss",
+   "lauf": 0.7,
+   "marken_ab": 0.6,
+   "marken": [
+    {
+     "y": 27001.67,
+     "text": "27.002",
+     "sub": "REKORD 12.11.",
+     "farbe": "gelb"
+    }
+   ],
+   "wort": 8
+  },
+  {
+   "typ": "mascot",
+   "z1": "MORGEN 14 UHR",
+   "z2": "LETZTER HANDEL 2026",
+   "size2": 54,
+   "wort": 13
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "DAX · MARKEN VOM 23.12.",
+   "zeilen": [
+    {
+     "text": "SCHLUSS ÜBER 26.100",
+     "detail": "AM 23.12.: 26.306",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 26.600",
+     "detail": "HOCH HEUTE: 26.537",
+     "ok": false
+    }
+   ],
+   "fuss": "1 ERFÜLLT · 1 OFFEN",
+   "wort": 23
+  },
+  {
+   "typ": "level",
+   "pill": "ZIEL VOM 23.12.",
+   "wert": "26.600",
+   "jetzt": "HOCH HEUTE: 26.537",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "NOCH OFFEN",
+   "wort": 33
+  },
+  {
+   "typ": "level",
+   "pill": "SCHLUSS MONTAG 28.12.",
+   "wert": "26.455",
+   "jetzt": "16.12.: 24.823",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "6. PLUS IN FOLGE",
+   "wort": 41
+  },
+  {
+   "typ": "bigpct",
+   "wert": 6.6,
+   "farbe": "gruen",
+   "pill": "SCHLUSS 16.12. BIS 28.12.",
+   "label": "LETZTE 9 HANDELSTAGE",
+   "serie": "tage24",
+   "wort": 50
+  },
+  {
+   "typ": "mascot",
+   "z1": "DAS ÜBERRASCHENDE",
+   "z2": "DIE JAHRESBILANZ",
+   "size2": 56,
+   "wort": 58
+  },
+  {
+   "typ": "level",
+   "pill": "DAX SEIT JAHRESBEGINN",
+   "wert": "+8 %",
+   "jetzt": "LAUT MEDIENBERICHTEN",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "GUTES JAHR",
+   "wort": 64
+  },
+  {
+   "typ": "vs",
+   "frage": "2026 IM DAX",
+   "a": "BAYER: RUND +50 %",
+   "b": "RHEINMETALL: RUND −45 %",
+   "wort": 73
+  },
+  {
+   "typ": "domino",
+   "pill": "AUTOWERTE 2026",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "RUND −33 %",
+     "text": "VOLKSWAGEN"
+    },
+    {
+     "preis": "RUND −33 %",
+     "text": "MERCEDES-BENZ"
+    }
+   ],
+   "wort": 83
+  },
+  {
+   "typ": "warn",
+   "z1": "DER INDEX STEIGT",
+   "z2": "NICHT JEDE AKTIE",
+   "wort": 92
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "2 % BIS ZUM REKORD",
+   "pill_farbe": "cyan",
+   "hoch": "SCHLUSSHOCH 26.772",
+   "jetzt": "26.455",
+   "achse": [
+    "AUG",
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "gruen",
+   "rot": false,
+   "serie": "tage90",
+   "wort": 102
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "NACH DEM REKORD",
+   "pill": "−7,7 %",
+   "pill_farbe": "rot",
+   "farbe": "weiss",
+   "lauf": 0.8,
+   "marken_ab": 0.8,
+   "marken": [
+    {
+     "y": 26771.88,
+     "text": "26.772",
+     "sub": "SCHLUSS 12.11.",
+     "farbe": "gruen"
+    },
+    {
+     "y": 24702.13,
+     "text": "24.702",
+     "sub": "SCHLUSS 25.11.",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 111
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 62,
+   "wort": 122
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "ANLAUF AUF",
+   "z2": "DAS REKORDHOCH",
+   "fuss": "SCHLUSS > 26.600",
+   "wort": 135
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    27300.0,
+    27000.0
+   ],
+   "nk": 0,
+   "einheit": "PKT",
+   "wort": 144
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCKSETZER",
+   "z2": "NACH DER RALLY",
+   "fuss": "SCHLUSS < 26.000",
+   "wort": 149
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    25700.0,
+    25400.0
+   ],
+   "nk": 0,
+   "einheit": "PKT",
+   "wort": 157
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "27.002",
+     "text": "REKORDHOCH 12.11.",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "26.600",
+     "text": "AUSLÖSER ANLAUF",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "26.455",
+     "text": "SCHLUSS 28.12.",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "26.000",
+     "text": "AUSLÖSER RÜCKSETZER",
+     "farbe": "rot"
+    },
+    {
+     "preis": "25.700",
+     "text": "NAHE 50-TAGE-SCHNITT",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 162
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 174
+  },
+  {
+   "typ": "hook",
+   "name": "DAX",
+   "symbol": "D",
+   "farbe": "gruen",
+   "sub_size": 46,
+   "sub": "REKORD ODER RÜCKSETZER?",
+   "sub_farbe": "gelb",
+   "wort": 181
+  }
+ ]
+}
