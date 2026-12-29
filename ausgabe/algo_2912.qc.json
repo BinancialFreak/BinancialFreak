@@ -1,14 +1,14 @@
 {
  "video": "algo_2912.mp4",
- "dauer_s": 68.37,
- "qualitaetsindex_vorlaeufig": 91.2,
+ "dauer_s": 74.11,
+ "qualitaetsindex_vorlaeufig": 91.5,
  "stufe": "hoch",
  "freigabe": true,
  "blocker": [],
  "hinweise": [],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 96,
+  "schnitt_dynamik": 98,
   "hook": 60,
   "spannung_dramaturgie": 100,
   "untertitel": 100,
@@ -16,14 +16,14 @@
  },
  "gemessen": {
   "lufs": -14.5,
-  "true_peak_db": -2.0,
+  "true_peak_db": -1.9,
   "stille_luecken": 0,
-  "woerter_pro_min": 176,
+  "woerter_pro_min": 162,
   "pausen_ueber_055s": 0,
-  "laengste_pause_s": 0.46,
+  "laengste_pause_s": 0.5,
   "szenen": 20,
-  "szene_avg_s": 3.42,
-  "szene_max_s": 4.48,
+  "szene_avg_s": 3.71,
+  "szene_max_s": 4.73,
   "szenen_ueber_6s": 0
  },
  "nicht_technisch_geprueft": [
