@@ -1,6 +1,6 @@
 {
  "nachlauf": 1.5,
- "quelle": "QUELLE: YAHOO FINANCE · STAND 28.12.2026, 16:33 UHR · KEINE ANLAGEBERATUNG",
+ "quelle": "QUELLE: YAHOO FINANCE · SCHLUSS 28.12.2026 · KEINE ANLAGEBERATUNG",
  "szenen": [
   {
    "typ": "hook",
@@ -11,7 +11,7 @@
    "sub_size": 60,
    "sub_farbe": "rot",
    "p0": 30.51,
-   "p1": 29.9,
+   "p1": 29.92,
    "nk": 2,
    "einheit": "$",
    "wort": 0
@@ -19,7 +19,7 @@
   {
    "typ": "chartmarken",
    "titel": "CARNIVAL · 90 TAGE",
-   "pill": "JETZT: 29,90 $",
+   "pill": "MONTAG: 29,92 $",
    "pill_farbe": "cyan",
    "farbe": "weiss",
    "marken": [
@@ -75,7 +75,7 @@
    "typ": "level",
    "pill": "ABGESAGTE REISEN",
    "wert": "KEINE",
-   "jetzt": "STAND: BÖRSENSTART",
+   "jetzt": "STAND: MONTAG",
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "LAUT MEDIENBERICHTEN",
@@ -85,7 +85,7 @@
    "typ": "mascot",
    "z1": "GESCHÄFTSJAHR",
    "z2": "2026",
-   "wort": 78
+   "wort": 79
   },
   {
    "typ": "level",
@@ -95,27 +95,27 @@
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "REKORD",
-   "wort": 84
+   "wort": 85
   },
   {
    "typ": "save",
-   "wort": 93
+   "wort": 94
   },
   {
    "typ": "rsi",
    "pill": "RSI (14) · 28.12.",
    "wert": 54,
-   "wort": 101
+   "wort": 102
   },
   {
    "typ": "level",
    "pill": "50-TAGE-SCHNITT",
    "wert": "28,88 $",
-   "jetzt": "JETZT 29,90 $",
+   "jetzt": "SCHLUSS 29,92 $",
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "KURS LIEGT DARÜBER",
-   "wort": 113
+   "wort": 114
   },
   {
    "typ": "szenario",
@@ -125,17 +125,17 @@
    "z1": "ERHO-",
    "z2": "LUNG",
    "fuss": "AUSLÖSER: SCHLUSS > 31 $",
-   "wort": 127
+   "wort": 128
   },
   {
    "typ": "level",
    "pill": "AUSLÖSER ERHOLUNG",
    "wert": "31 $",
-   "jetzt": "JETZT 29,90 $",
+   "jetzt": "SCHLUSS 29,92 $",
    "farbe": "gruen",
    "richtung": "hoch",
    "text": "NAHE DEM HOCH",
-   "wort": 133
+   "wort": 134
   },
   {
    "typ": "ziele",
@@ -148,7 +148,7 @@
    ],
    "nk": 0,
    "einheit": "$",
-   "wort": 140
+   "wort": 141
   },
   {
    "typ": "szenario",
@@ -158,17 +158,17 @@
    "z1": "RÜCK-",
    "z2": "FALL",
    "fuss": "AUSLÖSER: SCHLUSS < 29 $",
-   "wort": 145
+   "wort": 146
   },
   {
    "typ": "level",
    "pill": "AUSLÖSER RÜCKFALL",
    "wert": "29 $",
-   "jetzt": "JETZT 29,90 $",
+   "jetzt": "SCHLUSS 29,92 $",
    "farbe": "rot",
    "richtung": "runter",
    "text": "50-TAGE-SCHNITT",
-   "wort": 151
+   "wort": 152
   },
   {
    "typ": "ziele",
@@ -181,20 +181,20 @@
    ],
    "nk": 0,
    "einheit": "$",
-   "wort": 158
+   "wort": 159
   },
   {
    "typ": "warn",
    "z1": "NUR MEINE EINSCHÄTZUNG",
    "z2": "KEINE ANLAGEBERATUNG",
-   "wort": 163
+   "wort": 164
   },
   {
    "typ": "vs",
    "frage": "DEINE MEINUNG?",
    "a": "ERHOLUNG > 31 $",
    "b": "RÜCKFALL < 29 $",
-   "wort": 170
+   "wort": 171
   },
   {
    "typ": "hook",
@@ -204,7 +204,7 @@
    "sub": "ANGST ODER ANFANG?",
    "sub_size": 56,
    "sub_farbe": "gelb",
-   "wort": 177
+   "wort": 178
   }
  ]
 }
