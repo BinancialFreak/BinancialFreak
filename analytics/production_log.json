@@ -2415,6 +2415,32 @@
    "manuell": true,
    "vorbild": "nvidia_1612 (Aufbau, nvda_2712 als Ableger)",
    "auswahlgrund": "KI/Tech 12-Uhr-Slot. Anlass laut FourWeekMBA (Stand 24.12.): Micron +538 Mrd. $ Börsenwert im Jahr (+166 %), Nvidia -1.128 Mrd. $; Aktie seit 21.12. -6,7 % (Schluss 28.12. 746,26 $, RSI 48, SMA20 749,04, SMA50 772,54). Marken vom 22.12.: Rückfall <780 und Ziel 764 erfüllt, Erholung >820 nicht. Szenarien: Rückfall 55 % <720 -> 700/680; Erholung 45 % >780 -> 860/800."
+  },
+  {
+   "name": "dax_2912",
+   "thema": "DAX",
+   "erstellt": "2026-12-29T13:42:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+8%",
+   "laenge_s": 88.4,
+   "szenen": 22,
+   "szenen_laenge_avg_s": 4.02,
+   "hook_typ": "frage",
+   "cta_typ": "kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "frage",
+   "qualitaetsindex": 90.7,
+   "experiment": [
+    "E3",
+    "E4"
+   ],
+   "titel": "DAX: Schafft er bis morgen noch den Rekord?",
+   "geplant_utc": "2026-12-29T16:00:00Z",
+   "manuell": true,
+   "vorbild": "dax_2312",
+   "auswahlgrund": "DAX = bevorzugter Wert (Wertung 106,2) mit neuem Anlass: letzter verkuerzter Handelstag 2026 am 30.12. (Xetra bis 14 Uhr, laut aktiencheck), sechstes Plus in Folge (Schluss 28.12. 26.454,58; +6,6 % seit 16.12.), rund 2 % bis Rekordhoch 27.001,67. Jahresbilanz laut Medienberichten: DAX gut +8 %, Bayer rund +50 %, Rheinmetall rund -45 %. Marke 23.12. >26.100 erfuellt, Ziel 26.600 offen. RSI 62, SMA20 25.640, SMA50 25.719. Anlauf 55 % >26.600 -> 27.000/27.300; Ruecksetzer 45 % <26.000 -> 25.700/25.400."
   }
  ]
 }
