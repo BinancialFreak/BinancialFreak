@@ -1,0 +1,243 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · FOURWEEKMBA · STAND 28.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "MICRON",
+   "symbol": "M",
+   "farbe": "gruen",
+   "sub": "+166 % IM JAHR",
+   "sub_size": 56,
+   "sub_farbe": "gruen",
+   "p0": 800.0,
+   "p1": 746.26,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "bigpct",
+   "wert": -6.7,
+   "farbe": "rot",
+   "pill": "28.12. · SCHLUSS 746,26 $",
+   "label": "IN EINER WOCHE",
+   "serie": "tage7",
+   "wort": 6
+  },
+  {
+   "typ": "line",
+   "titel": "MICRON · 90 TAGE",
+   "pill": "-32 % VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "1.097 $",
+   "jetzt": "746 $",
+   "achse": [
+    "AUG",
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true,
+   "serie": "tage90",
+   "wort": 17
+  },
+  {
+   "typ": "mascot",
+   "z1": "+538 MRD. $ BÖRSENWERT",
+   "z2": "NVIDIA: -1.128 MRD. $",
+   "size2": 48,
+   "wort": 28
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "MICRON · MARKEN VOM 22.12.",
+   "zeilen": [
+    {
+     "text": "SCHLUSS ÜBER 820 $",
+     "detail": "HÖCHSTER SCHLUSS SEITDEM: 774 $",
+     "ok": "nein"
+    },
+    {
+     "text": "SCHLUSS UNTER 780 $",
+     "detail": "AM 22.12.: 773,92 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 1 · 764 $",
+     "detail": "SCHLUSS 24.12.: 760,19 $",
+     "ok": true
+    }
+   ],
+   "fuss": "RÜCKFALL ERFÜLLT",
+   "wort": 39
+  },
+  {
+   "typ": "mascot",
+   "z1": "ZIEL 2 · 726 $",
+   "z2": "NUR IM TIEF: 725 $",
+   "size2": 52,
+   "wort": 53
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 62
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "33 MRD. $",
+     "text": "WACHSTUM DURCH PREISE"
+    },
+    {
+     "preis": "36 MRD. $",
+     "text": "WACHSTUM INSGESAMT"
+    }
+   ],
+   "wort": 71
+  },
+  {
+   "typ": "mascot",
+   "z1": "PREIS STATT MENGE",
+   "z2": "SCHÄTZUNG FOURWEEKMBA",
+   "size2": 48,
+   "wort": 83
+  },
+  {
+   "typ": "bigpct",
+   "wert": -32.0,
+   "farbe": "rot",
+   "pill": "SCHLUSS 28.12. · 746,26 $",
+   "label": "VOM HOCH VOM 01.10.",
+   "wort": 92
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "749,04 $",
+   "jetzt": "JETZT 746,26 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "KNAPP DARUNTER",
+   "wort": 107
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 50 TAGE",
+   "wert": "772,54 $",
+   "jetzt": "JETZT 746,26 $",
+   "farbe": "weiss",
+   "richtung": "hoch",
+   "text": "DARUNTER",
+   "wort": 122
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 48,
+   "wort": 135
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 147
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "rot",
+   "prozent": 55,
+   "z1": "RÜCKFALL",
+   "z2": "UNTER DIE MARKE",
+   "fuss": "SCHLUSS < 720 $",
+   "wort": 155
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    700.0,
+    680.0
+   ],
+   "nk": 0,
+   "wort": 165
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 45,
+   "z1": "ERHOLUNG",
+   "z2": "ÜBER DEN SCHNITT",
+   "fuss": "SCHLUSS > 780 $",
+   "wort": 170
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    860.0,
+    800.0
+   ],
+   "nk": 0,
+   "wort": 179
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "800 $",
+     "text": "ZIEL ERHOLUNG",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "780 $",
+     "text": "AUSLÖSER ERHOLUNG",
+     "farbe": "gelb"
+    },
+    {
+     "preis": "746 $",
+     "text": "SCHLUSS 28.12.",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "720 $",
+     "text": "AUSLÖSER RÜCKFALL",
+     "farbe": "rot",
+     "hl": true
+    }
+   ],
+   "wort": 184
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 190
+  },
+  {
+   "typ": "hook",
+   "name": "MICRON",
+   "symbol": "M",
+   "farbe": "gelb",
+   "sub": "HÄLT DIE MARKE?",
+   "sub_size": 56,
+   "sub_farbe": "gelb",
+   "wort": 197
+  }
+ ]
+}
