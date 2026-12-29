@@ -2363,6 +2363,32 @@
    "manuell": true,
    "vorbild": "bitcoin_2512",
    "auswahlgrund": "TAGESAKTUELL (Mo krypto_abend): alle 6 Rotationscoins (BTC, XRP, Solana, ETH, Algorand, Hyperliquid) bereits in den letzten 3 Tagen bzw. heute frueh (Hyperliquid) verwendet. Kein einzelner Coin mit klar neuem, grossem Anlass; BTC gewaehlt wegen eines konkreten, belegten Ereignisses mit auffaelliger Groessenordnung (Lookonchain 28.12.: Fidelity-ETF-Adresse erhielt 2.607,73 BTC / ca. 126,5 Mio. $ von Coinbase am selben Tag, an dem marktweit rund 310 Mio. $ liquidiert wurden, ueberwiegend Longs; Gesamtmarkt -3,1% in 24h)."
+  },
+  {
+   "name": "sol_2912",
+   "thema": "Solana",
+   "erstellt": "2026-12-29T06:15:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 89.06,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 4.45,
+   "hook_typ": "frage",
+   "cta_typ": "kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 85.7,
+   "experiment": [
+    "E3",
+    "E4"
+   ],
+   "titel": "Solana: Hält die Basis, oder kommt der Ausbruch?",
+   "geplant_utc": "2026-12-29T08:00:00Z",
+   "manuell": false,
+   "vorbild": "solana_2612",
+   "auswahlgrund": "Di/Do-Lauf Solana. Anlass laut Medienberichten (BSCN 29.12., SoSoValue): Solana-Spot-ETFs 623 Mio. $ Zufluss 2026 bis 24.12., aber ca. 224 Mio. $ Abfluesse seit Oktober. Kurs 60,12 $ (+1,7 % 24h), RSI 49, Marken vom 26.12. unveraendert (Basis 52,55 / Ausbruch 63,51), Ziel 62,88 $ weiter offen; Gewichtung 47/27/26."
   }
  ]
 }
