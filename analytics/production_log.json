@@ -2322,7 +2322,7 @@
    "produktionsversion": "v3",
    "stimme": "brian",
    "sprechtempo": 1.1,
-   "laenge_s": 74.85,
+   "laenge_s": 75.02,
    "szenen": 22,
    "szenen_laenge_avg_s": 3.4,
    "hook_typ": "frage",
@@ -2331,7 +2331,7 @@
    "cover_typ": "frage_mit_kurs",
    "qualitaetsindex": 89.2,
    "titel": "AIDA-Mutter Carnival: Übertriebene Angst um Kuba?",
-   "geplant_utc": null,
+   "geplant_utc": "2026-12-29T19:00:00Z",
    "manuell": true,
    "vorbild": "pi_1012",
    "auswahlgrund": "Nutzerwunsch: Wert mit Kuba-Bezug, 28.12."
