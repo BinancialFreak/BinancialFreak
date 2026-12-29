@@ -2389,6 +2389,32 @@
    "manuell": false,
    "vorbild": "solana_2612",
    "auswahlgrund": "Di/Do-Lauf Solana. Anlass laut Medienberichten (BSCN 29.12., SoSoValue): Solana-Spot-ETFs 623 Mio. $ Zufluss 2026 bis 24.12., aber ca. 224 Mio. $ Abfluesse seit Oktober. Kurs 60,12 $ (+1,7 % 24h), RSI 49, Marken vom 26.12. unveraendert (Basis 52,55 / Ausbruch 63,51), Ziel 62,88 $ weiter offen; Gewichtung 47/27/26."
+  },
+  {
+   "name": "mu_2912",
+   "thema": "Micron (KI/Tech)",
+   "erstellt": "2026-12-29T09:20:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+8%",
+   "laenge_s": 101.32,
+   "szenen": 21,
+   "szenen_laenge_avg_s": 4.82,
+   "hook_typ": "zahl",
+   "cta_typ": "like",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 88.0,
+   "experiment": [
+    "E3",
+    "E4"
+   ],
+   "titel": "Micron: Plus 166 % im Jahr, minus 6,7 % in einer Woche – hält die Marke?",
+   "geplant_utc": "2026-12-29T11:00:00Z",
+   "manuell": true,
+   "vorbild": "nvidia_1612 (Aufbau, nvda_2712 als Ableger)",
+   "auswahlgrund": "KI/Tech 12-Uhr-Slot. Anlass laut FourWeekMBA (Stand 24.12.): Micron +538 Mrd. $ Börsenwert im Jahr (+166 %), Nvidia -1.128 Mrd. $; Aktie seit 21.12. -6,7 % (Schluss 28.12. 746,26 $, RSI 48, SMA20 749,04, SMA50 772,54). Marken vom 22.12.: Rückfall <780 und Ziel 764 erfüllt, Erholung >820 nicht. Szenarien: Rückfall 55 % <720 -> 700/680; Erholung 45 % >780 -> 860/800."
   }
  ]
 }
