@@ -2441,6 +2441,32 @@
    "manuell": true,
    "vorbild": "dax_2312",
    "auswahlgrund": "DAX = bevorzugter Wert (Wertung 106,2) mit neuem Anlass: letzter verkuerzter Handelstag 2026 am 30.12. (Xetra bis 14 Uhr, laut aktiencheck), sechstes Plus in Folge (Schluss 28.12. 26.454,58; +6,6 % seit 16.12.), rund 2 % bis Rekordhoch 27.001,67. Jahresbilanz laut Medienberichten: DAX gut +8 %, Bayer rund +50 %, Rheinmetall rund -45 %. Marke 23.12. >26.100 erfuellt, Ziel 26.600 offen. RSI 62, SMA20 25.640, SMA50 25.719. Anlauf 55 % >26.600 -> 27.000/27.300; Ruecksetzer 45 % <26.000 -> 25.700/25.400."
+  },
+  {
+   "name": "algo_2912",
+   "thema": "Algorand",
+   "erstellt": "2026-12-29T15:42:00Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": "1.02x/+12%",
+   "laenge_s": 74.11,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 3.71,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "frage",
+   "qualitaetsindex": 91.3,
+   "experiment": [
+    "E3",
+    "E4"
+   ],
+   "titel": "Bildet sich bei Algorand gerade ein doppelter Boden?",
+   "geplant_utc": "2026-12-29T18:00:00Z",
+   "manuell": true,
+   "vorbild": "algo_2312",
+   "auswahlgrund": "TAGESAKTUELL: BTC/HYPE/Solana bereits 27.-29.12. verwendet; ALGO (zuletzt 25.12., nicht veroeffentlicht) gewaehlt wegen frischem Anlass laut Medienberichten (CoinCentral 28.12.): Marktbeobachter sehen im Chart ein potenzielles doppeltes Boden-Muster (Nackenlinie 14,2 Cent, Ziel bei Bestaetigung 20-23 Cent), zusaetzlich World-Chess-Partnerschaft (Chess Passport, seit 22.12. auf Algorand) und Vorschau quantensicherer Signaturmethoden (24.12.). Beide Ziele aus der Analyse vom 16.12. (10,4/11,1 Cent) bereits an Heiligabend erreicht, Bodenzone 9,1-12,5 Cent seither unverletzt. Kurs 10,8 Cent (+4 % 24h), RSI 56, SMA20 10,4 / SMA50 9,6 Cent, 90-Tage-Hoch 13,2 / Tief 7,3 Cent. Szenarien: Boden 42 % (Ziel 12,5 Cent) / Ausbruch 35 % (Nackenlinie 14,2, bei Doppelboden bis 20 Cent) / Rueckfall 23 % (8,3/7,2 Cent)."
   }
  ]
 }
