@@ -1,0 +1,34 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: COINGECKO · STAND 29.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {"wort": 0, "typ": "hook", "name": "Algorand", "symbol": "A", "farbe": "cyan", "sub": "DOPPELTER BODEN?", "sub_farbe": "gelb", "p0": 0.1042, "p1": 0.1083, "nk": 4, "einheit": "$"},
+  {"wort": 8, "typ": "save", "z1": "VIDEO SPEICHERN!", "z2": "KEINE ANLAGEBERATUNG"},
+  {"wort": 19, "typ": "chartmarken", "titel": "MEINE BODENZONE", "pill": "90 TAGE", "pill_farbe": "cyan", "farbe": "weiss", "marken": [
+    {"y": 0.0913, "text": "9,1 CENT", "sub": "BODEN", "farbe": "gelb"},
+    {"y": 0.1248, "text": "12,5 CENT", "sub": "ZONE", "farbe": "gruen"}
+  ], "marken_ab": 1.2, "jetzt": "10,8 CENT"},
+  {"wort": 29, "typ": "treffer", "pill": "TREFFERCHECK", "titel": "ALGO · MARKEN VOM 16.12.", "zeilen": [
+    {"text": "ZIEL 1 · 10,4 CENT", "detail": "HEILIGABEND ERREICHT", "ok": true},
+    {"text": "ZIEL 2 · 11,1 CENT", "detail": "HEILIGABEND ERREICHT", "ok": true}
+  ], "fuss": "2 VON 2 ERFÜLLT"},
+  {"wort": 42, "typ": "domino", "pill": "AHA-DETAIL", "richtung": "hoch", "stufen": [
+    {"preis": "WORLD CHESS", "text": "DIGITALER SPIELERAUSWEIS AUF ALGORAND"}
+  ]},
+  {"wort": 53, "typ": "save", "z1": "HILFREICH? LIKE!", "z2": "KEINE ANLAGEBERATUNG"},
+  {"wort": 61, "typ": "bigpct", "wert": 4.0, "farbe": "gruen", "pill": "10,8 CENT JETZT", "label": "24 STUNDEN"},
+  {"wort": 75, "typ": "line", "titel": "NEUNZIG TAGE", "pill": "RSI 56", "hoch": "13,2 CENT", "jetzt": "10,8 CENT", "achse": ["OKT", "NOV", "DEZ"], "farbe": "gruen", "rot": false},
+  {"wort": 86, "typ": "rsi", "wert": 56},
+  {"wort": 95, "typ": "warn", "z1": "DOPPELTER BODEN", "z2": "LAUT MARKTBEOBACHTERN", "z3": "NACKENLINIE 14,2 CENT"},
+  {"wort": 107, "typ": "szenario", "pill": "SZENARIO 1", "farbe": "gruen", "prozent": 42, "z1": "DER", "z2": "BODEN", "fuss": "ZONE 9,1-12,5 CENT"},
+  {"wort": 115, "typ": "ziele", "pill": "ZIEL BODEN", "pill_farbe": "gruen", "richtung": "hoch", "ziele": [0.125], "nk": 3},
+  {"wort": 123, "typ": "szenario", "pill": "SZENARIO 2", "farbe": "gelb", "prozent": 35, "z1": "DER", "z2": "AUSBRUCH", "fuss": "AUSLÖSER: SCHLUSS > 12,5 CENT"},
+  {"wort": 133, "typ": "ziele", "pill": "ZIELE AUSBRUCH", "pill_farbe": "gelb", "richtung": "hoch", "ziele": [0.142, 0.20], "nk": 3},
+  {"wort": 143, "typ": "szenario", "pill": "SZENARIO 3", "farbe": "rot", "prozent": 23, "z1": "DER", "z2": "RÜCKFALL", "fuss": "AUSLÖSER: SCHLUSS < 9,1 CENT"},
+  {"wort": 153, "typ": "ziele", "pill": "ZIELE RÜCKFALL", "pill_farbe": "rot", "richtung": "runter", "ziele": [0.083, 0.072], "nk": 3},
+  {"wort": 162, "typ": "level", "pill": "ENTSCHEIDENDE MARKE", "wert": "9,1 CENT", "jetzt": "JETZT 10,8 CENT", "farbe": "gelb", "richtung": "runter", "text": "DARUNTER BODEN GEFÄHRDET"},
+  {"wort": 175, "typ": "final", "z1": "KEINE ANLAGEBERATUNG", "z2": "NUR MEINE ANALYSE", "pills": []},
+  {"wort": 182, "typ": "hook", "name": "Algorand", "symbol": "A", "farbe": "cyan", "sub": "BODEN ODER AUSREISSER?", "sub_farbe": "gelb", "p0": 0.1083, "p1": 0.1083, "nk": 4, "einheit": "$"},
+  {"wort": 188, "typ": "final", "z1": "DOPPELTER BODEN?", "z2": "SCHREIB'S IN DIE KOMMENTARE", "pills": ["1 · BODEN 42 %", "2 · AUSBRUCH 35 %", "3 · RÜCKFALL 23 %"], "stempel": "MEINE EINSCHÄTZUNG"}
+ ]
+}
