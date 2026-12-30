@@ -2535,6 +2535,29 @@
    "manuell": true,
    "vorbild": "nvidia_1612",
    "auswahlgrund": "Geleaktes Video des Kering-Chefs (Topkunden 'wie Kühe'), Aktie am Vormittag bis -4,3 %, tiefster Stand seit 2016 laut Euronews; bekannte Marke Gucci, andere Branche als das Mittagsvideo"
+  },
+  {
+   "name": "eth_3012",
+   "thema": "Ethereum",
+   "erstellt": "2026-12-30T16:44:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 97.52,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 4.88,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "animationen": 90,
+   "musikstil": "standard",
+   "cover_typ": "frage+zahl",
+   "qualitaetsindex": 90.5,
+   "experiment": "keines (E3 frage, E4 like)",
+   "titel": "Ethereum verliert in einem Monat nur vier Prozent, Bitcoin achtzehn – wer ist stärker?",
+   "geplant_utc": "2026-12-30T17:00:00Z",
+   "manuell": true,
+   "vorbild": "solana_1209",
+   "auswahlgrund": "BTC/HYPE/Solana/ALGO bereits 27.-29.12. verwendet, XRP bereits heute frueh (Mi-Fixthema): einzig freier Rotationscoin war Ethereum; zusaetzlich klarer neuer Anlass laut Medienberichten (Blockchain Reporter 30.12., bestaetigt aus CoinGecko-90-Tage-Daten): Ethereum verlor in den letzten 30 Tagen nur rund 4 %, Bitcoin im selben Zeitraum rund 18 %"
   }
  ]
 }
