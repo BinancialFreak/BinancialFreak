@@ -1,0 +1,237 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 30.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Ethereum",
+   "symbol": "E",
+   "farbe": "blau",
+   "sub": "ETH -4% · BTC -18%",
+   "sub_size": 40,
+   "sub_farbe": "gruen",
+   "p0": 1648,
+   "p1": 1581,
+   "nk": 0,
+   "einheit": "$"
+  },
+  {
+   "wort": 16,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "NÄCHSTE MARKE"
+  },
+  {
+   "wort": 27,
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 26.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 1499,
+     "text": "1.499 $",
+     "sub": "AUSLÖSER",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "1.581 $"
+  },
+  {
+   "wort": 41,
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "ETH · MARKE VOM 26.12.",
+   "zeilen": [
+    {
+     "text": "AUSLÖSER 1.499 $",
+     "detail": "HEUTE: 1.581 $",
+     "ok": true
+    }
+   ],
+   "fuss": "BESTÄTIGT"
+  },
+  {
+   "wort": 51,
+   "typ": "domino",
+   "pill": "AHA-DETAIL",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "-18 % BTC",
+     "text": "IN EINEM MONAT"
+    },
+    {
+     "preis": "-4 % ETH",
+     "text": "IN EINEM MONAT"
+    }
+   ]
+  },
+  {
+   "wort": 66,
+   "typ": "bigpct",
+   "wert": -4.0,
+   "farbe": "gruen",
+   "pill": "ETH -4 % · 30 TAGE",
+   "label": "LAUT COINGECKO-DATEN"
+  },
+  {
+   "wort": 73,
+   "typ": "vs",
+   "frage": "LETZTE DREISSIG TAGE",
+   "a": "ETHEREUM -4 %",
+   "b": "BITCOIN -18 %"
+  },
+  {
+   "wort": 84,
+   "typ": "bigpct",
+   "wert": 2.5,
+   "farbe": "gruen",
+   "pill": "1.581 $ JETZT",
+   "label": "IN 24 STUNDEN"
+  },
+  {
+   "wort": 95,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-42% VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "2.747 $",
+   "jetzt": "1.581 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "blau",
+   "rot": true
+  },
+  {
+   "wort": 105,
+   "typ": "rsi",
+   "wert": 54
+  },
+  {
+   "wort": 114,
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "1.525 $",
+   "jetzt": "JETZT 1.581 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KLAR DARÜBER"
+  },
+  {
+   "wort": 124,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 132,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 50,
+   "z1": "DIE",
+   "z2": "WENDE",
+   "fuss": "ÜBER 1.499 $ · ZIEL 1.607 $"
+  },
+  {
+   "wort": 145,
+   "typ": "ziele",
+   "pill": "ZIELE WENDE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    1607,
+    1805
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 150,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 35,
+   "z1": "SEITWÄRTS",
+   "z2": "ZWISCHEN DEN MARKEN",
+   "fuss": "1.499 $ BIS 1.607 $"
+  },
+  {
+   "wort": 160,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 15,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 1.499 $ · ZIEL 1.350 $"
+  },
+  {
+   "wort": 172,
+   "typ": "save",
+   "z1": "KEINE ANLAGEBERATUNG",
+   "z2": "NUR MEINE ANALYSE"
+  },
+  {
+   "wort": 179,
+   "typ": "marken",
+   "titel": "DIE WICHTIGSTE MARKE",
+   "zeilen": [
+    {
+     "preis": "1.805 $",
+     "text": "ZIEL 2",
+     "farbe": "weiss"
+    },
+    {
+     "preis": "1.607 $",
+     "text": "ZIEL 1",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "1.581 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "1.499 $",
+     "text": "AUSLÖSER · BESTÄTIGT",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "1.350 $",
+     "text": "RÜCKFALL-ZIEL",
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 186,
+   "typ": "final",
+   "z1": "BLEIBT ETHEREUM STÄRKER?",
+   "z2": "ODER HOLT BITCOIN AUF?",
+   "pills": [
+    "1 · WENDE 50 %",
+    "2 · SEITWÄRTS 35 %",
+    "3 · RÜCKFALL 15 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  },
+  {
+   "wort": 195,
+   "typ": "hook",
+   "name": "Ethereum",
+   "symbol": "E",
+   "farbe": "blau",
+   "sub": "TÄGLICHES UPDATE?",
+   "sub_size": 44,
+   "sub_farbe": "gelb"
+  }
+ ]
+}
