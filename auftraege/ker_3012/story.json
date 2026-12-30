@@ -1,0 +1,280 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · EURONEWS · STAND 30.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "−4 %",
+   "symbol": "K",
+   "farbe": "rot",
+   "sub": "GUCCI KONZERN KERING",
+   "sub_size": 60,
+   "sub_farbe": "rot",
+   "p0": 150.18,
+   "p1": 143.7,
+   "nk": 2,
+   "einheit": "€",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "KERING · 90 TAGE",
+   "pill": "29.12.: 150,18 €",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "lauf": 1.2,
+   "marken": [
+    {
+     "y": 254.2,
+     "text": "254 €",
+     "sub": "SCHLUSS 28.08.",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "wort": 5
+  },
+  {
+   "typ": "mascot",
+   "z1": "GELEAKTES VIDEO",
+   "z2": "KERING CHEF DE MEO",
+   "size1": 74,
+   "size2": 66,
+   "wort": 16
+  },
+  {
+   "typ": "warn",
+   "z1": "„WIR MELKEN SIE",
+   "z2": "WIE KÜHE“",
+   "z3": "ZITAT ÜBERSETZT · LAUT FT UND EURONEWS",
+   "wort": 26
+  },
+  {
+   "typ": "level",
+   "pill": "GEMEINTE TOPKUNDEN · BIS ZU",
+   "wert": "100.000 €",
+   "jetzt": "AB 20.000 € IM JAHR",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "AUSGABEN PRO JAHR",
+   "wort": 31
+  },
+  {
+   "typ": "vs",
+   "frage": "KERING REAGIERT",
+   "a": "NICHT DER SINN DER RUNDE",
+   "b": "IM VIDEO: „WIE KÜHE“",
+   "wort": 42
+  },
+  {
+   "typ": "level",
+   "pill": "TIEF HEUTE VORMITTAG",
+   "wert": "143,70 €",
+   "jetzt": "29.12.: 150,18 €",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "TIEFSTER STAND SEIT 2016",
+   "wort": 55
+  },
+  {
+   "typ": "mascot",
+   "z1": "ÜBERSEHEN VIELE",
+   "z2": "ABSTURZ KAM VORHER",
+   "size1": 74,
+   "size2": 66,
+   "wort": 66
+  },
+  {
+   "typ": "bigpct",
+   "pill": "KERING AM 23.10.",
+   "wert": -16.6,
+   "farbe": "rot",
+   "serie": "tage90",
+   "label": "90 TAGE BIS 29.12.",
+   "size": 200,
+   "wort": 76
+  },
+  {
+   "typ": "vs",
+   "frage": "GUCCI UMSATZ",
+   "a": "KONZERN Q3: 3,35 MRD. €",
+   "b": "GUCCI: −6 % VERGLEICHBAR",
+   "wort": 87
+  },
+  {
+   "typ": "save",
+   "z1": "LIKE DALASSEN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 94
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "SEIT ENDE AUGUST",
+   "pill": "−41 %",
+   "pill_farbe": "rot",
+   "farbe": "weiss",
+   "lauf": 1.0,
+   "marken": [
+    {
+     "y": 254.2,
+     "text": "254 €",
+     "sub": "SCHLUSS 28.08.",
+     "farbe": "gelb"
+    },
+    {
+     "y": 150.18,
+     "text": "150 €",
+     "sub": "SCHLUSS 29.12.",
+     "farbe": "rot"
+    }
+   ],
+   "marken_ab": 0.8,
+   "wort": 102
+  },
+  {
+   "typ": "level",
+   "pill": "SCHLUSS AM DIENSTAG",
+   "wert": "150,18 €",
+   "jetzt": "28.08.: 254,20 €",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "−41 % SEIT ENDE AUGUST",
+   "wort": 110
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14) · 29.12.",
+   "wert": 27,
+   "wort": 119
+  },
+  {
+   "typ": "warn",
+   "z1": "ÜBERVERKAUFT HEISST",
+   "z2": "NICHT: BODEN",
+   "z3": "RSI UNTER 30 IST NUR EIN SIGNAL",
+   "wort": 128
+  },
+  {
+   "typ": "level",
+   "pill": "20-TAGE-SCHNITT",
+   "wert": "162 €",
+   "jetzt": "29.12.: 150,18 €",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "KURS DEUTLICH DARUNTER",
+   "wort": 134
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "rot",
+   "prozent": 55,
+   "z1": "ABVER-",
+   "z2": "KAUF",
+   "fuss": "AUSLÖSER: SCHLUSS < 143 €",
+   "wort": 144
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER ABVERKAUF",
+   "wert": "143 €",
+   "jetzt": "29.12.: 150,18 €",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "UNTER DEM TIEF VON HEUTE",
+   "wort": 150
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE ABVERKAUF",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    140,
+    130
+   ],
+   "nk": 0,
+   "einheit": "€",
+   "wort": 157
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 45,
+   "z1": "ERHO-",
+   "z2": "LUNG",
+   "fuss": "AUSLÖSER: SCHLUSS > 156 €",
+   "wort": 165
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLÖSER ERHOLUNG",
+   "wert": "156 €",
+   "jetzt": "29.12.: 150,18 €",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "HOCH VOM 22.12.: 156,30 €",
+   "wort": 171
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE ERHOLUNG",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    175,
+    162
+   ],
+   "nk": 0,
+   "einheit": "€",
+   "wort": 178
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "DIE NÄCHSTEN MARKEN",
+   "pill": "ZAHLEN: 10.02.",
+   "pill_farbe": "gelb",
+   "farbe": "weiss",
+   "lauf": 1.0,
+   "marken": [
+    {
+     "y": 156,
+     "text": "156 €",
+     "farbe": "gruen"
+    },
+    {
+     "y": 143,
+     "text": "143 €",
+     "sub": "ABVERKAUF",
+     "farbe": "rot"
+    }
+   ],
+   "marken_ab": 0.8,
+   "wort": 183
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 191
+  },
+  {
+   "typ": "vs",
+   "frage": "DEINE MEINUNG?",
+   "a": "NUR EIN SKANDAL",
+   "b": "ECHTES PROBLEM",
+   "wort": 198
+  },
+  {
+   "typ": "hook",
+   "name": "−4 %",
+   "symbol": "K",
+   "farbe": "rot",
+   "sub": "SKANDAL ODER PROBLEM?",
+   "sub_size": 54,
+   "sub_farbe": "gelb",
+   "wort": 206
+  }
+ ]
+}
