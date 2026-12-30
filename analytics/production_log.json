@@ -2512,6 +2512,29 @@
    "manuell": true,
    "vorbild": "nvda_2712",
    "auswahlgrund": "Gemini-Code-Diebstahl laut Medienberichten, GOOGL -1,6 % am 29.12.; Alphabet nicht in den letzten Videos"
+  },
+  {
+   "name": "ker_3012",
+   "thema": "Kering",
+   "erstellt": "2026-12-30T13:42:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 87.48,
+   "szenen": 26,
+   "szenen_laenge_avg_s": 3.36,
+   "hook_typ": "zahl",
+   "cta_typ": "like",
+   "animationen": 84,
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 89.3,
+   "experiment": "keines (E3 zahl, E4 like)",
+   "titel": "Gucci Konzern Kering: Nur ein Skandal oder ein echtes Problem?",
+   "geplant_utc": "2026-12-30T15:00:00Z",
+   "manuell": true,
+   "vorbild": "nvidia_1612",
+   "auswahlgrund": "Geleaktes Video des Kering-Chefs (Topkunden 'wie Kühe'), Aktie am Vormittag bis -4,3 %, tiefster Stand seit 2016 laut Euronews; bekannte Marke Gucci, andere Branche als das Mittagsvideo"
   }
  ]
 }
