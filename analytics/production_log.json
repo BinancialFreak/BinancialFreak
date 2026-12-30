@@ -2467,6 +2467,28 @@
    "manuell": true,
    "vorbild": "algo_2312",
    "auswahlgrund": "TAGESAKTUELL: BTC/HYPE/Solana bereits 27.-29.12. verwendet; ALGO (zuletzt 25.12., nicht veroeffentlicht) gewaehlt wegen frischem Anlass laut Medienberichten (CoinCentral 28.12.): Marktbeobachter sehen im Chart ein potenzielles doppeltes Boden-Muster (Nackenlinie 14,2 Cent, Ziel bei Bestaetigung 20-23 Cent), zusaetzlich World-Chess-Partnerschaft (Chess Passport, seit 22.12. auf Algorand) und Vorschau quantensicherer Signaturmethoden (24.12.). Beide Ziele aus der Analyse vom 16.12. (10,4/11,1 Cent) bereits an Heiligabend erreicht, Bodenzone 9,1-12,5 Cent seither unverletzt. Kurs 10,8 Cent (+4 % 24h), RSI 56, SMA20 10,4 / SMA50 9,6 Cent, 90-Tage-Hoch 13,2 / Tief 7,3 Cent. Szenarien: Boden 42 % (Ziel 12,5 Cent) / Ausbruch 35 % (Nackenlinie 14,2, bei Doppelboden bis 20 Cent) / Rueckfall 23 % (8,3/7,2 Cent)."
+  },
+  {
+   "name": "xrp_3012",
+   "thema": "XRP",
+   "erstellt": "2026-12-30T06:42:01Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": 1.1,
+   "laenge_s": 70.46,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 3.71,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": 90,
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 93.4,
+   "experiment": "keines (Mi-Fixthema XRP, kein TAGESAKTUELL)",
+   "titel": "Minus 50% vom Hoch, und morgen wird auch noch 1 Milliarde XRP frei",
+   "geplant_utc": "2026-12-30T09:00:00Z",
+   "manuell": true,
+   "vorbild": "xrp_0812 (Wertung XRP 104,7 >= 100)"
   }
  ]
 }
