@@ -1,0 +1,235 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 30.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "XRP",
+   "symbol": "X",
+   "farbe": "cyan",
+   "sub": "1 MRD. FREI",
+   "sub_size": 52,
+   "sub_farbe": "gelb",
+   "p0": 0.8296,
+   "p1": 0.7537,
+   "nk": 4,
+   "einheit": "$"
+  },
+  {
+   "wort": 6,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "NÄCHSTE MARKE"
+  },
+  {
+   "wort": 14,
+   "typ": "bigpct",
+   "wert": -1.7,
+   "farbe": "rot",
+   "pill": "0,754 $ JETZT",
+   "label": "24 STUNDEN"
+  },
+  {
+   "wort": 27,
+   "typ": "line",
+   "titel": "NEUNZIG TAGE",
+   "pill": "-50 % VOM HOCH",
+   "hoch": "1,52 $",
+   "jetzt": "0,75 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true
+  },
+  {
+   "wort": 40,
+   "typ": "vs",
+   "frage": "HEUTE · 24 STUNDEN",
+   "a": "XRP -1,7 %",
+   "b": "BTC -0,7 %"
+  },
+  {
+   "wort": 54,
+   "typ": "rsi",
+   "wert": 41
+  },
+  {
+   "wort": 66,
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "XRP · MARKE VOM 25.12.",
+   "zeilen": [
+    {
+     "text": "ZIEL 1: 0,83 $",
+     "detail": "ERREICHT 25.12.",
+     "ok": true
+    }
+   ],
+   "fuss": "BESTÄTIGT"
+  },
+  {
+   "wort": 77,
+   "typ": "chartmarken",
+   "titel": "TIEF VOM 29.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 0.7547,
+     "text": "0,75 $",
+     "sub": "TIEF",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "0,75 $"
+  },
+  {
+   "wort": 88,
+   "typ": "domino",
+   "pill": "AHA-DETAIL",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "1 MRD. XRP",
+     "text": "FREI AM 1. JANUAR"
+    }
+   ]
+  },
+  {
+   "wort": 99,
+   "typ": "domino",
+   "pill": "AHA-DETAIL",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "3,6 MRD. XRP",
+     "text": "2026 ZURÜCK IN DIE SPERRE"
+    }
+   ]
+  },
+  {
+   "wort": 111,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 44,
+   "z1": "DIE",
+   "z2": "BASIS",
+   "fuss": "SCHLUSS ÜBER 70 CENT"
+  },
+  {
+   "wort": 122,
+   "typ": "ziele",
+   "pill": "ZIELE BASIS",
+   "richtung": "hoch",
+   "ziele": [
+    0.78,
+    0.80
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 127,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 38,
+   "z1": "DER",
+   "z2": "RÜCKFALL",
+   "fuss": "SCHLUSS UNTER 70 CENT"
+  },
+  {
+   "wort": 137,
+   "typ": "ziele",
+   "pill": "ZIELE RÜCKFALL",
+   "richtung": "runter",
+   "ziele": [
+    0.66,
+    0.63
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 142,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "gelb",
+   "prozent": 18,
+   "z1": "DER",
+   "z2": "AUSBRUCH",
+   "fuss": "SCHLUSS ÜBER 84 CENT"
+  },
+  {
+   "wort": 152,
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "richtung": "hoch",
+   "ziele": [
+    0.89,
+    0.93
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 157,
+   "typ": "level",
+   "pill": "ENTSCHEIDEND",
+   "wert": "0,70 $",
+   "jetzt": "JETZT 0,75 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "DARUNTER BASIS WEG"
+  },
+  {
+   "wort": 169,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "0,93 $",
+     "text": "AUSBRUCH-ZIEL",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "0,80 $",
+     "text": "BASIS-ZIEL",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "0,75 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "0,70 $",
+     "text": "BASIS WEG",
+     "farbe": "rot",
+     "hl": true
+    },
+    {
+     "preis": "0,63 $",
+     "text": "RÜCKFALL-ZIEL",
+     "farbe": "rot"
+    }
+   ]
+  },
+  {
+   "wort": 176,
+   "typ": "final",
+   "z1": "HÄLT DIE BASIS",
+   "z2": "ODER RÜCKFALL?",
+   "pills": [
+    "1 · BASIS 44 %",
+    "2 · RÜCKFALL 38 %",
+    "3 · AUSBRUCH 18 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
