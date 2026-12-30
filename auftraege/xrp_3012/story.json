@@ -17,13 +17,13 @@
    "einheit": "$"
   },
   {
-   "wort": 6,
+   "wort": 14,
    "typ": "save",
    "z1": "VIDEO SPEICHERN!",
    "z2": "NÄCHSTE MARKE"
   },
   {
-   "wort": 14,
+   "wort": 22,
    "typ": "bigpct",
    "wert": -1.7,
    "farbe": "rot",
@@ -31,7 +31,7 @@
    "label": "24 STUNDEN"
   },
   {
-   "wort": 27,
+   "wort": 35,
    "typ": "line",
    "titel": "NEUNZIG TAGE",
    "pill": "-50 % VOM HOCH",
@@ -46,19 +46,19 @@
    "rot": true
   },
   {
-   "wort": 40,
+   "wort": 45,
    "typ": "vs",
    "frage": "HEUTE · 24 STUNDEN",
    "a": "XRP -1,7 %",
    "b": "BTC -0,7 %"
   },
   {
-   "wort": 54,
+   "wort": 59,
    "typ": "rsi",
    "wert": 41
   },
   {
-   "wort": 66,
+   "wort": 76,
    "typ": "treffer",
    "pill": "TREFFERCHECK",
    "titel": "XRP · MARKE VOM 25.12.",
@@ -72,7 +72,7 @@
    "fuss": "BESTÄTIGT"
   },
   {
-   "wort": 77,
+   "wort": 87,
    "typ": "chartmarken",
    "titel": "TIEF VOM 29.12.",
    "pill": "90 TAGE",
@@ -90,7 +90,7 @@
    "jetzt": "0,75 $"
   },
   {
-   "wort": 88,
+   "wort": 98,
    "typ": "domino",
    "pill": "AHA-DETAIL",
    "richtung": "hoch",
@@ -102,7 +102,7 @@
    ]
   },
   {
-   "wort": 99,
+   "wort": 109,
    "typ": "domino",
    "pill": "AHA-DETAIL",
    "richtung": "hoch",
@@ -114,7 +114,7 @@
    ]
   },
   {
-   "wort": 111,
+   "wort": 121,
    "typ": "szenario",
    "pill": "SZENARIO 1",
    "farbe": "gruen",
@@ -124,7 +124,7 @@
    "fuss": "SCHLUSS ÜBER 70 CENT"
   },
   {
-   "wort": 122,
+   "wort": 132,
    "typ": "ziele",
    "pill": "ZIELE BASIS",
    "richtung": "hoch",
@@ -135,7 +135,7 @@
    "nk": 2
   },
   {
-   "wort": 127,
+   "wort": 137,
    "typ": "szenario",
    "pill": "SZENARIO 2",
    "farbe": "rot",
@@ -145,7 +145,7 @@
    "fuss": "SCHLUSS UNTER 70 CENT"
   },
   {
-   "wort": 137,
+   "wort": 147,
    "typ": "ziele",
    "pill": "ZIELE RÜCKFALL",
    "richtung": "runter",
@@ -156,7 +156,7 @@
    "nk": 2
   },
   {
-   "wort": 142,
+   "wort": 152,
    "typ": "szenario",
    "pill": "SZENARIO 3",
    "farbe": "gelb",
@@ -166,7 +166,7 @@
    "fuss": "SCHLUSS ÜBER 84 CENT"
   },
   {
-   "wort": 152,
+   "wort": 162,
    "typ": "ziele",
    "pill": "ZIELE AUSBRUCH",
    "richtung": "hoch",
@@ -177,7 +177,7 @@
    "nk": 2
   },
   {
-   "wort": 157,
+   "wort": 167,
    "typ": "level",
    "pill": "ENTSCHEIDEND",
    "wert": "0,70 $",
@@ -187,7 +187,7 @@
    "text": "DARUNTER BASIS WEG"
   },
   {
-   "wort": 169,
+   "wort": 179,
    "typ": "marken",
    "titel": "DIE MARKEN",
    "zeilen": [
@@ -220,7 +220,7 @@
    ]
   },
   {
-   "wort": 176,
+   "wort": 186,
    "typ": "final",
    "z1": "HÄLT DIE BASIS",
    "z2": "ODER RÜCKFALL?",
