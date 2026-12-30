@@ -2489,6 +2489,29 @@
    "geplant_utc": "2026-12-30T09:00:00Z",
    "manuell": true,
    "vorbild": "xrp_0812 (Wertung XRP 104,7 >= 100)"
+  },
+  {
+   "name": "googl_3012",
+   "thema": "Alphabet",
+   "erstellt": "2026-12-30T09:13:00Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": 1.1,
+   "laenge_s": 80.31,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.23,
+   "hook_typ": "zahl",
+   "cta_typ": "like+kommentar",
+   "animationen": 88,
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 89.3,
+   "experiment": "keines",
+   "titel": "Alphabet nach Gemini Hack: Egal oder echtes Risiko?",
+   "geplant_utc": "2026-12-30T11:00:00Z",
+   "manuell": true,
+   "vorbild": "nvda_2712",
+   "auswahlgrund": "Gemini-Code-Diebstahl laut Medienberichten, GOOGL -1,6 % am 29.12.; Alphabet nicht in den letzten Videos"
   }
  ]
 }
