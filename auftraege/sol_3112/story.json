@@ -1,0 +1,275 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: COINGECKO · STAND 31.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "magenta",
+   "sub": "+1,8% IN 24H",
+   "sub_farbe": "gruen",
+   "p0": 60.19,
+   "p1": 61.29,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 10,
+   "typ": "chartmarken",
+   "titel": "90 TAGE",
+   "pill": "-50% VOM HOCH",
+   "pill_farbe": "rot",
+   "farbe": "magenta",
+   "marken": [
+    {
+     "y": 52.55,
+     "text": "52,55 $",
+     "sub": "BASIS-GRENZE",
+     "farbe": "gelb"
+    },
+    {
+     "y": 63.51,
+     "text": "63,51 $",
+     "sub": "AUSBRUCH",
+     "farbe": "gruen"
+    }
+   ],
+   "marken_ab": 1.2,
+   "hoch": "121,88 $",
+   "jetzt": "61,29 $"
+  },
+  {
+   "wort": 24,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 34,
+   "typ": "level",
+   "wert": "3 MIO. $",
+   "farbe": "rot",
+   "pill": "21SHARES STAKING ETF",
+   "jetzt": "WIRD EINGESTELLT (LAUT MEDIEN)",
+   "richtung": "runter",
+   "text": "NUR 3 MIO. DARIN"
+  },
+  {
+   "wort": 50,
+   "typ": "level",
+   "wert": "6 BIO. $",
+   "farbe": "gruen",
+   "pill": "STABLECOIN ÜBERWEISUNGEN",
+   "jetzt": "AUF SOLANA · DIESES JAHR (LAUT MEDIEN)",
+   "richtung": "hoch",
+   "text": "NETZWERK"
+  },
+  {
+   "wort": 66,
+   "typ": "save",
+   "z1": "WAR DAS HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 74,
+   "typ": "bigpct",
+   "wert": -49.7,
+   "farbe": "rot",
+   "pill": "VOM 90-TAGE-HOCH 121,88 $",
+   "label": "JETZT 61,29 $"
+  },
+  {
+   "wort": 86,
+   "typ": "rsi",
+   "wert": 52
+  },
+  {
+   "wort": 102,
+   "typ": "level",
+   "pill": "ZIEL AUS LETZTEM VIDEO",
+   "wert": "62,88 $",
+   "jetzt": "JETZT 61,29 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "NOCH OFFEN"
+  },
+  {
+   "wort": 114,
+   "typ": "elliott",
+   "punkte": [
+    [
+     170,
+     750
+    ],
+    [
+     330,
+     1030
+    ],
+    [
+     520,
+     420
+    ],
+    [
+     720,
+     600
+    ],
+    [
+     900,
+     650
+    ]
+   ],
+   "labels": [
+    {
+     "text": "T5",
+     "x": 330,
+     "y": 1030,
+     "t": 0.6
+    },
+    {
+     "text": "HA",
+     "x": 520,
+     "y": 395,
+     "t": 1.0
+    },
+    {
+     "text": "JETZT",
+     "x": 900,
+     "y": 625,
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "wort": 129,
+   "typ": "save",
+   "z1": "DEINE MEINUNG?",
+   "z2": "SCHREIB'S IN DIE KOMMENTARE"
+  },
+  {
+   "wort": 134,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 47,
+   "z1": "BASIS",
+   "z2": "HÄLT",
+   "fuss": "ZIELE 62,88/66,30"
+  },
+  {
+   "wort": 141,
+   "typ": "ziele",
+   "pill": "ZIELE BASIS",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    66.3,
+    62.88
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 149,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 28,
+   "z1": "AUS",
+   "z2": "BRUCH",
+   "fuss": "ZIELE 66,30/70,84"
+  },
+  {
+   "wort": 155,
+   "typ": "level",
+   "pill": "AUSBRUCH-AUSLÖSER",
+   "wert": "63,51 $",
+   "jetzt": "JETZT 61,29 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "TAGESSCHLUSS DARÜBER"
+  },
+  {
+   "wort": 161,
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gelb",
+   "richtung": "hoch",
+   "ziele": [
+    70.84,
+    66.3
+   ],
+   "nk": 2
+  },
+  {
+   "wort": 169,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 25,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "ZIELE 49,34/47,02"
+  },
+  {
+   "wort": 181,
+   "typ": "domino",
+   "pill": "DOMINO-SZENARIO",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "52,55 $",
+     "text": "MARKE BRICHT"
+    },
+    {
+     "preis": "49,34 $",
+     "text": "NÄCHSTE MARKE"
+    },
+    {
+     "preis": "47,02 $",
+     "text": "ZWEITE MARKE"
+    }
+   ]
+  },
+  {
+   "wort": 189,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "63,51 $",
+     "text": "AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "62,88 $",
+     "text": "BASIS-ZIEL",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "61,29 $",
+     "text": "JETZT",
+     "farbe": "grau"
+    },
+    {
+     "preis": "52,55 $",
+     "text": "BASIS-GRENZE",
+     "farbe": "gelb",
+     "hl": true
+    }
+   ]
+  },
+  {
+   "wort": 196,
+   "typ": "final",
+   "z1": "BASIS ODER",
+   "z2": "AUSBRUCH?",
+   "pills": [
+    "1 · BASIS 47 %",
+    "2 · AUSBRUCH 28 %",
+    "3 · RÜCKFALL 25 %"
+   ],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
