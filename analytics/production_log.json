@@ -2610,6 +2610,32 @@
    "manuell": true,
    "vorbild": "nvda_2712",
    "auswahlgrund": "KI/Tech-Slot Do. Anlass: Q4-Auslieferungen Anfang Januar; laut Electrek (28.12.) 483.900 nötig zum Rekordjahr, Konsens 479.600 (Visible Alpha), Termin unbestätigt. Schluss 30.12. 387,54 $, RSI 52; Marken 25.12. beide offen; neu 55 % > 400 → 433/415, 45 % < 380 → 366/348. 2 Korrektur-Builds (Textbreite; Chart-Hochmarke 425 statt 433). Plan-Stand 28.12. (älter 48 h)."
+  },
+  {
+   "name": "cvx_3112",
+   "thema": "Chevron",
+   "erstellt": "2026-12-31T13:55:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 86.8,
+   "szenen": 21,
+   "szenen_laenge_avg_s": 4.13,
+   "hook_typ": "zahl+frage",
+   "cta_typ": "kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 95.3,
+   "experiment": [
+    "E3",
+    "E4"
+   ],
+   "titel": "Chevron: Öl springt um 5 % – Ölangst oder Ausbruch?",
+   "geplant_utc": "2026-12-31T15:00:00Z",
+   "manuell": true,
+   "vorbild": "nvidia_1612",
+   "auswahlgrund": "Nachmittagsslot Do. Anlass: Öl am 31.12. rund +5 % (Brent rund 89 $), laut New York Times erwägt Trump neue Angriffe auf den Iran (unbestätigt, nicht entschieden). Schluss 30.12. 213,12 $, RSI 57, SMA20 206,82, SMA50 213,80; Ziele vom 03.12. (206/200 $) beide am 11.12. erreicht (198,47 $). Neu 55 % > 216 → 225/220, 45 % < 208 → 200/191. Kein Korrektur-Build. Plan-Stand 28.12. (älter 48 h)."
   }
  ]
 }
