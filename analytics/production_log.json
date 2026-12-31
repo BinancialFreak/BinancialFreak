@@ -2584,6 +2584,32 @@
    "manuell": false,
    "vorbild": "sol_2912",
    "auswahlgrund": "Di/Do-Lauf Solana. Anlass laut Medienberichten (BSC News 31.12., nur Schlagzeile gelesen): 21Shares stellt Solana-Staking-ETF mit nur 3 Mio. $ ein; Stablecoin-Überweisungen 6 Bio. $ 2026 (COINTURK, nur Schlagzeile). Kurs 61,29 $ (+1,8 % 24h), RSI 52, Marken unverändert (Basis 52,55 / Ausbruch 63,51), Ziel 62,88 $ offen; Gewichtung 47/28/25. 1 Korrektur-Build (Hook mit Zahl, Textkürzung)."
+  },
+  {
+   "name": "tsla_3112",
+   "thema": "Tesla",
+   "erstellt": "2026-12-31T09:30:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+8%",
+   "laenge_s": 101.08,
+   "szenen": 21,
+   "szenen_laenge_avg_s": 4.81,
+   "hook_typ": "zahl",
+   "cta_typ": "like+kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 88.5,
+   "experiment": [
+    "E3",
+    "E4"
+   ],
+   "titel": "Tesla: Nur 4.300 Autos zum Rekordjahr – hält die Marke?",
+   "geplant_utc": "2026-12-31T11:00:00Z",
+   "manuell": true,
+   "vorbild": "nvda_2712",
+   "auswahlgrund": "KI/Tech-Slot Do. Anlass: Q4-Auslieferungen Anfang Januar; laut Electrek (28.12.) 483.900 nötig zum Rekordjahr, Konsens 479.600 (Visible Alpha), Termin unbestätigt. Schluss 30.12. 387,54 $, RSI 52; Marken 25.12. beide offen; neu 55 % > 400 → 433/415, 45 % < 380 → 366/348. 2 Korrektur-Builds (Textbreite; Chart-Hochmarke 425 statt 433). Plan-Stand 28.12. (älter 48 h)."
   }
  ]
 }
