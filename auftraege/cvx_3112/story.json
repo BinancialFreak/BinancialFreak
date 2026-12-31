@@ -1,0 +1,250 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · AKTIENCHECK (KPLER) · STAND 31.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "CHEVRON",
+   "symbol": "C",
+   "farbe": "gelb",
+   "sub": "ÖL SPRINGT UM 5 %",
+   "sub_size": 60,
+   "sub_farbe": "gelb",
+   "p0": 191.42,
+   "p1": 213.12,
+   "nk": 0,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "warn",
+   "z1": "NEUE ANGRIFFE?",
+   "z2": "USA GEGEN IRAN",
+   "z3": "LAUT NEW YORK TIMES · NICHT ENTSCHIEDEN",
+   "wort": 10
+  },
+  {
+   "typ": "line",
+   "titel": "CHEVRON · 90 TAGE",
+   "pill": "30.12.: 213,12 $",
+   "pill_farbe": "cyan",
+   "hoch": "236 $",
+   "achse": [
+    "AUG",
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "weiss",
+   "rot": false,
+   "serie": "tage90",
+   "wort": 22
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "CHEVRON · ZIELE VOM 03.12.",
+   "zeilen": [
+    {
+     "text": "ZIEL 1 · 206 $",
+     "detail": "SCHLUSS 11.12.: 198,47 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 2 · 200 $",
+     "detail": "SCHLUSS 11.12.: 198,47 $",
+     "ok": true
+    }
+   ],
+   "fuss": "2 VON 2 ERREICHT",
+   "wort": 30
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "CHEVRON · 90 TAGE",
+   "pill": "ZIELE ERREICHT",
+   "pill_farbe": "gruen",
+   "farbe": "weiss",
+   "lauf": 0.8,
+   "marken_ab": 0.6,
+   "marken": [
+    {
+     "y": 206,
+     "text": "206 $",
+     "sub": "ZIEL 1",
+     "farbe": "gruen"
+    },
+    {
+     "y": 191.42,
+     "text": "191,42 $",
+     "sub": "SCHLUSS 15.12.",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 40
+  },
+  {
+   "typ": "bigpct",
+   "wert": 12.4,
+   "farbe": "gruen",
+   "pill": "SCHLUSS 15.12. BIS 29.12.",
+   "size": 195,
+   "label": "191,42 $ → 215,13 $",
+   "serie": "tage7",
+   "wort": 48
+  },
+  {
+   "typ": "level",
+   "pill": "SCHLUSS MITTWOCH 30.12.",
+   "wert": "213,12 $",
+   "jetzt": "29.12.: 215,13 $",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "−0,9 % AM TAG",
+   "wort": 59
+  },
+  {
+   "typ": "mascot",
+   "z1": "DAS ÜBERSEHEN VIELE",
+   "z2": "MEHR ÖL ALS VOR DEM KRIEG",
+   "size1": 62,
+   "size2": 50,
+   "wort": 68
+  },
+  {
+   "typ": "vs",
+   "frage": "ÖLEXPORT LAUT KPLER",
+   "a": "DEZEMBER: 23,8 MIO. FASS",
+   "b": "JANUAR: 22,9 MIO. FASS",
+   "wort": 80
+  },
+  {
+   "typ": "level",
+   "pill": "BRENT SEIT JAHRESSTART",
+   "wert": "+46 %",
+   "jetzt": "HEUTE RUND 89 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "TROTZ MEHR ÖL",
+   "wort": 91
+  },
+  {
+   "typ": "warn",
+   "z1": "ANGST IM PREIS",
+   "z2": "KANN SCHNELL WEG SEIN",
+   "z3": "MEINE EINSCHÄTZUNG",
+   "wort": 101
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 112
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 50 TAGE",
+   "wert": "213,80 $",
+   "jetzt": "KURS 213,12 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "KNAPP ÜBER DEM KURS",
+   "wort": 121
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 57,
+   "wort": 131
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "ERHOLUNG",
+   "z2": "LÄUFT WEITER",
+   "fuss": "SCHLUSS > 216 $",
+   "wort": 142
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "DIE NEUEN MARKEN",
+   "pill": "AUSLÖSER",
+   "pill_farbe": "gelb",
+   "farbe": "weiss",
+   "lauf": 0.6,
+   "marken_ab": 0.4,
+   "marken": [
+    {
+     "y": 216,
+     "text": "216 $",
+     "sub": "ERHOLUNG",
+     "farbe": "gruen"
+    },
+    {
+     "y": 208,
+     "text": "208 $",
+     "sub": "RÜCKFALL",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 150
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    225.0,
+    220.0
+   ],
+   "nk": 0,
+   "wort": 157
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCKFALL",
+   "z2": "ANGST VERFLIEGT",
+   "fuss": "SCHLUSS < 208 $",
+   "wort": 162
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    200.0,
+    191.0
+   ],
+   "nk": 0,
+   "wort": 173
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 178
+  },
+  {
+   "typ": "hook",
+   "name": "CHEVRON",
+   "symbol": "C",
+   "farbe": "gelb",
+   "sub": "ÖLANGST ODER AUSBRUCH?",
+   "sub_size": 46,
+   "sub_farbe": "gelb",
+   "p0": 191.42,
+   "p1": 213.12,
+   "nk": 0,
+   "einheit": "$",
+   "wort": 185
+  }
+ ]
+}
