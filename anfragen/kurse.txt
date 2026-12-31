@@ -1,1 +1,4 @@
-TSLA
+CVX
+BZ=F
+XOM
+FCX
