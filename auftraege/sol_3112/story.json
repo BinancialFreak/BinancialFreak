@@ -16,7 +16,7 @@
    "einheit": "$"
   },
   {
-   "wort": 10,
+   "wort": 13,
    "typ": "chartmarken",
    "titel": "90 TAGE",
    "pill": "-50% VOM HOCH",
@@ -41,23 +41,23 @@
    "jetzt": "61,29 $"
   },
   {
-   "wort": 24,
+   "wort": 27,
    "typ": "save",
    "z1": "VIDEO SPEICHERN!",
    "z2": "KEINE ANLAGEBERATUNG"
   },
   {
-   "wort": 34,
+   "wort": 37,
    "typ": "level",
    "wert": "3 MIO. $",
    "farbe": "rot",
    "pill": "21SHARES STAKING ETF",
-   "jetzt": "WIRD EINGESTELLT (LAUT MEDIEN)",
+   "jetzt": "EINGESTELLT · LAUT MEDIEN",
    "richtung": "runter",
    "text": "NUR 3 MIO. DARIN"
   },
   {
-   "wort": 50,
+   "wort": 53,
    "typ": "level",
    "wert": "6 BIO. $",
    "farbe": "gruen",
@@ -67,13 +67,13 @@
    "text": "NETZWERK"
   },
   {
-   "wort": 66,
+   "wort": 69,
    "typ": "save",
    "z1": "WAR DAS HILFREICH?",
    "z2": "DANN LASS EIN LIKE DA"
   },
   {
-   "wort": 74,
+   "wort": 77,
    "typ": "bigpct",
    "wert": -49.7,
    "farbe": "rot",
@@ -81,12 +81,12 @@
    "label": "JETZT 61,29 $"
   },
   {
-   "wort": 86,
+   "wort": 89,
    "typ": "rsi",
    "wert": 52
   },
   {
-   "wort": 102,
+   "wort": 105,
    "typ": "level",
    "pill": "ZIEL AUS LETZTEM VIDEO",
    "wert": "62,88 $",
@@ -96,7 +96,7 @@
    "text": "NOCH OFFEN"
   },
   {
-   "wort": 114,
+   "wort": 117,
    "typ": "elliott",
    "punkte": [
     [
@@ -142,13 +142,13 @@
    ]
   },
   {
-   "wort": 129,
+   "wort": 132,
    "typ": "save",
    "z1": "DEINE MEINUNG?",
    "z2": "SCHREIB'S IN DIE KOMMENTARE"
   },
   {
-   "wort": 134,
+   "wort": 131,
    "typ": "szenario",
    "pill": "SZENARIO 1",
    "farbe": "gruen",
@@ -158,7 +158,7 @@
    "fuss": "ZIELE 62,88/66,30"
   },
   {
-   "wort": 141,
+   "wort": 138,
    "typ": "ziele",
    "pill": "ZIELE BASIS",
    "pill_farbe": "gruen",
@@ -170,7 +170,7 @@
    "nk": 2
   },
   {
-   "wort": 149,
+   "wort": 146,
    "typ": "szenario",
    "pill": "SZENARIO 2",
    "farbe": "gelb",
@@ -180,7 +180,7 @@
    "fuss": "ZIELE 66,30/70,84"
   },
   {
-   "wort": 155,
+   "wort": 152,
    "typ": "level",
    "pill": "AUSBRUCH-AUSLÖSER",
    "wert": "63,51 $",
@@ -190,7 +190,7 @@
    "text": "TAGESSCHLUSS DARÜBER"
   },
   {
-   "wort": 161,
+   "wort": 158,
    "typ": "ziele",
    "pill": "ZIELE AUSBRUCH",
    "pill_farbe": "gelb",
@@ -202,7 +202,7 @@
    "nk": 2
   },
   {
-   "wort": 169,
+   "wort": 166,
    "typ": "szenario",
    "pill": "SZENARIO 3",
    "farbe": "rot",
@@ -212,7 +212,7 @@
    "fuss": "ZIELE 49,34/47,02"
   },
   {
-   "wort": 181,
+   "wort": 178,
    "typ": "domino",
    "pill": "DOMINO-SZENARIO",
    "richtung": "runter",
@@ -232,7 +232,7 @@
    ]
   },
   {
-   "wort": 189,
+   "wort": 186,
    "typ": "marken",
    "titel": "DIE MARKEN",
    "zeilen": [
@@ -260,7 +260,7 @@
    ]
   },
   {
-   "wort": 196,
+   "wort": 193,
    "typ": "final",
    "z1": "BASIS ODER",
    "z2": "AUSBRUCH?",
