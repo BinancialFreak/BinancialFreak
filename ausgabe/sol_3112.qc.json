@@ -1,17 +1,17 @@
 {
  "video": "sol_3112.mp4",
- "dauer_s": 88.86,
- "qualitaetsindex_vorlaeufig": 85.0,
+ "dauer_s": 88.55,
+ "qualitaetsindex_vorlaeufig": 92.1,
  "stufe": "hoch",
  "freigabe": true,
  "blocker": [],
  "hinweise": [
-  "Sprechtempo 146 Wörter/min außerhalb 150-230"
+  "Sprechtempo 145 Wörter/min außerhalb 150-230"
  ],
  "teilnoten": {
   "stimme_klang": 100,
-  "schnitt_dynamik": 65,
-  "hook": 60,
+  "schnitt_dynamik": 61,
+  "hook": 100,
   "spannung_dramaturgie": 100,
   "untertitel": 100,
   "musik_sound": 100
@@ -20,12 +20,12 @@
   "lufs": -14.1,
   "true_peak_db": -1.8,
   "stille_luecken": 0,
-  "woerter_pro_min": 146,
+  "woerter_pro_min": 145,
   "pausen_ueber_055s": 0,
-  "laengste_pause_s": 0.44,
-  "szenen": 20,
-  "szene_avg_s": 4.44,
-  "szene_max_s": 7.38,
+  "laengste_pause_s": 0.45,
+  "szenen": 19,
+  "szene_avg_s": 4.72,
+  "szene_max_s": 8.27,
   "szenen_ueber_6s": 4
  },
  "nicht_technisch_geprueft": [
