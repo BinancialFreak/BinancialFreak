@@ -1,0 +1,159 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 31.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "HYPE",
+   "symbol": "H",
+   "farbe": "gruen",
+   "sub": "+8,8 % IN 24H",
+   "sub_farbe": "gruen",
+   "p0": 64.91,
+   "p1": 70.61,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 28.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {"y": 70, "text": "70 $", "sub": "AUSBRUCH", "farbe": "gruen"},
+    {"y": 63, "text": "63 $", "sub": "GRENZE", "farbe": "rot"}
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "71 $",
+   "wort": 13
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "HYPE · MARKE VOM 28.12.",
+   "zeilen": [
+    {"text": "AUSBRUCH · 70 $", "detail": "HEUTE: 71 $", "ok": true}
+   ],
+   "fuss": "MARKE GEKNACKT",
+   "wort": 24
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 36
+  },
+  {
+   "typ": "bigpct",
+   "wert": 8.8,
+   "farbe": "gruen",
+   "pill": "64,91 $ → 70,61 $",
+   "label": "IN 24 STUNDEN",
+   "wort": 47
+  },
+  {
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-25 % VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "94 $",
+   "jetzt": "71 $",
+   "achse": ["OKT", "NOV", "DEZ"],
+   "farbe": "gruen",
+   "rot": false,
+   "wort": 60
+  },
+  {
+   "typ": "rsi",
+   "wert": 60,
+   "wort": 73
+  },
+  {
+   "typ": "vs",
+   "frage": "24H VERGLEICH",
+   "a": "BTC +2,9 %",
+   "b": "HYPE +8,8 %",
+   "wort": 85
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {"preis": "761 MIO $", "text": "SHORTS LIQUIDIERT IN 24H"}
+   ],
+   "wort": 100
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 114
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 50,
+   "z1": "DER",
+   "z2": "AUSBRUCH",
+   "fuss": "ÜBER 70 $ · ZIEL 72 $",
+   "wort": 122
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [72, 77],
+   "nk": 0,
+   "wort": 131
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 30,
+   "z1": "SEITWÄRTS",
+   "z2": "RÜCKKEHR",
+   "fuss": "ZWISCHEN 63 $ UND 70 $",
+   "wort": 136
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 20,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 63 $ · ZIEL 54 $",
+   "wort": 149
+  },
+  {
+   "typ": "save",
+   "z1": "NUR MEINE ANALYSE",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 161
+  },
+  {
+   "typ": "level",
+   "pill": "ENTSCHEIDENDE MARKE",
+   "wert": "70 $",
+   "jetzt": "JETZT 71 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "TAGESSCHLUSS BESTÄTIGT AUSBRUCH",
+   "wort": 168
+  },
+  {
+   "typ": "final",
+   "z1": "SETZT SICH HYPE DURCH?",
+   "z2": "ODER FÄLLT ER ZURÜCK?",
+   "pills": ["1 · AUSBRUCH 50 %", "2 · SEITWÄRTS 30 %"],
+   "stempel": "MEINE EINSCHÄTZUNG",
+   "wort": 179
+  }
+ ]
+}
