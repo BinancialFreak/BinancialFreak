@@ -2558,6 +2558,32 @@
    "manuell": true,
    "vorbild": "solana_1209",
    "auswahlgrund": "BTC/HYPE/Solana/ALGO bereits 27.-29.12. verwendet, XRP bereits heute frueh (Mi-Fixthema): einzig freier Rotationscoin war Ethereum; zusaetzlich klarer neuer Anlass laut Medienberichten (Blockchain Reporter 30.12., bestaetigt aus CoinGecko-90-Tage-Daten): Ethereum verlor in den letzten 30 Tagen nur rund 4 %, Bitcoin im selben Zeitraum rund 18 %"
+  },
+  {
+   "name": "sol_3112",
+   "thema": "Solana",
+   "erstellt": "2026-12-31T06:20:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 88.55,
+   "szenen": 20,
+   "szenen_laenge_avg_s": 4.72,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 90.4,
+   "experiment": [
+    "E3",
+    "E4"
+   ],
+   "titel": "Solana: Minus 50 % vom Hoch – hält die Basis, oder kommt der Ausbruch?",
+   "geplant_utc": "2026-12-31T08:00:00Z",
+   "manuell": false,
+   "vorbild": "sol_2912",
+   "auswahlgrund": "Di/Do-Lauf Solana. Anlass laut Medienberichten (BSC News 31.12., nur Schlagzeile gelesen): 21Shares stellt Solana-Staking-ETF mit nur 3 Mio. $ ein; Stablecoin-Überweisungen 6 Bio. $ 2026 (COINTURK, nur Schlagzeile). Kurs 61,29 $ (+1,8 % 24h), RSI 52, Marken unverändert (Basis 52,55 / Ausbruch 63,51), Ziel 62,88 $ offen; Gewichtung 47/28/25. 1 Korrektur-Build (Hook mit Zahl, Textkürzung)."
   }
  ]
 }
