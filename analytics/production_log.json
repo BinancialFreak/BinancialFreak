@@ -2636,6 +2636,29 @@
    "manuell": true,
    "vorbild": "nvidia_1612",
    "auswahlgrund": "Nachmittagsslot Do. Anlass: Öl am 31.12. rund +5 % (Brent rund 89 $), laut New York Times erwägt Trump neue Angriffe auf den Iran (unbestätigt, nicht entschieden). Schluss 30.12. 213,12 $, RSI 57, SMA20 206,82, SMA50 213,80; Ziele vom 03.12. (206/200 $) beide am 11.12. erreicht (198,47 $). Neu 55 % > 216 → 225/220, 45 % < 208 → 200/191. Kein Korrektur-Build. Plan-Stand 28.12. (älter 48 h)."
+  },
+  {
+   "name": "hyperliquid_3112",
+   "thema": "Hyperliquid",
+   "erstellt": "2026-12-31T15:55:00Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 72.03,
+   "szenen": 17,
+   "szenen_laenge_avg_s": 4.24,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 96.9,
+   "experiment": [],
+   "titel": "Hyperliquid knackt die 70-Dollar-Marke – schafft er jetzt den Ausbruch?",
+   "geplant_utc": "2026-12-31T17:00:00Z",
+   "manuell": true,
+   "vorbild": "solana_1209",
+   "auswahlgrund": "TAGESAKTUELL, Platz krypto_abend (18:00). Plan-Stand 28.12. aelter als 48h, trotzdem danach gearbeitet. BTC/ALGO/XRP/ETH/Solana bereits 28.-31.12. verwendet bzw. heute frueh (Solana) oder morgen frueh (Bitcoin) fest verplant; Hyperliquid zuletzt 28.12., aber klarer neuer Anlass: eigene Marke vom 28.12. (Ausbruchsausloeser 70 $, gerundet) heute per Marktdaten (CoinGecko) erreicht/ueberschritten (70,6-71,1 $, +8,8% 24h, RSI 55->60), zusaetzlich marktweiter Short-Squeeze laut PANews (rund 761 Mio $ Liquidationen in 24h, meist Shorts). 1 Korrektur-Build (level-Szene lief aus dem Bild, Text gekuerzt)."
   }
  ]
 }
