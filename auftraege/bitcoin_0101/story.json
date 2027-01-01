@@ -1,0 +1,213 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 01.01.2027 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "NUR 106 $ ZUM AUSBRUCH",
+   "sub_size": 40,
+   "sub_farbe": "gelb",
+   "p0": 51297,
+   "p1": 49324,
+   "nk": 0,
+   "einheit": "$"
+  },
+  {
+   "wort": 12,
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 27.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {
+     "y": 51403,
+     "text": "51.403 $",
+     "sub": "AUSBRUCH",
+     "farbe": "gelb"
+    }
+   ],
+   "marken_ab": 1.2,
+   "jetzt": "49.324 $"
+  },
+  {
+   "wort": 22,
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "BTC · MARKE VOM 27.12.",
+   "zeilen": [
+    {
+     "text": "SPANNE 41.796-51.403 $",
+     "detail": "HÄLT WEITER",
+     "ok": true
+    }
+   ],
+   "fuss": "1 VON 1 ERFÜLLT"
+  },
+  {
+   "wort": 32,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 49,
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "51.297 $",
+     "text": "HOCH DER LETZTEN TAGE"
+    },
+    {
+     "preis": "NUR 106 $",
+     "text": "FEHLTEN ZUR AUSBRUCHSGRENZE"
+    }
+   ]
+  },
+  {
+   "wort": 61,
+   "typ": "bigpct",
+   "wert": 3.6,
+   "farbe": "rot",
+   "pill": "49.324 $ JETZT",
+   "label": "IN 24 STUNDEN"
+  },
+  {
+   "wort": 76,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-43% VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "85.884 $",
+   "jetzt": "49.324 $",
+   "achse": [
+    "OKT",
+    "NOV",
+    "DEZ",
+    "JAN"
+   ],
+   "farbe": "orange",
+   "rot": true
+  },
+  {
+   "wort": 86,
+   "typ": "rsi",
+   "wert": 51
+  },
+  {
+   "wort": 95,
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "47.892 $",
+   "jetzt": "JETZT 49.324 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KLAR DARÜBER"
+  },
+  {
+   "wort": 105,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 113,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gelb",
+   "prozent": 48,
+   "z1": "BASIS",
+   "z2": "HÄLT",
+   "fuss": "41.796 $ BIS 51.403 $"
+  },
+  {
+   "wort": 125,
+   "typ": "ziele",
+   "pill": "ZIELE BASIS",
+   "pill_farbe": "gelb",
+   "richtung": "hoch",
+   "ziele": [
+    50894,
+    54207
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 130,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 30,
+   "z1": "DER",
+   "z2": "AUSBRUCH",
+   "fuss": "ÜBER 51.403 $"
+  },
+  {
+   "wort": 142,
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    54207,
+    59833
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 147,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 22,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 41.796 $"
+  },
+  {
+   "wort": 155,
+   "typ": "ziele",
+   "pill": "ZIEL RÜCKFALL",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    38904
+   ],
+   "nk": 0
+  },
+  {
+   "wort": 169,
+   "typ": "marken",
+   "titel": "DIE WICHTIGSTE MARKE",
+   "zeilen": [
+    {
+     "preis": "51.403 $",
+     "text": "DARÜBER ENTSCHEIDET SICH DER AUSBRUCH",
+     "farbe": "gelb",
+     "hl": true
+    },
+    {
+     "preis": "41.796 $",
+     "text": "DARUNTER DROHT DER RÜCKFALL",
+     "farbe": "weiss"
+    }
+   ]
+  },
+  {
+   "wort": 179,
+   "typ": "hook",
+   "name": "Bitcoin",
+   "symbol": "B",
+   "farbe": "orange",
+   "sub": "SCHAFFT ER DEN AUSBRUCH?",
+   "sub_size": 42,
+   "sub_farbe": "gelb"
+  }
+ ]
+}
