@@ -2659,6 +2659,29 @@
    "manuell": true,
    "vorbild": "solana_1209",
    "auswahlgrund": "TAGESAKTUELL, Platz krypto_abend (18:00). Plan-Stand 28.12. aelter als 48h, trotzdem danach gearbeitet. BTC/ALGO/XRP/ETH/Solana bereits 28.-31.12. verwendet bzw. heute frueh (Solana) oder morgen frueh (Bitcoin) fest verplant; Hyperliquid zuletzt 28.12., aber klarer neuer Anlass: eigene Marke vom 28.12. (Ausbruchsausloeser 70 $, gerundet) heute per Marktdaten (CoinGecko) erreicht/ueberschritten (70,6-71,1 $, +8,8% 24h, RSI 55->60), zusaetzlich marktweiter Short-Squeeze laut PANews (rund 761 Mio $ Liquidationen in 24h, meist Shorts). 1 Korrektur-Build (level-Szene lief aus dem Bild, Text gekuerzt)."
+  },
+  {
+   "name": "bitcoin_0101",
+   "thema": "Bitcoin",
+   "erstellt": "2027-01-01T06:37:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 94.23,
+   "szenen": 18,
+   "szenen_laenge_avg_s": 5.24,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 86.0,
+   "experiment": [],
+   "titel": "Nur 106 Dollar fehlten Bitcoin zur Ausbruchsgrenze",
+   "geplant_utc": "2027-01-01T09:00:00Z",
+   "manuell": true,
+   "vorbild": "bitcoin_2512",
+   "auswahlgrund": "Thema fix laut Sendeplan (Fr-Vormittag = Bitcoin, Platz krypto_frueh 10:00). Plan-Stand 28.12. aelter als 48h (gut 3,8 Tage), trotzdem danach gearbeitet. Vergleichsbasis: Gesamtanalyse 27.12. (Basis-Spanne 41.796-51.403 $, unveraendert seit 06./25./27./28.12.) und Tagesstand 01.01. (Kurs 49.096 $, -4,1% 24h). Anlass/Aha-Detail: Hoch seit der Gesamtanalyse 51.297 $ (CoinGecko), nur 106 $ unter der Ausbruchsgrenze 51.403 $ - Ausbruch knapp verfehlt, seither wieder gefallen (live -3,57% 24h). 1 Korrektur-Build (bigpct-Szene zeigte faelschlich +3,6% statt -3,6%, sachlicher Fehler behoben)."
   }
  ]
 }
