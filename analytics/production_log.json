@@ -2731,6 +2731,32 @@
    "manuell": true,
    "vorbild": "nvidia_1612",
    "auswahlgrund": "Plan Fr aktie 16:00 aktiv (Plan-Stand 28.12., älter als 48 h). Börsenfeiertag; heute veröffentlichte BYD den Jahresabsatz: 4.605.774 Fahrzeuge, nur 3.338 mehr als 2025 (CnEVPost, Reuters). Ausland +76,5 %, China rechnerisch -22,5 %. Kurs BYDDY Schluss 31.12. 7,49 $, RSI 52, SMA20 7,13, SMA50 7,93. Stand 03.12.: Tief 6,95 $ hielt nicht. 1 Build."
+  },
+  {
+   "name": "hyperliquid_0101",
+   "thema": "Hyperliquid",
+   "erstellt": "2027-01-01T16:41:00Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 70.25,
+   "szenen": 17,
+   "szenen_laenge_avg_s": 4.13,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "frage",
+   "qualitaetsindex": 96.5,
+   "experiment": [
+    "E3",
+    "E4"
+   ],
+   "titel": "Hyperliquid hat sein erstes Ausbruchsziel schon erreicht – schafft er jetzt auch die 77?",
+   "geplant_utc": "2027-01-01T17:00:00Z",
+   "manuell": true,
+   "vorbild": "solana_1209",
+   "auswahlgrund": "Slot krypto_abend (Fr 18:00), Thema TAGESAKTUELL (Plan-Stand 28.12., älter als 48h, trotzdem danach gearbeitet). BTC bereits heute früh verwendet, Solana morgen früh Sa-Fixthema, XRP/ETH/ALGO bereits 29.-31.12. verwendet (3-Tage-Regel) -> Hyperliquid gewählt wegen klarem neuem Anlass: Jahresend-Report 01.01. (Lookonchain/TechFlow/PANews) - 3,7 Mio Nutzer, 18 Mrd $ Peak Open Interest, 105 Mio $ Entwickler-Umsatz (+rund 100% ggü. Vorjahr), dazu 4,4 Mio $ HYPE-Rückkäufe. Marke vom 31.12. (70$ Ausbruch, 63$ Grenze) hält, zusätzlich gerundetes Ziel 1 (72$) heute erreicht (Kurs 72,04 $, RSI 62,5 von 55,2 gestiegen seit 28.12.). Vorbild solana_1209 (Wertung Hyperliquid 94,4 < 100)."
   }
  ]
 }
