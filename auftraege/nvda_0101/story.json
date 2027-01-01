@@ -1,0 +1,236 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · SCHLUSS 31.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "NVIDIA",
+   "symbol": "N",
+   "farbe": "rot",
+   "sub": "−28 % IM JAHR",
+   "sub_size": 56,
+   "sub_farbe": "rot",
+   "p0": 186.5,
+   "p1": 134.85,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "line",
+   "titel": "NVIDIA · 90 TAGE",
+   "pill": "−44 % VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "239 $",
+   "jetzt": "135 $",
+   "achse": [
+    "AUG",
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "rot",
+   "rot": true,
+   "serie": "tage90",
+   "wort": 12
+  },
+  {
+   "typ": "mascot",
+   "z1": "HUANG ZUR CES?",
+   "z2": "MESSE AB 5. JANUAR",
+   "size2": 48,
+   "wort": 21
+  },
+  {
+   "typ": "mascot",
+   "z1": "KEIN TERMIN BESTÄTIGT",
+   "z2": "BÖRSE HEUTE ZU",
+   "size2": 48,
+   "wort": 34
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "NVIDIA · MARKEN VOM 27.12.",
+   "zeilen": [
+    {
+     "text": "SCHLUSS UNTER 135 $",
+     "detail": "AM 31.12.: 134,85 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 1 · 128 $",
+     "detail": "TIEF 31.12.: 133,91 $",
+     "ok": "nein"
+    },
+    {
+     "text": "SCHLUSS ÜBER 150 $",
+     "detail": "HÖCHSTER SCHLUSS: 141,85 $",
+     "ok": "nein"
+    }
+   ],
+   "fuss": "1 VON 3 ERFÜLLT",
+   "wort": 44
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 54
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "10 VON 16",
+     "text": "FIELEN AM TAG DANACH"
+    },
+    {
+     "preis": "KEIN MUSTER",
+     "text": "LAUT AUSWERTUNG"
+    }
+   ],
+   "wort": 63
+  },
+  {
+   "typ": "bigpct",
+   "wert": -43.6,
+   "farbe": "rot",
+   "pill": "SCHLUSS 31.12. · 134,85 $",
+   "label": "VOM HOCH VOM 06.10.",
+   "wort": 84
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "134,68 $",
+   "jetzt": "JETZT 134,85 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "GENAU DARAUF",
+   "wort": 91
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 50 TAGE",
+   "wert": "160,98 $",
+   "jetzt": "JETZT 134,85 $",
+   "farbe": "weiss",
+   "richtung": "hoch",
+   "text": "WEIT WEG",
+   "wort": 105
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 43,
+   "wort": 117
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 129
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "rot",
+   "prozent": 55,
+   "z1": "RÜCKFALL",
+   "z2": "UNTER DIE MARKE",
+   "fuss": "SCHLUSS < 130 $",
+   "wort": 137
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    125.0,
+    119.0
+   ],
+   "nk": 0,
+   "wort": 147
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 45,
+   "z1": "ERHOLUNG",
+   "z2": "WEITER HOCH",
+   "fuss": "SCHLUSS > 142 $",
+   "wort": 152
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    150.0,
+    146.0
+   ],
+   "nk": 0,
+   "wort": 161
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "161 $",
+     "text": "SCHNITT 50 TAGE",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "142 $",
+     "text": "AUSLÖSER ERHOLUNG",
+     "farbe": "gelb"
+    },
+    {
+     "preis": "135 $",
+     "text": "AKTUELL · SCHNITT 20 TAGE",
+     "farbe": "weiss",
+     "hl": true
+    },
+    {
+     "preis": "130 $",
+     "text": "AUSLÖSER RÜCKFALL",
+     "farbe": "rot"
+    },
+    {
+     "preis": "119 $",
+     "text": "TIEF VOM 15.12.",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 166
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 177
+  },
+  {
+   "typ": "hook",
+   "name": "NVIDIA",
+   "symbol": "N",
+   "farbe": "gelb",
+   "sub": "RETTET DIE CES?",
+   "sub_size": 48,
+   "sub_farbe": "gelb",
+   "p0": 186.5,
+   "p1": 134.85,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 184
+  }
+ ]
+}
