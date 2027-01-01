@@ -1,0 +1,251 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · CNEVPOST · REUTERS · STAND 01.01.2027 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "BYD",
+   "symbol": "B",
+   "farbe": "gelb",
+   "sub": "PLUS IM GANZEN JAHR",
+   "sub_size": 60,
+   "sub_farbe": "gelb",
+   "p0": 0,
+   "p1": 3338,
+   "nk": 0,
+   "einheit": "STÜCK",
+   "wort": 0
+  },
+  {
+   "typ": "vs",
+   "frage": "BYD VERKÄUFE",
+   "a": "2026: 4.605.774",
+   "b": "2025: 4.602.436",
+   "wort": 13
+  },
+  {
+   "typ": "line",
+   "titel": "BYD (USA) · 90 TAGE",
+   "pill": "31.12.: 7,49 $",
+   "pill_farbe": "cyan",
+   "hoch": "11,90 $",
+   "achse": [
+    "AUG",
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "weiss",
+   "rot": false,
+   "serie": "tage90",
+   "wort": 25
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "BYD · STAND VOM 03.12.",
+   "zeilen": [
+    {
+     "text": "ZIELE 8,23 / 7,87 $",
+     "detail": "SCHLUSS 20.11.: 7,62 $",
+     "ok": true
+    },
+    {
+     "text": "TIEF 6,95 $ HÄLT",
+     "detail": "SCHLUSS 04.12.: 6,94 $",
+     "ok": false
+    }
+   ],
+   "fuss": "TIEF NICHT GEHALTEN",
+   "wort": 39
+  },
+  {
+   "typ": "bigpct",
+   "wert": 10.0,
+   "farbe": "gruen",
+   "pill": "SCHLUSS 09.12. BIS 31.12.",
+   "size": 195,
+   "label": "6,81 $ → 7,49 $",
+   "serie": "tage7",
+   "wort": 51
+  },
+  {
+   "typ": "mascot",
+   "z1": "DAS ÜBERSEHEN VIELE",
+   "z2": "ZWEI WELTEN",
+   "size1": 62,
+   "size2": 84,
+   "wort": 63
+  },
+  {
+   "typ": "level",
+   "pill": "AUSLAND 2026",
+   "wert": "+76,5 %",
+   "jetzt": "1,85 MIO. FAHRZEUGE",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "LAUT REUTERS",
+   "wort": 70
+  },
+  {
+   "typ": "level",
+   "pill": "CHINA 2026 · RECHNERISCH",
+   "wert": "−22,5 %",
+   "jetzt": "2,75 MIO. FAHRZEUGE",
+   "farbe": "rot",
+   "richtung": "runter",
+   "text": "GESAMT MINUS AUSLAND",
+   "wort": 78
+  },
+  {
+   "typ": "warn",
+   "z1": "AUSLAND RETTET",
+   "z2": "DIE JAHRESBILANZ",
+   "z3": "WENIGER VERKAUFT IN CHINA",
+   "wort": 88
+  },
+  {
+   "typ": "domino",
+   "pill": "ZIEL UND ERGEBNIS 2026",
+   "richtung": "runter",
+   "stufen": [
+    {
+     "preis": "MIND. 5,0 MIO.",
+     "text": "ZIEL IM MAI · MEDIENBERICHTE"
+    },
+    {
+     "preis": "4,6 MIO.",
+     "text": "ERGEBNIS"
+    }
+   ],
+   "wort": 96
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 109
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 52,
+   "wort": 117
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "BYD · 90 TAGE",
+   "pill": "KURS DARUNTER",
+   "pill_farbe": "rot",
+   "farbe": "weiss",
+   "lauf": 0.8,
+   "marken_ab": 0.6,
+   "marken": [
+    {
+     "y": 7.93,
+     "text": "7,93 $",
+     "sub": "50-TAGE-SCHNITT",
+     "farbe": "gelb"
+    }
+   ],
+   "wort": 127
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 55,
+   "z1": "ERHOLUNG",
+   "z2": "LÄUFT WEITER",
+   "fuss": "SCHLUSS > 7,60 $",
+   "wort": 140
+  },
+  {
+   "typ": "chartmarken",
+   "titel": "DIE NEUEN MARKEN",
+   "pill": "AUSLÖSER",
+   "pill_farbe": "gelb",
+   "farbe": "weiss",
+   "lauf": 0.6,
+   "marken_ab": 0.4,
+   "marken": [
+    {
+     "y": 7.6,
+     "text": "7,60 $",
+     "sub": "ERHOLUNG",
+     "farbe": "gruen"
+    },
+    {
+     "y": 7.0,
+     "text": "7,00 $",
+     "sub": "RÜCKFALL",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 148
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    8.5,
+    8.0
+   ],
+   "nk": 2,
+   "wort": 157
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "rot",
+   "prozent": 45,
+   "z1": "RÜCKFALL",
+   "z2": "RICHTUNG TIEF",
+   "fuss": "SCHLUSS < 7,00 $",
+   "wort": 163
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    6.8,
+    6.5
+   ],
+   "nk": 2,
+   "wort": 174
+  },
+  {
+   "typ": "mascot",
+   "z1": "HEUTE BÖRSE ZU",
+   "z2": "MONTAG: 1. REAKTION",
+   "size1": 72,
+   "size2": 58,
+   "wort": 182
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 193
+  },
+  {
+   "typ": "hook",
+   "name": "BYD",
+   "symbol": "B",
+   "farbe": "gelb",
+   "sub": "BOOM VORBEI ODER PAUSE?",
+   "sub_size": 46,
+   "sub_farbe": "gelb",
+   "p0": 6.81,
+   "p1": 7.49,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 200
+  }
+ ]
+}
