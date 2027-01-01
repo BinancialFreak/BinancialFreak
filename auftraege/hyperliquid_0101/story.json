@@ -1,0 +1,168 @@
+{
+ "nachlauf": 1.6,
+ "quelle": "QUELLE: COINGECKO · STAND 01.01.2027 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "HYPE",
+   "symbol": "H",
+   "farbe": "gruen",
+   "sub": "SCHAFFT ER 77 $?",
+   "sub_size": 44,
+   "sub_farbe": "gelb",
+   "p0": 70.90,
+   "p1": 72.04,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 12,
+   "typ": "chartmarken",
+   "titel": "MEINE MARKE VOM 31.12.",
+   "pill": "90 TAGE",
+   "pill_farbe": "cyan",
+   "farbe": "weiss",
+   "marken": [
+    {"y": 72, "text": "72 $", "sub": "ZIEL 1", "farbe": "gruen"},
+    {"y": 70, "text": "70 $", "sub": "AUSBRUCH", "farbe": "gelb"}
+   ],
+   "marken_ab": 1.0,
+   "jetzt": "72 $"
+  },
+  {
+   "wort": 22,
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "HYPE · MARKE VOM 31.12.",
+   "zeilen": [
+    {"text": "AUSBRUCH · 70 $", "detail": "HÄLT WEITER", "ok": true},
+    {"text": "ZIEL 1 · 72 $", "detail": "HEUTE ERREICHT", "ok": true}
+   ],
+   "fuss": "2 VON 2 ERFÜLLT"
+  },
+  {
+   "wort": 32,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 43,
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {"preis": "105 MIO $", "text": "UMSATZ DER ENTWICKLER IN 12 MONATEN"}
+   ]
+  },
+  {
+   "wort": 58,
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {"preis": "X2", "text": "DOPPELT SO VIEL WIE IM JAHR DAVOR"}
+   ]
+  },
+  {
+   "wort": 65,
+   "typ": "bigpct",
+   "wert": 1.6,
+   "farbe": "gruen",
+   "pill": "70,90 $ → 72,04 $",
+   "label": "IN 24 STUNDEN"
+  },
+  {
+   "wort": 80,
+   "typ": "line",
+   "titel": "90 TAGE",
+   "pill": "-24% VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "95 $",
+   "jetzt": "72 $",
+   "achse": ["OKT", "NOV", "DEZ", "JAN"],
+   "farbe": "gruen",
+   "rot": false
+  },
+  {
+   "wort": 91,
+   "typ": "rsi",
+   "wert": 62
+  },
+  {
+   "wort": 101,
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "68 $",
+   "jetzt": "JETZT 72 $",
+   "farbe": "gruen",
+   "richtung": "hoch",
+   "text": "KLAR DARÜBER"
+  },
+  {
+   "wort": 112,
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 120,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 58,
+   "z1": "DER",
+   "z2": "AUSBRUCH",
+   "fuss": "SETZT SICH FORT"
+  },
+  {
+   "wort": 129,
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [77, 95],
+   "nk": 0
+  },
+  {
+   "wort": 139,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 27,
+   "z1": "SEITWÄRTS",
+   "z2": "70 BIS 77",
+   "fuss": "ZWISCHEN 70 $ UND 77 $"
+  },
+  {
+   "wort": 149,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 15,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "AUSLÖSER: SCHLUSS < 70 $ · ZIEL 54 $"
+  },
+  {
+   "wort": 161,
+   "typ": "marken",
+   "titel": "DIE WICHTIGSTE MARKE",
+   "zeilen": [
+    {"preis": "70 $", "text": "DARÜBER BLEIBT DER AUSBRUCH INTAKT", "farbe": "gelb", "hl": true},
+    {"preis": "54 $", "text": "DARUNTER DROHT DER RÜCKFALL", "farbe": "weiss"}
+   ]
+  },
+  {
+   "wort": 177,
+   "typ": "hook",
+   "name": "HYPE",
+   "symbol": "H",
+   "farbe": "gruen",
+   "sub": "SETZT SICH DER AUSBRUCH FORT?",
+   "sub_size": 36,
+   "sub_farbe": "gelb"
+  }
+ ]
+}
