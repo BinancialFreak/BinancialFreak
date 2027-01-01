@@ -2682,6 +2682,29 @@
    "manuell": true,
    "vorbild": "bitcoin_2512",
    "auswahlgrund": "Thema fix laut Sendeplan (Fr-Vormittag = Bitcoin, Platz krypto_frueh 10:00). Plan-Stand 28.12. aelter als 48h (gut 3,8 Tage), trotzdem danach gearbeitet. Vergleichsbasis: Gesamtanalyse 27.12. (Basis-Spanne 41.796-51.403 $, unveraendert seit 06./25./27./28.12.) und Tagesstand 01.01. (Kurs 49.096 $, -4,1% 24h). Anlass/Aha-Detail: Hoch seit der Gesamtanalyse 51.297 $ (CoinGecko), nur 106 $ unter der Ausbruchsgrenze 51.403 $ - Ausbruch knapp verfehlt, seither wieder gefallen (live -3,57% 24h). 1 Korrektur-Build (bigpct-Szene zeigte faelschlich +3,6% statt -3,6%, sachlicher Fehler behoben)."
+  },
+  {
+   "name": "nvda_0101",
+   "thema": "Nvidia",
+   "erstellt": "2027-01-01T09:11:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+8%",
+   "laenge_s": 91.55,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.82,
+   "hook_typ": "zahl",
+   "cta_typ": "like+kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 91.8,
+   "experiment": [],
+   "titel": "Nvidia: Minus 28 % im Jahr – rettet die CES die Aktie?",
+   "geplant_utc": "2027-01-01T11:00:00Z",
+   "manuell": true,
+   "vorbild": "nvda_2712",
+   "auswahlgrund": "Plan Fr ki_tech 12:00 aktiv (Plan-Stand 28.12., älter als 48 h, trotzdem danach gearbeitet). 01.01. Börsenfeiertag: Wert mit Termin in der kommenden Woche: CES 5.-9.1.; laut Medienberichten (wccftech/The Information, 15.12.) soll Jensen Huang kommen, von Nvidia nicht bestätigt. Nvidia bevorzugt in auswahl.ki_tech, Wertung 108,8, letztes Video 27.12. (>3 Tage). Schluss 31.12. 134,85 $ (-27,7 % zu 186,50 $ Ende 2025 laut Yahoo/FourWeekMBA-Basis), RSI 43, SMA20 134,68, SMA50 160,98. Marken 27.12.: Rückfall <135 erfüllt, Ziel 128 und >150 nicht (1 von 3). 1 Build, kein Korrektur-Build."
   }
  ]
 }
