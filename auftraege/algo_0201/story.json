@@ -1,0 +1,33 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: COINGECKO · STAND 02.01.2027 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {"wort": 0, "typ": "hook", "name": "Algorand", "symbol": "A", "farbe": "cyan", "sub": "NUR -5,5% TROTZ -8%", "sub_size": 42, "sub_farbe": "gelb", "p0": 0.1114, "p1": 0.1053, "nk": 4, "einheit": "$"},
+  {"wort": 11, "typ": "chartmarken", "titel": "MEINE BODENZONE", "pill": "90 TAGE", "pill_farbe": "cyan", "farbe": "weiss", "marken": [
+    {"y": 0.0913, "text": "9,1 CENT", "sub": "BODEN", "farbe": "gelb"},
+    {"y": 0.1248, "text": "12,5 CENT", "sub": "ZONE", "farbe": "gruen"}
+  ], "marken_ab": 1.2, "jetzt": "10,5 CENT"},
+  {"wort": 23, "typ": "treffer", "pill": "TREFFERCHECK", "titel": "ALGO · ZIELE VOM 16.12.", "zeilen": [
+    {"text": "ZIEL 1 · 10,4 CENT", "detail": "WEIHNACHTEN ERREICHT", "ok": true},
+    {"text": "ZIEL 2 · 11,1 CENT", "detail": "WEIHNACHTEN ERREICHT", "ok": true}
+  ], "fuss": "2 VON 2 ERFÜLLT"},
+  {"wort": 33, "typ": "save", "z1": "VIDEO SPEICHERN!", "z2": "KEINE ANLAGEBERATUNG"},
+  {"wort": 44, "typ": "warn", "z1": "USA UND IRAN", "z2": "ESKALIEREN KONFLIKT", "z3": "LAUT MEDIENBERICHTEN"},
+  {"wort": 58, "typ": "bigpct", "wert": -5.5, "farbe": "rot", "pill": "10,5 CENT JETZT", "label": "24 STUNDEN"},
+  {"wort": 73, "typ": "line", "titel": "NEUNZIG TAGE", "pill": "RSI 49", "hoch": "13,4 CENT", "jetzt": "10,5 CENT", "achse": ["OKT", "NOV", "DEZ"], "farbe": "rot", "rot": true},
+  {"wort": 86, "typ": "rsi", "wert": 49},
+  {"wort": 97, "typ": "level", "pill": "SCHNITT DER LETZTEN 20 TAGE", "wert": "10,8 CENT", "jetzt": "JETZT 10,5 CENT", "farbe": "rot", "richtung": "runter", "text": "KNAPP DARUNTER"},
+  {"wort": 109, "typ": "szenario", "pill": "SZENARIO 1", "farbe": "gruen", "prozent": 45, "z1": "DIE", "z2": "BODENZONE", "fuss": "9,1-12,5 CENT"},
+  {"wort": 117, "typ": "ziele", "pill": "ZIEL BODEN", "pill_farbe": "gruen", "richtung": "hoch", "ziele": [0.125], "nk": 3},
+  {"wort": 125, "typ": "szenario", "pill": "SZENARIO 2", "farbe": "gelb", "prozent": 25, "z1": "DER", "z2": "AUSBRUCH", "fuss": "AUSLÖSER: SCHLUSS > 12,5 CENT"},
+  {"wort": 135, "typ": "ziele", "pill": "ZIELE AUSBRUCH", "pill_farbe": "gelb", "richtung": "hoch", "ziele": [0.142, 0.20], "nk": 3},
+  {"wort": 146, "typ": "szenario", "pill": "SZENARIO 3", "farbe": "rot", "prozent": 30, "z1": "DER", "z2": "RÜCKFALL", "fuss": "AUSLÖSER: SCHLUSS < 9,1 CENT"},
+  {"wort": 156, "typ": "ziele", "pill": "ZIELE RÜCKFALL", "pill_farbe": "rot", "richtung": "runter", "ziele": [0.083, 0.072], "nk": 3},
+  {"wort": 165, "typ": "marken", "titel": "DIE ENTSCHEIDENDE MARKE", "zeilen": [
+    {"preis": "9,1 CENT", "text": "DARUNTER BODENZONE GEFÄHRDET", "farbe": "gelb", "hl": true}
+  ]},
+  {"wort": 178, "typ": "final", "z1": "KEINE ANLAGEBERATUNG", "z2": "NUR MEINE ANALYSE", "pills": []},
+  {"wort": 185, "typ": "hook", "name": "Algorand", "symbol": "A", "farbe": "cyan", "sub": "AUSVERKAUF ODER RÜCKFALL?", "sub_farbe": "gelb", "p0": 0.1053, "p1": 0.1053, "nk": 4, "einheit": "$"},
+  {"wort": 196, "typ": "final", "z1": "HÄLT DIE BODENZONE?", "z2": "SCHREIB'S IN DIE KOMMENTARE", "pills": ["1 · BODEN 45%", "2 · AUSBRUCH 25%", "3 · RÜCKFALL 30%"], "stempel": "MEINE EINSCHÄTZUNG"}
+ ]
+}
