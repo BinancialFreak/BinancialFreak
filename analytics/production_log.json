@@ -2809,6 +2809,29 @@
    "manuell": true,
    "vorbild": "nvda_0101",
    "auswahlgrund": "Sa ki_tech 12:00 (Plan-Stand 28.12., älter als 48h, trotzdem danach gearbeitet). IonQ hat höchste Wertung in themen.ki_tech (112,3, testen); Anlass: Aufnahme in den S&P MidCap 400 am 04.01. (Termin kommende Woche, Börse Sa zu). Tesla/Nvidia/Alphabet wegen 3-Tage-Regel nicht."
+  },
+  {
+   "name": "algo_0201",
+   "thema": "Algorand (TAGESAKTUELL, Krypto Abend 02.01.)",
+   "erstellt": "2027-01-02T15:54:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": 1.1,
+   "laenge_s": 82.12,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.32,
+   "hook_typ": "zahl",
+   "cta_typ": "kommentar",
+   "animationen": 90,
+   "musikstil": "v2",
+   "cover_typ": "prozent",
+   "qualitaetsindex": 93.3,
+   "experiment": null,
+   "titel": "Kryptomarkt verliert acht Prozent – Algorand nur fünfeinhalb",
+   "geplant_utc": "2027-01-02T17:00:00Z",
+   "manuell": true,
+   "vorbild": "algo_2912 (themen.Algorand.vorbild watchlist_algo_20261205 ist veraltetes v1-Format, daher algo_2912 als v3-konformes Strukturvorbild genutzt)",
+   "auswahlgrund": "TAGESAKTUELL: BTC/XRP/ETH/Solana/Hyperliquid bereits in den letzten 3 Tagen bzw. heute frueh (Solana) verwendet; Algorand als einziger freier Rotationscoin, zusaetzlicher Anlass: marktweiter Ausverkauf (Gesamtmarkt -8,1% 24h) durch eskalierenden USA-Iran-Konflikt laut Medienberichten (Lookonchain/TechFlow 02.01.), Algorand mit -5,5% relativ widerstandsfaehiger."
   }
  ]
 }
