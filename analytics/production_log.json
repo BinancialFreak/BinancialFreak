@@ -2783,6 +2783,32 @@
    "manuell": true,
    "vorbild": "solana_1209",
    "auswahlgrund": "Plan Sa krypto_frueh 10:00 fest Solana (Plan-Stand 28.12., aelter als 48h, trotzdem danach gearbeitet). Seit dem letzten Solana-Video (31.12., Kurs 61,29$, RSI 52) Kurs auf 57,57$ gefallen (-6,1% in 2 Tagen), RSI auf 42 gesunken. Basis-Spanne 52,55-63,51$ (Gesamtanalyse 20.12., mehrfach bestaetigt) unverletzt, Ziel aus dem 31.12.-Video (62,88$) weiter offen aber deutlich weiter entfernt. Gewichtung wegen schwaecherem Momentum von Basis/Ausbruch/Ruckfall 47/28/25 auf 45/18/37 verschoben. Kein Korrektur-Build noetig."
+  },
+  {
+   "name": "ionq_0201",
+   "thema": "IonQ",
+   "erstellt": "2027-01-02T09:20:00Z",
+   "produktionsversion": "v3",
+   "stimme": "brian",
+   "sprechtempo": "1.1x/+8%",
+   "laenge_s": 92.08,
+   "szenen": 19,
+   "szenen_laenge_avg_s": 4.85,
+   "hook_typ": "zahl",
+   "cta_typ": "like+kommentar",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 87.7,
+   "experiment": [
+    "E3",
+    "E4"
+   ],
+   "titel": "IonQ: Montag kaufen Indexfonds – Ausbruch oder Strohfeuer?",
+   "geplant_utc": "2027-01-02T11:00:00Z",
+   "manuell": true,
+   "vorbild": "nvda_0101",
+   "auswahlgrund": "Sa ki_tech 12:00 (Plan-Stand 28.12., älter als 48h, trotzdem danach gearbeitet). IonQ hat höchste Wertung in themen.ki_tech (112,3, testen); Anlass: Aufnahme in den S&P MidCap 400 am 04.01. (Termin kommende Woche, Börse Sa zu). Tesla/Nvidia/Alphabet wegen 3-Tage-Regel nicht."
   }
  ]
 }
