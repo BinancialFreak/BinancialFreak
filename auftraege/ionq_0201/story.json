@@ -1,0 +1,235 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: YAHOO FINANCE · SCHLUSS 31.12.2026 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "typ": "hook",
+   "name": "IonQ",
+   "symbol": "I",
+   "farbe": "magenta",
+   "sub": "−29 % VOM HOCH",
+   "sub_size": 56,
+   "sub_farbe": "rot",
+   "p0": 45.48,
+   "p1": 32.49,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 0
+  },
+  {
+   "typ": "line",
+   "titel": "IONQ · 90 TAGE",
+   "pill": "−29 % VOM HOCH",
+   "pill_farbe": "rot",
+   "hoch": "45,48 $",
+   "jetzt": "32,49 $",
+   "achse": [
+    "SEP",
+    "OKT",
+    "NOV",
+    "DEZ"
+   ],
+   "farbe": "magenta",
+   "rot": true,
+   "serie": "tage90",
+   "wort": 11
+  },
+  {
+   "typ": "mascot",
+   "z1": "S&P MIDCAP 400",
+   "z2": "AUFNAHME MO 04.01.",
+   "size2": 48,
+   "wort": 22
+  },
+  {
+   "typ": "mascot",
+   "z1": "FONDS MÜSSEN KAUFEN",
+   "z2": "IONQ ERSETZT EQUITABLE",
+   "size2": 44,
+   "wort": 36
+  },
+  {
+   "typ": "treffer",
+   "pill": "TREFFERCHECK",
+   "titel": "IONQ · MARKEN VOM 12.12.",
+   "zeilen": [
+    {
+     "text": "SCHLUSS ÜBER 31,18 $",
+     "detail": "AM 17.12.: 33,05 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 1 · 34 $",
+     "detail": "AM 18.12.: 36,72 $",
+     "ok": true
+    },
+    {
+     "text": "ZIEL 2 · 39 $",
+     "detail": "HÖCHSTER SCHLUSS: 36,72 $",
+     "ok": "nein"
+    }
+   ],
+   "fuss": "2 VON 3 ERFÜLLT",
+   "wort": 48
+  },
+  {
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 61
+  },
+  {
+   "typ": "domino",
+   "pill": "DAS ÜBERSEHEN VIELE",
+   "richtung": "hoch",
+   "stufen": [
+    {
+     "preis": "105 MIO.",
+     "text": "AKTIEN AM 31.12."
+    },
+    {
+     "preis": "HÖCHSTER WERT",
+     "text": "SEIT JULI"
+    }
+   ],
+   "wort": 70
+  },
+  {
+   "typ": "bigpct",
+   "wert": -28.6,
+   "farbe": "rot",
+   "pill": "SCHLUSS 31.12. · 32,49 $",
+   "label": "VOM HOCH VOM 25.09.",
+   "wort": 86
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 20 TAGE",
+   "wert": "31,81 $",
+   "jetzt": "JETZT 32,49 $",
+   "farbe": "gelb",
+   "richtung": "runter",
+   "text": "KNAPP DARÜBER",
+   "wort": 100
+  },
+  {
+   "typ": "level",
+   "pill": "SCHNITT DER LETZTEN 50 TAGE",
+   "wert": "29,90 $",
+   "jetzt": "JETZT 32,49 $",
+   "farbe": "weiss",
+   "richtung": "runter",
+   "text": "KNAPP DARUNTER",
+   "wort": 112
+  },
+  {
+   "typ": "rsi",
+   "pill": "RSI (14)",
+   "wert": 53,
+   "wort": 123
+  },
+  {
+   "typ": "save",
+   "z1": "HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA",
+   "wort": 135
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "rot",
+   "prozent": 55,
+   "z1": "RÜCKFALL",
+   "z2": "UNTER DIE MARKE",
+   "fuss": "SCHLUSS < 30 $",
+   "wort": 143
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "rot",
+   "richtung": "runter",
+   "ziele": [
+    28.0,
+    26.0
+   ],
+   "nk": 0,
+   "wort": 153
+  },
+  {
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gruen",
+   "prozent": 45,
+   "z1": "AUSBRUCH",
+   "z2": "WEITER HOCH",
+   "fuss": "SCHLUSS > 35 $",
+   "wort": 158
+  },
+  {
+   "typ": "ziele",
+   "pill": "ZIELE",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [
+    39.0,
+    37.0
+   ],
+   "nk": 0,
+   "wort": 167
+  },
+  {
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {
+     "preis": "39 $",
+     "text": "ZIEL AUSBRUCH",
+     "farbe": "gruen"
+    },
+    {
+     "preis": "35 $",
+     "text": "AUSLÖSER AUSBRUCH",
+     "farbe": "gelb"
+    },
+    {
+     "preis": "32,49 $",
+     "text": "AKTUELL · SCHNITT 20 TAGE",
+     "farbe": "weiss",
+     "hl": true
+    },
+    {
+     "preis": "30 $",
+     "text": "AUSLÖSER RÜCKFALL",
+     "farbe": "rot"
+    },
+    {
+     "preis": "26 $",
+     "text": "ZIEL RÜCKFALL",
+     "farbe": "rot"
+    }
+   ],
+   "wort": 172
+  },
+  {
+   "typ": "warn",
+   "z1": "NUR MEINE EINSCHÄTZUNG",
+   "z2": "KEINE ANLAGEBERATUNG",
+   "wort": 179
+  },
+  {
+   "typ": "hook",
+   "name": "IonQ",
+   "symbol": "I",
+   "farbe": "gelb",
+   "sub": "KAUFEN DIE FONDS?",
+   "sub_size": 48,
+   "sub_farbe": "gelb",
+   "p0": 45.48,
+   "p1": 32.49,
+   "nk": 2,
+   "einheit": "$",
+   "wort": 186
+  }
+ ]
+}
