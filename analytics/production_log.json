@@ -2757,6 +2757,32 @@
    "manuell": true,
    "vorbild": "solana_1209",
    "auswahlgrund": "Slot krypto_abend (Fr 18:00), Thema TAGESAKTUELL (Plan-Stand 28.12., älter als 48h, trotzdem danach gearbeitet). BTC bereits heute früh verwendet, Solana morgen früh Sa-Fixthema, XRP/ETH/ALGO bereits 29.-31.12. verwendet (3-Tage-Regel) -> Hyperliquid gewählt wegen klarem neuem Anlass: Jahresend-Report 01.01. (Lookonchain/TechFlow/PANews) - 3,7 Mio Nutzer, 18 Mrd $ Peak Open Interest, 105 Mio $ Entwickler-Umsatz (+rund 100% ggü. Vorjahr), dazu 4,4 Mio $ HYPE-Rückkäufe. Marke vom 31.12. (70$ Ausbruch, 63$ Grenze) hält, zusätzlich gerundetes Ziel 1 (72$) heute erreicht (Kurs 72,04 $, RSI 62,5 von 55,2 gestiegen seit 28.12.). Vorbild solana_1209 (Wertung Hyperliquid 94,4 < 100)."
+  },
+  {
+   "name": "sol_0201",
+   "thema": "Solana",
+   "erstellt": "2027-01-02T07:42:00Z",
+   "produktionsversion": "v3",
+   "stimme": "ava",
+   "sprechtempo": "1.1x/+12%",
+   "laenge_s": 71.34,
+   "szenen": 17,
+   "szenen_laenge_avg_s": 4.2,
+   "hook_typ": "frage",
+   "cta_typ": "like",
+   "animationen": "v2",
+   "musikstil": "standard",
+   "cover_typ": "zahl",
+   "qualitaetsindex": 95.2,
+   "experiment": [
+    "E3",
+    "E4"
+   ],
+   "titel": "Solana fällt sechs Prozent: Hält die Basis noch?",
+   "geplant_utc": "2027-01-02T09:00:00Z",
+   "manuell": true,
+   "vorbild": "solana_1209",
+   "auswahlgrund": "Plan Sa krypto_frueh 10:00 fest Solana (Plan-Stand 28.12., aelter als 48h, trotzdem danach gearbeitet). Seit dem letzten Solana-Video (31.12., Kurs 61,29$, RSI 52) Kurs auf 57,57$ gefallen (-6,1% in 2 Tagen), RSI auf 42 gesunken. Basis-Spanne 52,55-63,51$ (Gesamtanalyse 20.12., mehrfach bestaetigt) unverletzt, Ziel aus dem 31.12.-Video (62,88$) weiter offen aber deutlich weiter entfernt. Gewichtung wegen schwaecherem Momentum von Basis/Ausbruch/Ruckfall 47/28/25 auf 45/18/37 verschoben. Kein Korrektur-Build noetig."
   }
  ]
 }
