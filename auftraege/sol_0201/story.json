@@ -1,0 +1,177 @@
+{
+ "nachlauf": 1.5,
+ "quelle": "QUELLE: COINGECKO · STAND 02.01.2027 · KEINE ANLAGEBERATUNG",
+ "szenen": [
+  {
+   "wort": 0,
+   "typ": "hook",
+   "name": "Solana",
+   "symbol": "S",
+   "farbe": "magenta",
+   "sub": "-4,1% IN 24H",
+   "sub_farbe": "rot",
+   "p0": 60.63,
+   "p1": 57.57,
+   "nk": 2,
+   "einheit": "$"
+  },
+  {
+   "wort": 18,
+   "typ": "chartmarken",
+   "titel": "90 TAGE",
+   "pill": "-53% VOM HOCH",
+   "pill_farbe": "rot",
+   "farbe": "magenta",
+   "marken": [
+    {
+     "y": 52.55,
+     "text": "52,55 $",
+     "sub": "BASIS-GRENZE",
+     "farbe": "gelb"
+    },
+    {
+     "y": 63.51,
+     "text": "63,51 $",
+     "sub": "AUSBRUCH",
+     "farbe": "gruen"
+    }
+   ],
+   "marken_ab": 1.2,
+   "hoch": "121,88 $",
+   "jetzt": "57,57 $"
+  },
+  {
+   "wort": 34,
+   "typ": "save",
+   "z1": "VIDEO SPEICHERN!",
+   "z2": "KEINE ANLAGEBERATUNG"
+  },
+  {
+   "wort": 44,
+   "typ": "bigpct",
+   "wert": -6.1,
+   "farbe": "rot",
+   "pill": "SEIT LETZTEM VIDEO (2 TAGE)",
+   "label": "61,29 $ → 57,57 $"
+  },
+  {
+   "wort": 57,
+   "typ": "rsi",
+   "wert": 42
+  },
+  {
+   "wort": 75,
+   "typ": "level",
+   "pill": "ZIEL AUS LETZTEM VIDEO",
+   "wert": "62,88 $",
+   "jetzt": "JETZT 57,57 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "NOCH OFFEN, WEITER ENTFERNT"
+  },
+  {
+   "wort": 91,
+   "typ": "save",
+   "z1": "WAR DAS HILFREICH?",
+   "z2": "DANN LASS EIN LIKE DA"
+  },
+  {
+   "wort": 99,
+   "typ": "elliott",
+   "punkte": [[170, 420], [330, 980], [520, 900], [720, 600], [900, 880]],
+   "labels": [
+    {"text": "HA", "x": 330, "y": 395, "t": 0.6},
+    {"text": "T5", "x": 520, "y": 1030, "t": 1.0},
+    {"text": "JETZT", "x": 900, "y": 835, "t": 1.6}
+   ]
+  },
+  {
+   "wort": 113,
+   "typ": "szenario",
+   "pill": "SZENARIO 1",
+   "farbe": "gruen",
+   "prozent": 45,
+   "z1": "BASIS",
+   "z2": "HÄLT",
+   "fuss": "ZIELE 62,88/66,30"
+  },
+  {
+   "wort": 120,
+   "typ": "ziele",
+   "pill": "ZIELE BASIS",
+   "pill_farbe": "gruen",
+   "richtung": "hoch",
+   "ziele": [62.88, 66.30],
+   "nk": 2
+  },
+  {
+   "wort": 128,
+   "typ": "szenario",
+   "pill": "SZENARIO 2",
+   "farbe": "gelb",
+   "prozent": 18,
+   "z1": "AUS",
+   "z2": "BRUCH",
+   "fuss": "ZIELE 66,30/70,84"
+  },
+  {
+   "wort": 135,
+   "typ": "level",
+   "pill": "AUSBRUCH-AUSLÖSER",
+   "wert": "63,51 $",
+   "jetzt": "JETZT 57,57 $",
+   "farbe": "gelb",
+   "richtung": "hoch",
+   "text": "TAGESSCHLUSS DARÜBER"
+  },
+  {
+   "wort": 141,
+   "typ": "ziele",
+   "pill": "ZIELE AUSBRUCH",
+   "pill_farbe": "gelb",
+   "richtung": "hoch",
+   "ziele": [66.30, 70.84],
+   "nk": 2
+  },
+  {
+   "wort": 148,
+   "typ": "szenario",
+   "pill": "SZENARIO 3",
+   "farbe": "rot",
+   "prozent": 37,
+   "z1": "RÜCK",
+   "z2": "FALL",
+   "fuss": "ZIELE 49,34/47,02"
+  },
+  {
+   "wort": 155,
+   "typ": "domino",
+   "pill": "DOMINO-SZENARIO",
+   "richtung": "runter",
+   "stufen": [
+    {"preis": "52,55 $", "text": "MARKE BRICHT"},
+    {"preis": "49,34 $", "text": "NÄCHSTE MARKE"},
+    {"preis": "47,02 $", "text": "ZWEITE MARKE"}
+   ]
+  },
+  {
+   "wort": 168,
+   "typ": "marken",
+   "titel": "DIE MARKEN",
+   "zeilen": [
+    {"preis": "63,51 $", "text": "AUSBRUCH", "farbe": "gruen"},
+    {"preis": "62,88 $", "text": "BASIS-ZIEL", "farbe": "gruen"},
+    {"preis": "57,57 $", "text": "JETZT", "farbe": "grau"},
+    {"preis": "52,55 $", "text": "BASIS-GRENZE", "farbe": "gelb", "hl": true}
+   ]
+  },
+  {
+   "wort": 175,
+   "typ": "final",
+   "z1": "BASIS ODER",
+   "z2": "RÜCKFALL?",
+   "pills": ["1 · BASIS 45 %", "2 · RÜCKFALL 37 %"],
+   "stempel": "MEINE EINSCHÄTZUNG"
+  }
+ ]
+}
